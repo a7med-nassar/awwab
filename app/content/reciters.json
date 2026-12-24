@@ -1,0 +1,37 @@
+[
+  {"id": "raad-kurdi", "name_ar": "رعد محمد الكردي", "style_ar": "حفص عن عاصم • مرتّل", "category": "murattal", "approx_mb": 2000, "by_sura": true, "base_url": "https://cdn.mp3quran.net/audio/raad-kurdi/r1"},
+  {"id": "husary", "name_ar": "محمود خليل الحصري", "style_ar": "حفص عن عاصم • مرتّل", "category": "murattal", "approx_mb": 2470, "base_url": "https://everyayah.com/data/Husary_128kbps"},
+  {"id": "minshawy", "name_ar": "محمد صديق المنشاوي", "style_ar": "حفص عن عاصم • مرتّل", "category": "murattal", "approx_mb": 1660, "base_url": "https://everyayah.com/data/Minshawy_Murattal_128kbps"},
+  {"id": "abdulbasit", "name_ar": "عبد الباسط عبد الصمد", "style_ar": "حفص عن عاصم • مرتّل", "category": "murattal", "approx_mb": 2680, "base_url": "https://everyayah.com/data/Abdul_Basit_Murattal_192kbps"},
+  {"id": "alafasy", "name_ar": "مشاري راشد العفاسي", "style_ar": "حفص عن عاصم • مرتّل", "category": "murattal", "approx_mb": 1710, "base_url": "https://everyayah.com/data/Alafasy_128kbps"},
+  {"id": "muaiqly", "name_ar": "ماهر المعيقلي", "style_ar": "حفص عن عاصم • مرتّل", "category": "murattal", "approx_mb": 1200, "base_url": "https://everyayah.com/data/MaherAlMuaiqly128kbps"},
+  {"id": "fares-abbad", "name_ar": "فارس عباد", "style_ar": "حفص عن عاصم • مرتّل", "category": "murattal", "approx_mb": 620, "base_url": "https://everyayah.com/data/Fares_Abbad_64kbps"},
+  {"id": "yasser-dosari", "name_ar": "ياسر الدوسري", "style_ar": "حفص عن عاصم • مرتّل", "category": "murattal", "approx_mb": 1500, "base_url": "https://everyayah.com/data/Yasser_Ad-Dussary_128kbps"},
+  {"id": "nasser-qatami", "name_ar": "ناصر القطامي", "style_ar": "حفص عن عاصم • مرتّل", "category": "murattal", "approx_mb": 1180, "base_url": "https://everyayah.com/data/Nasser_Alqatami_128kbps"},
+  {"id": "sudais", "name_ar": "عبد الرحمن السديس", "style_ar": "حفص عن عاصم • مرتّل", "category": "murattal", "approx_mb": 1810, "base_url": "https://everyayah.com/data/Abdurrahmaan_As-Sudais_192kbps"},
+  {"id": "shuraim", "name_ar": "سعود الشريم", "style_ar": "حفص عن عاصم • مرتّل", "category": "murattal", "approx_mb": 1050, "base_url": "https://everyayah.com/data/Saood_ash-Shuraym_128kbps"},
+  {"id": "hudhaify", "name_ar": "علي بن عبد الرحمن الحذيفي", "style_ar": "حفص عن عاصم • مرتّل", "category": "murattal", "approx_mb": 1720, "base_url": "https://everyayah.com/data/Hudhaify_128kbps"},
+  {"id": "ayyoub", "name_ar": "محمد أيوب", "style_ar": "حفص عن عاصم • مرتّل", "category": "murattal", "approx_mb": 1850, "base_url": "https://everyayah.com/data/Muhammad_Ayyoub_128kbps"},
+  {"id": "jibreel", "name_ar": "محمد جبريل", "style_ar": "حفص عن عاصم • مرتّل", "category": "murattal", "approx_mb": 1490, "base_url": "https://everyayah.com/data/Muhammad_Jibreel_128kbps"},
+  {"id": "shaatree", "name_ar": "أبو بكر الشاطري", "style_ar": "حفص عن عاصم • مرتّل", "category": "murattal", "approx_mb": 1410, "base_url": "https://everyayah.com/data/Abu_Bakr_Ash-Shaatree_128kbps"},
+  {"id": "ghamadi", "name_ar": "سعد الغامدي", "style_ar": "حفص عن عاصم • مرتّل (خفيف)", "category": "murattal", "approx_mb": 440, "base_url": "https://everyayah.com/data/Ghamadi_40kbps"},
+  {"id": "ali-jaber", "name_ar": "علي جابر", "style_ar": "حفص عن عاصم • مرتّل", "category": "murattal", "approx_mb": 730, "base_url": "https://everyayah.com/data/Ali_Jaber_64kbps"},
+  {"id": "tablaway", "name_ar": "محمد محمود الطبلاوي", "style_ar": "حفص عن عاصم • مرتّل", "category": "murattal", "approx_mb": 1700, "base_url": "https://everyayah.com/data/Mohammad_al_Tablaway_128kbps"},
+  {"id": "mustafa-ismail", "name_ar": "مصطفى إسماعيل", "style_ar": "حفص عن عاصم • مرتّل", "category": "murattal", "approx_mb": 1660, "by_sura": true, "base_url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1"},
+  {"id": "banna", "name_ar": "محمود علي البنا", "style_ar": "حفص عن عاصم • مرتّل (خفيف)", "category": "murattal", "approx_mb": 380, "base_url": "https://everyayah.com/data/mahmoud_ali_al_banna_32kbps"},
+  {"id": "ahmed-neana", "name_ar": "أحمد نعينع", "style_ar": "حفص عن عاصم • مرتّل", "category": "murattal", "approx_mb": 1740, "base_url": "https://everyayah.com/data/Ahmed_Neana_128kbps"},
+  {"id": "qahtanee", "name_ar": "خالد القحطاني", "style_ar": "حفص عن عاصم • مرتّل", "category": "murattal", "approx_mb": 2320, "base_url": "https://everyayah.com/data/Khaalid_Abdullaah_al-Qahtaanee_192kbps"},
+  {"id": "budair", "name_ar": "صلاح البدير", "style_ar": "حفص عن عاصم • مرتّل", "category": "murattal", "approx_mb": 1300, "base_url": "https://everyayah.com/data/Salah_Al_Budair_128kbps"},
+  {"id": "juhaynee", "name_ar": "عبد الله عواد الجهني", "style_ar": "حفص عن عاصم • مرتّل", "category": "murattal", "approx_mb": 1180, "base_url": "https://everyayah.com/data/Abdullaah_3awwaad_Al-Juhaynee_128kbps"},
+
+  {"id": "husary-mujawwad", "name_ar": "محمود خليل الحصري", "style_ar": "حفص عن عاصم • مجوّد", "category": "mujawwad", "approx_mb": 3470, "base_url": "https://everyayah.com/data/Husary_128kbps_Mujawwad"},
+  {"id": "minshawy-mujawwad", "name_ar": "محمد صديق المنشاوي", "style_ar": "حفص عن عاصم • مجوّد", "category": "mujawwad", "approx_mb": 4910, "base_url": "https://everyayah.com/data/Minshawy_Mujawwad_192kbps"},
+  {"id": "abdulbasit-mujawwad", "name_ar": "عبد الباسط عبد الصمد", "style_ar": "حفص عن عاصم • مجوّد", "category": "mujawwad", "approx_mb": 3380, "base_url": "https://everyayah.com/data/Abdul_Basit_Mujawwad_128kbps"},
+
+  {"id": "husary-muallim", "name_ar": "محمود خليل الحصري", "style_ar": "المصحف المعلّم (للحفظ)", "category": "muallim", "approx_mb": 2750, "base_url": "https://everyayah.com/data/Husary_Muallim_128kbps"},
+  {"id": "minshawy-teacher", "name_ar": "محمد صديق المنشاوي", "style_ar": "المصحف المعلّم (ترديد الأطفال)", "category": "muallim", "approx_mb": 3150, "base_url": "https://everyayah.com/data/Minshawy_Teacher_128kbps"},
+  {"id": "ayman-sowaid", "name_ar": "أيمن رشدي سويد", "style_ar": "تجويد وتعليم القراءة", "category": "muallim", "approx_mb": 1190, "base_url": "https://everyayah.com/data/Ayman_Sowaid_64kbps"},
+
+  {"id": "ibrahim-dosari-warsh", "name_ar": "إبراهيم الدوسري", "style_ar": "رواية ورش عن نافع", "category": "warsh", "approx_mb": 2180, "base_url": "https://everyayah.com/data/warsh/warsh_ibrahim_aldosary_128kbps"},
+  {"id": "yassin-warsh", "name_ar": "ياسين الجزائري", "style_ar": "رواية ورش عن نافع", "category": "warsh", "approx_mb": 670, "base_url": "https://everyayah.com/data/warsh/warsh_yassin_al_jazaery_64kbps"}
+]

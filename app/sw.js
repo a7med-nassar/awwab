@@ -1,4 +1,4 @@
-const FILES = {"assets/index-7a3fhtTf.js":"5bd09536cc8b","assets/index-CWS-Pmml.css":"26ce02cd60c2","content/adhkar.json":"c7941e04cc30","content/hadiths.json":"0fdea2618683","content/quran-meta.json":"7a15e0828971","content/quran-uthmani.txt":"4b91f9e6e8ac","content/sunnah-sources.json":"f8f4aa67c1d0","content/tafsir-moyassar.txt":"5a012172d061","content/tasbih.json":"e277b74f6cfc","fonts/amiri_quran.ttf":"e2a47644762d","fonts/kfgqpc_hafs_bold.ttf":"f1e6f7105a1f","fonts/scheherazade_medium.ttf":"060b801307ec","icon-180.png":"5f83e3d1ff85","icon-192.png":"681019346446","icon-512.png":"edeba048dbcd","icons/mihrab.svg":"17de7f65ec18","index.html":"1dc94899227b","manifest.webmanifest":"59e387d1ffa8"};
+const FILES = {"assets/index-CVRfhk2O.js":"558466427f1b","assets/index-JAniXXrF.css":"be957d26820d","content/adhkar.json":"c7941e04cc30","content/cuts/mustafa-ismail.txt":"51285a16d39c","content/cuts/raad-kurdi.txt":"03a95049b240","content/hadiths.json":"0fdea2618683","content/ibtihalat.json":"758852648a07","content/lessons.json":"7eaf2773d5b3","content/mends.txt":"438d1bf54227","content/quran-meta.json":"7a15e0828971","content/quran-uthmani.txt":"4b91f9e6e8ac","content/reciters.json":"37132096a85e","content/share.json":"c68475f61028","content/sunnah-sources.json":"f8f4aa67c1d0","content/tafsir-moyassar.txt":"5a012172d061","content/tasbih.json":"e277b74f6cfc","fonts/amiri_quran.ttf":"e2a47644762d","fonts/kfgqpc_hafs_bold.ttf":"f1e6f7105a1f","fonts/scheherazade_medium.ttf":"060b801307ec","icon-180.png":"5f83e3d1ff85","icon-192.png":"681019346446","icon-512.png":"edeba048dbcd","icons/mihrab.svg":"17de7f65ec18","index.html":"c03b6476624c","manifest.webmanifest":"59e387d1ffa8"};
 const CACHE = 'awwab', key = f => new URL(f + '?v=' + FILES[f], registration.scope).href;
 // All or nothing: a version that did not arrive whole is never used, and the one before it goes on working.
 self.addEventListener('install', e => e.waitUntil((async () => {
@@ -14,6 +14,11 @@ self.addEventListener('activate', e => e.waitUntil((async () => {
   for (const r of await cache.keys()) if (!keep.has(r.url)) await cache.delete(r);
   await clients.claim();
 })()));
+// Safari shows a notice by itself since 18.4. Before that, and in every other browser, this does.
+self.addEventListener('push', e => { const n = e.data?.json().notification; if (n) e.waitUntil(registration.showNotification(n.title, { body: n.body, lang: n.lang, dir: n.dir, tag: n.tag, icon: 'icon-192.png', data: new URL(n.navigate).search })); });
+self.addEventListener('notificationclick', e => { e.notification.close(); const to = registration.scope + (e.notification.data || ''); e.waitUntil((async () => {
+  const [open] = await clients.matchAll({ type: 'window' }); if (!open) return clients.openWindow(to); open.postMessage({ go: to }); return open.focus();
+})()); });
 self.addEventListener('fetch', e => {
   const u = new URL(e.request.url); if (e.request.method !== 'GET' || !u.href.startsWith(registration.scope)) return;
   const f = e.request.mode === 'navigate' ? 'index.html' : decodeURIComponent(u.href.split(/[?#]/)[0].slice(registration.scope.length)); if (!(f in FILES)) return;
