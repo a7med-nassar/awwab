@@ -1,11 +1,13 @@
-const FILES = {"assets/index-D3U05nLY.js":"9569ebbff4b3","assets/index-JAniXXrF.css":"be957d26820d","content/adhkar.json":"c7941e04cc30","content/cuts/mustafa-ismail.txt":"51285a16d39c","content/cuts/raad-kurdi.txt":"03a95049b240","content/hadiths.json":"0fdea2618683","content/ibtihalat.json":"758852648a07","content/lessons.json":"7eaf2773d5b3","content/mends.txt":"438d1bf54227","content/quran-meta.json":"7a15e0828971","content/quran-uthmani.txt":"4b91f9e6e8ac","content/reciters.json":"37132096a85e","content/share.json":"c68475f61028","content/sunnah-sources.json":"f8f4aa67c1d0","content/tafsir-moyassar.txt":"5a012172d061","content/tasbih.json":"e277b74f6cfc","fonts/amiri_quran.ttf":"e2a47644762d","fonts/kfgqpc_hafs_bold.ttf":"f1e6f7105a1f","fonts/scheherazade_medium.ttf":"060b801307ec","icon-180.png":"5f83e3d1ff85","icon-192.png":"681019346446","icon-512.png":"edeba048dbcd","icons/mihrab.svg":"17de7f65ec18","index.html":"945393ddf317","manifest.webmanifest":"59e387d1ffa8"};
+const FILES = {"assets/index-ChV4cdbL.js":"f9308a8c1016","assets/index-JAniXXrF.css":"be957d26820d","content/adhkar.json":"c7941e04cc30","content/cuts/mustafa-ismail.txt":"51285a16d39c","content/cuts/raad-kurdi.txt":"03a95049b240","content/hadiths.json":"0fdea2618683","content/ibtihalat.json":"758852648a07","content/lessons.json":"7eaf2773d5b3","content/mends.txt":"438d1bf54227","content/quran-meta.json":"7a15e0828971","content/quran-uthmani.txt":"4b91f9e6e8ac","content/reciters.json":"37132096a85e","content/share.json":"c68475f61028","content/sunnah-sources.json":"f8f4aa67c1d0","content/tafsir-moyassar.txt":"5a012172d061","content/tasbih.json":"e277b74f6cfc","fonts/amiri_quran.ttf":"e2a47644762d","fonts/kfgqpc_hafs_bold.ttf":"f1e6f7105a1f","fonts/scheherazade_medium.ttf":"060b801307ec","icon-180.png":"5f83e3d1ff85","icon-192.png":"681019346446","icon-512.png":"edeba048dbcd","icons/mihrab.svg":"17de7f65ec18","index.html":"54fd474957b2","manifest.webmanifest":"59e387d1ffa8"};
 const CACHE = 'awwab', key = f => new URL(f + '?v=' + FILES[f], registration.scope).href;
 // All or nothing: a version that did not arrive whole is never used, and the one before it goes on working.
 self.addEventListener('install', e => e.waitUntil((async () => {
   const cache = await caches.open(CACHE);
   await Promise.all(Object.keys(FILES).map(async f => {
     if (await cache.match(key(f))) return;
-    const r = await fetch(key(f), { cache: 'no-cache' }); if (!r.ok) throw new Error(f + ' ' + r.status); await cache.put(key(f), r);
+    const r = await fetch(key(f), { cache: 'no-cache' }); if (!r.ok) throw new Error(f + ' ' + r.status);
+    // Cloudflare answers index.html by way of its folder, and a page cannot be opened from an answer that was sent on.
+    await cache.put(key(f), r.redirected ? new Response(await r.blob(), { headers: { 'Content-Type': r.headers.get('Content-Type') } }) : r);
   }));
 })()));
 self.addEventListener('message', e => { if (e.data === 'go') self.skipWaiting(); });
