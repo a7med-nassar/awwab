@@ -1,7 +1,7 @@
 {
   "name": "أوّاب",
   "short_name": "أوّاب",
-  "description": "مواقيت الصلاة والمصحف والأذكار، على موبايلك ومن غير نت.",
+  "description": "مواقيت الصلاة والمصحف والأذكار، على هاتفك ودون إنترنت.",
   "lang": "ar", "dir": "rtl",
   "id": "./", "start_url": "./", "scope": "./",
   "display": "standalone", "orientation": "any",
