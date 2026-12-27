@@ -10,7 +10,7 @@
           "id": "wudu_1",
           "number": 1,
           "title": "النية والتسمية",
-          "mediaAsset": "learn/media/wudu_hands.webp",
+          "mediaAsset": "learn/media/wudu_intention.webp",
           "audioAsset": "",
           "ruling": {
             "id": "ruling_wudu_1",
@@ -19,8 +19,14 @@
             "consensus": "disputed",
             "agreedSummary": "النية مشروعة باتفاق، والتسمية مشروعة في أول الوضوء.",
             "madhhabs": [
-              { "school": "الحنفية والمالكية والشافعية", "view": "التسمية سنة مؤكدة، والوضوء صحيح لو نسيتها." },
-              { "school": "الحنابلة", "view": "التسمية واجبة مع الذكر، وتسقط بالنسيان." }
+              {
+                "school": "الحنفية والمالكية والشافعية",
+                "view": "التسمية سنة مؤكدة، والوضوء صحيح لو نسيتها."
+              },
+              {
+                "school": "الحنابلة",
+                "view": "التسمية واجبة مع الذكر، وتسقط بالنسيان."
+              }
             ],
             "ayahRefs": [],
             "source": "دار الإفتاء المصرية — باب الطهارة",
@@ -51,7 +57,7 @@
           "id": "wudu_3",
           "number": 3,
           "title": "المضمضة",
-          "mediaAsset": "learn/media/wudu_hands.webp",
+          "mediaAsset": "learn/media/wudu_mouth.webp",
           "audioAsset": "",
           "ruling": {
             "id": "ruling_wudu_3",
@@ -60,8 +66,14 @@
             "consensus": "disputed",
             "agreedSummary": "المضمضة مشروعة في الوضوء وثابتة في فعل النبي ﷺ.",
             "madhhabs": [
-              { "school": "الحنفية والمالكية والشافعية", "view": "المضمضة سنة مؤكدة في الوضوء وليست فرضًا." },
-              { "school": "الحنابلة", "view": "المضمضة واجبة في الوضوء لأن الفم من الوجه." }
+              {
+                "school": "الحنفية والمالكية والشافعية",
+                "view": "المضمضة سنة مؤكدة في الوضوء وليست فرضًا."
+              },
+              {
+                "school": "الحنابلة",
+                "view": "المضمضة واجبة في الوضوء لأن الفم من الوجه."
+              }
             ],
             "ayahRefs": [],
             "source": "دار الإفتاء المصرية — سنن وفرائض الوضوء",
@@ -73,7 +85,7 @@
           "id": "wudu_4",
           "number": 4,
           "title": "الاستنشاق والاستنثار",
-          "mediaAsset": "learn/media/wudu_hands.webp",
+          "mediaAsset": "learn/media/wudu_nose.webp",
           "audioAsset": "",
           "ruling": {
             "id": "ruling_wudu_4",
@@ -82,8 +94,14 @@
             "consensus": "disputed",
             "agreedSummary": "الاستنشاق والاستنثار مشروعان في الوضوء، ويُنهى عن المبالغة فيهما للصائم.",
             "madhhabs": [
-              { "school": "الحنفية والمالكية والشافعية", "view": "سنة مؤكدة في الوضوء." },
-              { "school": "الحنابلة", "view": "واجب في الوضوء." }
+              {
+                "school": "الحنفية والمالكية والشافعية",
+                "view": "سنة مؤكدة في الوضوء."
+              },
+              {
+                "school": "الحنابلة",
+                "view": "واجب في الوضوء."
+              }
             ],
             "ayahRefs": [],
             "source": "دار الإفتاء المصرية — باب الطهارة",
@@ -95,7 +113,7 @@
           "id": "wudu_5",
           "number": 5,
           "title": "غسل الوجه",
-          "mediaAsset": "learn/media/wudu_hands.webp",
+          "mediaAsset": "learn/media/wudu_face.webp",
           "audioAsset": "",
           "ruling": {
             "id": "ruling_wudu_5",
@@ -105,7 +123,12 @@
             "agreedSummary": "غسل الوجه كاملًا فرض وركن من أركان الوضوء بنص القرآن الكريم (المائدة: ٦).",
             "madhhabs": [],
             "ayahRefs": [
-              { "sura": 5, "from": 6, "to": 6, "skip": 0 }
+              {
+                "sura": 5,
+                "from": 6,
+                "to": 6,
+                "skip": 0
+              }
             ],
             "source": "الأزهر الشريف ودار الإفتاء المصرية",
             "fatwaNumber": "المائدة: ٦ — متفق عليه بين المذاهب",
@@ -116,7 +139,7 @@
           "id": "wudu_6",
           "number": 6,
           "title": "غسل اليدين إلى المرفقين",
-          "mediaAsset": "learn/media/wudu_hands.webp",
+          "mediaAsset": "learn/media/wudu_arms.webp",
           "audioAsset": "",
           "ruling": {
             "id": "ruling_wudu_6",
@@ -135,7 +158,7 @@
           "id": "wudu_7",
           "number": 7,
           "title": "مسح الرأس",
-          "mediaAsset": "learn/media/wudu_hands.webp",
+          "mediaAsset": "learn/media/wudu_head.webp",
           "audioAsset": "",
           "ruling": {
             "id": "ruling_wudu_7",
@@ -144,9 +167,18 @@
             "consensus": "disputed",
             "agreedSummary": "أصل مسح الرأس فرض بالاتفاق، والخلاف في القدر المجزئ منه.",
             "madhhabs": [
-              { "school": "الشافعية", "view": "يجزئ مسح أقل ما يقع عليه اسم المسح من الرأس، والأكمل مسح الكل." },
-              { "school": "الحنفية", "view": "الفرض مسح ربع الرأس." },
-              { "school": "المالكية والحنابلة", "view": "يجب استيعاب جميع الرأس بالمسح." }
+              {
+                "school": "الشافعية",
+                "view": "يجزئ مسح أقل ما يقع عليه اسم المسح من الرأس، والأكمل مسح الكل."
+              },
+              {
+                "school": "الحنفية",
+                "view": "الفرض مسح ربع الرأس."
+              },
+              {
+                "school": "المالكية والحنابلة",
+                "view": "يجب استيعاب جميع الرأس بالمسح."
+              }
             ],
             "ayahRefs": [],
             "source": "دار الإفتاء المصرية — أحكام مسح الرأس",
@@ -158,7 +190,7 @@
           "id": "wudu_8",
           "number": 8,
           "title": "مسح الأذنين",
-          "mediaAsset": "learn/media/wudu_hands.webp",
+          "mediaAsset": "learn/media/wudu_ears.webp",
           "audioAsset": "",
           "ruling": {
             "id": "ruling_wudu_8",
@@ -167,8 +199,14 @@
             "consensus": "disputed",
             "agreedSummary": "مسح الأذنين ظاهرًا وباطنًا مشروع مع مسح الرأس.",
             "madhhabs": [
-              { "school": "الحنفية والمالكية والشافعية", "view": "مسح الأذنين سنة في الوضوء." },
-              { "school": "الحنابلة", "view": "الأذنان من الرأس فيجب مسحهما معه." }
+              {
+                "school": "الحنفية والمالكية والشافعية",
+                "view": "مسح الأذنين سنة في الوضوء."
+              },
+              {
+                "school": "الحنابلة",
+                "view": "الأذنان من الرأس فيجب مسحهما معه."
+              }
             ],
             "ayahRefs": [],
             "source": "دار الإفتاء المصرية — سنن الوضوء",
@@ -207,7 +245,7 @@
           "id": "ghusl_1",
           "number": 1,
           "title": "النية والتسمية",
-          "mediaAsset": "learn/media/wudu_hands.webp",
+          "mediaAsset": "learn/media/ghusl_intention.webp",
           "audioAsset": "",
           "ruling": {
             "id": "ruling_ghusl_1",
@@ -216,11 +254,22 @@
             "consensus": "disputed",
             "agreedSummary": "تعميم البدن بالماء فرض بالاتفاق، والنية فرض عند الجمهور.",
             "madhhabs": [
-              { "school": "المالكية والشافعية والحنابلة", "view": "النية ركن لا يصح الغسل بدونها." },
-              { "school": "الحنفية", "view": "النية سنة، ويجب مع تعميم البدن المضمضة والاستنشاق." }
+              {
+                "school": "المالكية والشافعية والحنابلة",
+                "view": "النية ركن لا يصح الغسل بدونها."
+              },
+              {
+                "school": "الحنفية",
+                "view": "النية سنة، ويجب مع تعميم البدن المضمضة والاستنشاق."
+              }
             ],
             "ayahRefs": [
-              { "sura": 5, "from": 6, "to": 6, "skip": 0 }
+              {
+                "sura": 5,
+                "from": 6,
+                "to": 6,
+                "skip": 0
+              }
             ],
             "source": "دار الإفتاء المصرية — أركان الغسل",
             "fatwaNumber": "فتوى رقم ٥٦٥٥ — صحيح البخاري (ح ١)",
@@ -250,7 +299,7 @@
           "id": "ghusl_3",
           "number": 3,
           "title": "الوضوء قبل الغسل",
-          "mediaAsset": "learn/media/wudu_hands.webp",
+          "mediaAsset": "learn/media/ghusl_wudu.webp",
           "audioAsset": "",
           "ruling": {
             "id": "ruling_ghusl_3",
@@ -269,7 +318,7 @@
           "id": "ghusl_4",
           "number": 4,
           "title": "المضمضة والاستنشاق",
-          "mediaAsset": "learn/media/wudu_hands.webp",
+          "mediaAsset": "learn/media/wudu_mouth.webp",
           "audioAsset": "",
           "ruling": {
             "id": "ruling_ghusl_4",
@@ -278,8 +327,14 @@
             "consensus": "disputed",
             "agreedSummary": "المضمضة والاستنشاق مطلوبان في الغسل الكامل باتفاق.",
             "madhhabs": [
-              { "school": "الحنفية والحنابلة", "view": "المضمضة والاستنشاق واجبان في الغسل." },
-              { "school": "المالكية والشافعية", "view": "سنة مؤكدة في الغسل وليستا فرضًا." }
+              {
+                "school": "الحنفية والحنابلة",
+                "view": "المضمضة والاستنشاق واجبان في الغسل."
+              },
+              {
+                "school": "المالكية والشافعية",
+                "view": "سنة مؤكدة في الغسل وليستا فرضًا."
+              }
             ],
             "ayahRefs": [],
             "source": "دار الإفتاء المصرية — فرائض وسنن الغسل",
@@ -291,7 +346,7 @@
           "id": "ghusl_5",
           "number": 5,
           "title": "إفاضة الماء على الرأس ٣ مرات",
-          "mediaAsset": "learn/media/wudu_hands.webp",
+          "mediaAsset": "learn/media/ghusl_head.webp",
           "audioAsset": "",
           "ruling": {
             "id": "ruling_ghusl_5",
@@ -310,7 +365,7 @@
           "id": "ghusl_6",
           "number": 6,
           "title": "تعميم سائر الجسد بالماء",
-          "mediaAsset": "learn/media/wudu_feet.webp",
+          "mediaAsset": "learn/media/ghusl_body.webp",
           "audioAsset": "",
           "ruling": {
             "id": "ruling_ghusl_6",
@@ -337,7 +392,7 @@
           "id": "tayammum_1",
           "number": 1,
           "title": "متى يشرع والنية",
-          "mediaAsset": "learn/media/wudu_hands.webp",
+          "mediaAsset": "learn/media/tayammum_intention.webp",
           "audioAsset": "",
           "ruling": {
             "id": "ruling_tayammum_1",
@@ -347,7 +402,12 @@
             "agreedSummary": "التيمم مشروع عند فقد الماء أو العجز عن استعماله لمرض أو برد شديد يُخشى منه الضرر، مع النية.",
             "madhhabs": [],
             "ayahRefs": [
-              { "sura": 5, "from": 6, "to": 6, "skip": 0 }
+              {
+                "sura": 5,
+                "from": 6,
+                "to": 6,
+                "skip": 0
+              }
             ],
             "source": "دار الإفتاء المصرية",
             "fatwaNumber": "فتوى رقم ٥٩١٩ و ٣١٦١ — المائدة: ٦",
@@ -358,7 +418,7 @@
           "id": "tayammum_2",
           "number": 2,
           "title": "الضربة الأولى ومسح الوجه",
-          "mediaAsset": "learn/media/wudu_hands.webp",
+          "mediaAsset": "learn/media/tayammum_earth.webp",
           "audioAsset": "",
           "ruling": {
             "id": "ruling_tayammum_2",
@@ -377,7 +437,7 @@
           "id": "tayammum_3",
           "number": 3,
           "title": "مسح اليدين",
-          "mediaAsset": "learn/media/wudu_hands.webp",
+          "mediaAsset": "learn/media/tayammum_hands.webp",
           "audioAsset": "",
           "ruling": {
             "id": "ruling_tayammum_3",
@@ -386,9 +446,18 @@
             "consensus": "disputed",
             "agreedSummary": "مسح اليدين ركن في التيمم، والخلاف في عدد الضربات وحدّ المسح.",
             "madhhabs": [
-              { "school": "الحنفية والشافعية", "view": "ضربتان: الأولى للوجه والثانية لليدين إلى المرفقين." },
-              { "school": "المالكية", "view": "الفرض إلى الكوعين (الرسغين) والسنة إلى المرفقين بضربتين." },
-              { "school": "الحنابلة", "view": "ضربة واحدة للوجه والكفين إلى الرسغين." }
+              {
+                "school": "الحنفية والشافعية",
+                "view": "ضربتان: الأولى للوجه والثانية لليدين إلى المرفقين."
+              },
+              {
+                "school": "المالكية",
+                "view": "الفرض إلى الكوعين (الرسغين) والسنة إلى المرفقين بضربتين."
+              },
+              {
+                "school": "الحنابلة",
+                "view": "ضربة واحدة للوجه والكفين إلى الرسغين."
+              }
             ],
             "ayahRefs": [],
             "source": "دار الإفتاء المصرية — كيفية التيمم",
@@ -400,7 +469,7 @@
           "id": "tayammum_4",
           "number": 4,
           "title": "نواقض التيمم",
-          "mediaAsset": "learn/media/wudu_hands.webp",
+          "mediaAsset": "learn/media/tayammum_water.webp",
           "audioAsset": "",
           "ruling": {
             "id": "ruling_tayammum_4",
@@ -427,8 +496,8 @@
           "id": "hayd_1",
           "number": 1,
           "title": "أحكام العبادة وقت العذر",
-          "mediaAsset": "learn/media/salah_qiyam_female.webp",
-          "mediaAssetFemale": "learn/media/salah_qiyam_female.webp",
+          "mediaAsset": "learn/media/hayd_dhikr.webp",
+          "mediaAssetFemale": "learn/media/hayd_dhikr.webp",
           "audioAsset": "",
           "ruling": {
             "id": "ruling_hayd_1",
@@ -447,8 +516,8 @@
           "id": "hayd_2",
           "number": 2,
           "title": "علامة الطهر من الحيض",
-          "mediaAsset": "learn/media/salah_qiyam_female.webp",
-          "mediaAssetFemale": "learn/media/salah_qiyam_female.webp",
+          "mediaAsset": "learn/media/hayd_purity.webp",
+          "mediaAssetFemale": "learn/media/hayd_purity.webp",
           "audioAsset": "",
           "ruling": {
             "id": "ruling_hayd_2",
@@ -467,7 +536,7 @@
           "id": "hayd_3",
           "number": 3,
           "title": "كيفية الغسل من الحيض والنفاس",
-          "mediaAsset": "learn/media/wudu_hands.webp",
+          "mediaAsset": "learn/media/ghusl_head.webp",
           "audioAsset": "",
           "ruling": {
             "id": "ruling_hayd_3",
@@ -480,13 +549,14 @@
             "source": "دار الإفتاء المصرية",
             "fatwaNumber": "فتوى رقم ٥٦٥٥ — صحيح البخاري (ح ٣١٤) ومسلم (ح ٣٣٢)",
             "reviewStatus": "reviewed"
-          }
+          },
+          "mediaAssetFemale": "learn/media/ghusl_head.webp"
         },
         {
           "id": "hayd_4",
           "number": 4,
           "title": "الاكتفاء بالغسل عن الوضوء واجتماع الجنابة والحيض",
-          "mediaAsset": "learn/media/wudu_hands.webp",
+          "mediaAsset": "learn/media/ghusl_body.webp",
           "audioAsset": "",
           "ruling": {
             "id": "ruling_hayd_4",
@@ -499,7 +569,8 @@
             "source": "دار الإفتاء المصرية",
             "fatwaNumber": "فتوى رقم ٥٤٣٨ و ٥٦٥٥",
             "reviewStatus": "reviewed"
-          }
+          },
+          "mediaAssetFemale": "learn/media/ghusl_body.webp"
         },
         {
           "id": "hayd_5",
@@ -514,14 +585,21 @@
             "consensus": "disputed",
             "agreedSummary": "لا توجب الغسل باتفاق، والمفتى به في دار الإفتاء أنها طاهرة وتنقض الوضوء.",
             "madhhabs": [
-              { "school": "الحنفية والحنابلة والمفتى به", "view": "طاهرة لا تنجّس الثياب لكنها تنقض الوضوء." },
-              { "school": "المالكية", "view": "لا تنقض الوضوء عند بعض فقهائهم إذا كانت معتادة مستمرة." }
+              {
+                "school": "الحنفية والحنابلة والمفتى به",
+                "view": "طاهرة لا تنجّس الثياب لكنها تنقض الوضوء."
+              },
+              {
+                "school": "المالكية",
+                "view": "لا تنقض الوضوء عند بعض فقهائهم إذا كانت معتادة مستمرة."
+              }
             ],
             "ayahRefs": [],
             "source": "دار الإفتاء المصرية",
             "fatwaNumber": "فتوى رقم ٤٠٠٦",
             "reviewStatus": "reviewed"
-          }
+          },
+          "mediaAssetFemale": "learn/media/wudu_hands.webp"
         }
       ]
     },
@@ -535,8 +613,8 @@
           "id": "salah_1",
           "number": 1,
           "title": "استقبال القبلة وتكبيرة الإحرام",
-          "mediaAsset": "learn/media/salah_qiyam.webp",
-          "mediaAssetFemale": "learn/media/salah_qiyam_female.webp",
+          "mediaAsset": "learn/media/salah_takbir.webp",
+          "mediaAssetFemale": "learn/media/salah_takbir_female.webp",
           "audioAsset": "",
           "ruling": {
             "id": "ruling_salah_1",
@@ -565,11 +643,22 @@
             "consensus": "disputed",
             "agreedSummary": "القيام في الفرض للقادر وقراءة القرآن فيه ركن بالاتفاق.",
             "madhhabs": [
-              { "school": "المالكية والشافعية والحنابلة", "view": "قراءة الفاتحة بعينها ركن في كل ركعة للمنفرد والإمام." },
-              { "school": "الحنفية", "view": "الفرض مطلق القراءة، وتعيين الفاتحة واجب." }
+              {
+                "school": "المالكية والشافعية والحنابلة",
+                "view": "قراءة الفاتحة بعينها ركن في كل ركعة للمنفرد والإمام."
+              },
+              {
+                "school": "الحنفية",
+                "view": "الفرض مطلق القراءة، وتعيين الفاتحة واجب."
+              }
             ],
             "ayahRefs": [
-              { "sura": 1, "from": 1, "to": 7, "skip": 0 }
+              {
+                "sura": 1,
+                "from": 1,
+                "to": 7,
+                "skip": 0
+              }
             ],
             "source": "دار الإفتاء المصرية والأزهر الشريف",
             "fatwaNumber": "صحيح البخاري (ح ٧٥٦) ومسلم (ح ٣٩٤)",
@@ -600,8 +689,8 @@
           "id": "salah_4",
           "number": 4,
           "title": "الرفع من الركوع والاعتدال",
-          "mediaAsset": "learn/media/salah_qiyam.webp",
-          "mediaAssetFemale": "learn/media/salah_qiyam_female.webp",
+          "mediaAsset": "learn/media/salah_itidal.webp",
+          "mediaAssetFemale": "learn/media/salah_itidal_female.webp",
           "audioAsset": "",
           "ruling": {
             "id": "ruling_salah_4",
@@ -640,8 +729,8 @@
           "id": "salah_6",
           "number": 6,
           "title": "الجلسة بين السجدتين",
-          "mediaAsset": "learn/media/salah_sujud.webp",
-          "mediaAssetFemale": "learn/media/salah_sujud_female.webp",
+          "mediaAsset": "learn/media/salah_jalsa.webp",
+          "mediaAssetFemale": "learn/media/salah_jalsa_female.webp",
           "audioAsset": "",
           "ruling": {
             "id": "ruling_salah_6",
@@ -660,8 +749,8 @@
           "id": "salah_7",
           "number": 7,
           "title": "التشهد والجلوس الأخير",
-          "mediaAsset": "learn/media/salah_qiyam.webp",
-          "mediaAssetFemale": "learn/media/salah_qiyam_female.webp",
+          "mediaAsset": "learn/media/salah_tashahhud.webp",
+          "mediaAssetFemale": "learn/media/salah_tashahhud_female.webp",
           "audioAsset": "",
           "ruling": {
             "id": "ruling_salah_7",
@@ -670,8 +759,14 @@
             "consensus": "disputed",
             "agreedSummary": "الجلوس الأخير ركن باتفاق، والخلاف في ركنية لفظ التشهد والصلاة الإبراهيمية.",
             "madhhabs": [
-              { "school": "الشافعية والحنابلة", "view": "التشهد الأخير والصلاة على النبي ﷺ فيه ركنان." },
-              { "school": "الحنفية والمالكية", "view": "الجلوس الأخير فرض، وقراءة التشهد واجبة (حنفية) أو سنة مؤكدة (مالكية)." }
+              {
+                "school": "الشافعية والحنابلة",
+                "view": "التشهد الأخير والصلاة على النبي ﷺ فيه ركنان."
+              },
+              {
+                "school": "الحنفية والمالكية",
+                "view": "الجلوس الأخير فرض، وقراءة التشهد واجبة (حنفية) أو سنة مؤكدة (مالكية)."
+              }
             ],
             "ayahRefs": [],
             "source": "دار الإفتاء المصرية — أركان الصلاة",
@@ -683,8 +778,8 @@
           "id": "salah_8",
           "number": 8,
           "title": "التسليم",
-          "mediaAsset": "learn/media/salah_qiyam.webp",
-          "mediaAssetFemale": "learn/media/salah_qiyam_female.webp",
+          "mediaAsset": "learn/media/salah_salam.webp",
+          "mediaAssetFemale": "learn/media/salah_salam_female.webp",
           "audioAsset": "",
           "ruling": {
             "id": "ruling_salah_8",
@@ -693,9 +788,18 @@
             "consensus": "disputed",
             "agreedSummary": "التسليمة الأولى للتحلل من الصلاة ركن عند الجمهور.",
             "madhhabs": [
-              { "school": "المالكية والشافعية", "view": "التسليمة الأولى ركن، والثانية سنة." },
-              { "school": "الحنابلة", "view": "التسليمتان معًا ركن في الفريضة." },
-              { "school": "الحنفية", "view": "التسليم واجب، وتصح الصلاة بأي فعل منافٍ بعد القعود الأخير." }
+              {
+                "school": "المالكية والشافعية",
+                "view": "التسليمة الأولى ركن، والثانية سنة."
+              },
+              {
+                "school": "الحنابلة",
+                "view": "التسليمتان معًا ركن في الفريضة."
+              },
+              {
+                "school": "الحنفية",
+                "view": "التسليم واجب، وتصح الصلاة بأي فعل منافٍ بعد القعود الأخير."
+              }
             ],
             "ayahRefs": [],
             "source": "دار الإفتاء المصرية — صفة الصلاة",
