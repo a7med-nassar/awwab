@@ -1,0 +1,377 @@
+{
+  "lessons": [
+    {
+      "id": "wudu",
+      "title": "الوضوء",
+      "subtitle": "٩ خطوات بالترتيب",
+      "steps": [
+        {
+          "id": "wudu_1",
+          "number": 1,
+          "title": "النية والتسمية",
+          "mediaAsset": "learn/media/wudu_hands.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_wudu_1",
+            "isSample": true,
+            "text": "مثال، مش محتوى حقيقي — هنا يُكتب شرح بسيط بالمصري لخطوة النية والتسمية قبل بدء الوضوء بعد مراجعته.",
+            "consensus": "disputed",
+            "agreedSummary": "مثال، مش محتوى حقيقي — القدر المتفق عليه في هذه الخطوة يُكتب هنا بعد المراجعة.",
+            "madhhabs": [
+              { "school": "الجمهور", "view": "مثال، مش محتوى حقيقي — رأي الجمهور في حكم التسمية يُكتب هنا." },
+              { "school": "الحنابلة", "view": "مثال، مش محتوى حقيقي — رأي المذهب الحنبلي يُكتب هنا." }
+            ],
+            "ayahRefs": [],
+            "source": "مثال — دار الإفتاء المصرية",
+            "fatwaNumber": "يُضاف عند المراجعة",
+            "reviewStatus": "needs_scholar_review"
+          }
+        },
+        {
+          "id": "wudu_2",
+          "number": 2,
+          "title": "غسل الكفّين",
+          "mediaAsset": "learn/media/wudu_hands.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_wudu_2",
+            "isSample": true,
+            "text": "مثال، مش محتوى حقيقي — هنا يُكتب شرح غسل الكفّين ثلاث مرات وتخليل الأصابع بعد المراجعة.",
+            "consensus": "agreed",
+            "agreedSummary": "مثال، مش محتوى حقيقي — ملخص الحكم المتفق عليه.",
+            "madhhabs": [],
+            "ayahRefs": [],
+            "source": "مثال — الأزهر الشريف",
+            "fatwaNumber": "يُضاف عند المراجعة",
+            "reviewStatus": "needs_scholar_review"
+          }
+        },
+        {
+          "id": "wudu_3",
+          "number": 3,
+          "title": "المضمضة",
+          "mediaAsset": "learn/media/wudu_hands.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_wudu_3",
+            "isSample": true,
+            "text": "مثال، مش محتوى حقيقي — هنا يُكتب شرح خطوة المضمضة وكيفية أدائها بعد المراجعة.",
+            "consensus": "disputed",
+            "agreedSummary": "مثال، مش محتوى حقيقي — مشروعية المضمضة في الوضوء.",
+            "madhhabs": [
+              { "school": "الحنفية والمالكية والشافعية", "view": "مثال، مش محتوى حقيقي — رأي السنية يُكتب هنا." },
+              { "school": "الحنابلة", "view": "مثال، مش محتوى حقيقي — رأي الوجوب يُكتب هنا." }
+            ],
+            "ayahRefs": [],
+            "source": "مثال — دار الإفتاء المصرية",
+            "fatwaNumber": "يُضاف عند المراجعة",
+            "reviewStatus": "needs_scholar_review"
+          }
+        },
+        {
+          "id": "wudu_4",
+          "number": 4,
+          "title": "الاستنشاق والاستنثار",
+          "mediaAsset": "learn/media/wudu_hands.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_wudu_4",
+            "isSample": true,
+            "text": "مثال، مش محتوى حقيقي — هنا يُكتب شرح خطوة الاستنشاق والاستنثار بالماء بعد المراجعة.",
+            "consensus": "disputed",
+            "agreedSummary": "مثال، مش محتوى حقيقي — القدر المتفق عليه في الاستنشاق.",
+            "madhhabs": [
+              { "school": "الجمهور", "view": "مثال، مش محتوى حقيقي — رأي الجمهور يُكتب هنا." },
+              { "school": "الحنابلة", "view": "مثال، مش محتوى حقيقي — رأي الحنابلة يُكتب هنا." }
+            ],
+            "ayahRefs": [],
+            "source": "مثال — دار الإفتاء المصرية",
+            "fatwaNumber": "يُضاف عند المراجعة",
+            "reviewStatus": "needs_scholar_review"
+          }
+        },
+        {
+          "id": "wudu_5",
+          "number": 5,
+          "title": "غسل الوجه",
+          "mediaAsset": "learn/media/wudu_hands.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_wudu_5",
+            "isSample": true,
+            "text": "مثال، مش محتوى حقيقي — هنا يُكتب شرح حدود الوجه وغسله في الوضوء بعد المراجعة.",
+            "consensus": "agreed",
+            "agreedSummary": "مثال، مش محتوى حقيقي — فرضية غسل الوجه.",
+            "madhhabs": [],
+            "ayahRefs": [
+              { "sura": 5, "from": 6, "to": 6, "skip": 0 }
+            ],
+            "source": "مثال — الأزهر الشريف",
+            "fatwaNumber": "يُضاف عند المراجعة",
+            "reviewStatus": "needs_scholar_review"
+          }
+        },
+        {
+          "id": "wudu_6",
+          "number": 6,
+          "title": "غسل اليدين إلى المرفقين",
+          "mediaAsset": "learn/media/wudu_hands.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_wudu_6",
+            "isSample": true,
+            "text": "مثال، مش محتوى حقيقي — هنا يُكتب شرح غسل اليد اليمنى ثم اليسرى إلى المرفقين بعد المراجعة.",
+            "consensus": "agreed",
+            "agreedSummary": "مثال، مش محتوى حقيقي — فرضية غسل اليدين إلى المرفقين.",
+            "madhhabs": [],
+            "ayahRefs": [],
+            "source": "مثال — الأزهر الشريف",
+            "fatwaNumber": "يُضاف عند المراجعة",
+            "reviewStatus": "needs_scholar_review"
+          }
+        },
+        {
+          "id": "wudu_7",
+          "number": 7,
+          "title": "مسح الرأس",
+          "mediaAsset": "learn/media/wudu_hands.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_wudu_7",
+            "isSample": true,
+            "text": "مثال، مش محتوى حقيقي — هنا يُكتب شرح مسح الرأس في الوضوء بعد المراجعة.",
+            "consensus": "disputed",
+            "agreedSummary": "مثال، مش محتوى حقيقي — أصل مسح الرأس متفق عليه.",
+            "madhhabs": [
+              { "school": "الحنفية والشافعية", "view": "مثال، مش محتوى حقيقي — رأي مسح بعض الرأس يُكتب هنا." },
+              { "school": "المالكية والحنابلة", "view": "مثال، مش محتوى حقيقي — رأي مسح جميع الرأس يُكتب هنا." }
+            ],
+            "ayahRefs": [],
+            "source": "مثال — دار الإفتاء المصرية",
+            "fatwaNumber": "يُضاف عند المراجعة",
+            "reviewStatus": "needs_scholar_review"
+          }
+        },
+        {
+          "id": "wudu_8",
+          "number": 8,
+          "title": "مسح الأذنين",
+          "mediaAsset": "learn/media/wudu_hands.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_wudu_8",
+            "isSample": true,
+            "text": "مثال، مش محتوى حقيقي — هنا يُكتب شرح مسح الأذنين ظاهرًا وباطنًا بعد المراجعة.",
+            "consensus": "disputed",
+            "agreedSummary": "مثال، مش محتوى حقيقي — مشروعية مسح الأذنين في الوضوء.",
+            "madhhabs": [
+              { "school": "الجمهور", "view": "مثال، مش محتوى حقيقي — رأي الجمهور يُكتب هنا." },
+              { "school": "الحنابلة", "view": "مثال، مش محتوى حقيقي — رأي الحنابلة يُكتب هنا." }
+            ],
+            "ayahRefs": [],
+            "source": "مثال — دار الإفتاء المصرية",
+            "fatwaNumber": "يُضاف عند المراجعة",
+            "reviewStatus": "needs_scholar_review"
+          }
+        },
+        {
+          "id": "wudu_9",
+          "number": 9,
+          "title": "غسل الرجلين إلى الكعبين",
+          "mediaAsset": "learn/media/wudu_feet.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_wudu_9",
+            "isSample": true,
+            "text": "مثال، مش محتوى حقيقي — هنا يُكتب شرح غسل الرجل اليمنى ثم اليسرى إلى الكعبين وتخليل الأصابع بعد المراجعة.",
+            "consensus": "agreed",
+            "agreedSummary": "مثال، مش محتوى حقيقي — فرضية غسل الرجلين إلى الكعبين.",
+            "madhhabs": [],
+            "ayahRefs": [],
+            "source": "مثال — الأزهر الشريف",
+            "fatwaNumber": "يُضاف عند المراجعة",
+            "reviewStatus": "needs_scholar_review"
+          }
+        }
+      ]
+    },
+    {
+      "id": "salah",
+      "title": "الصلاة",
+      "subtitle": "خطوة بخطوة",
+      "steps": [
+        {
+          "id": "salah_1",
+          "number": 1,
+          "title": "استقبال القبلة وتكبيرة الإحرام",
+          "mediaAsset": "learn/media/salah_qiyam.webp",
+          "mediaAssetFemale": "learn/media/salah_qiyam_female.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_salah_1",
+            "isSample": true,
+            "text": "مثال، مش محتوى حقيقي — هنا يُكتب شرح الوقوف واستقبال القبلة وتكبيرة الإحرام بعد المراجعة.",
+            "consensus": "agreed",
+            "agreedSummary": "مثال، مش محتوى حقيقي — ركنية تكبيرة الإحرام واستقبال القبلة.",
+            "madhhabs": [],
+            "ayahRefs": [],
+            "source": "مثال — الأزهر الشريف",
+            "fatwaNumber": "يُضاف عند المراجعة",
+            "reviewStatus": "needs_scholar_review"
+          }
+        },
+        {
+          "id": "salah_2",
+          "number": 2,
+          "title": "القيام وقراءة الفاتحة",
+          "mediaAsset": "learn/media/salah_qiyam.webp",
+          "mediaAssetFemale": "learn/media/salah_qiyam_female.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_salah_2",
+            "isSample": true,
+            "text": "مثال، مش محتوى حقيقي — هنا يُكتب شرح القيام وقراءة الفاتحة وما تيسر من القرآن بعد المراجعة.",
+            "consensus": "disputed",
+            "agreedSummary": "مثال، مش محتوى حقيقي — أصل القراءة في القيام متفق عليه.",
+            "madhhabs": [
+              { "school": "الجمهور", "view": "مثال، مش محتوى حقيقي — رأي الجمهور في قراءة الفاتحة يُكتب هنا." },
+              { "school": "الحنفية", "view": "مثال، مش محتوى حقيقي — رأي الحنفية يُكتب هنا." }
+            ],
+            "ayahRefs": [
+              { "sura": 1, "from": 1, "to": 7, "skip": 0 }
+            ],
+            "source": "مثال — دار الإفتاء المصرية",
+            "fatwaNumber": "يُضاف عند المراجعة",
+            "reviewStatus": "needs_scholar_review"
+          }
+        },
+        {
+          "id": "salah_3",
+          "number": 3,
+          "title": "الركوع والطمأنينة",
+          "mediaAsset": "learn/media/salah_ruku.webp",
+          "mediaAssetFemale": "learn/media/salah_ruku_female.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_salah_3",
+            "isSample": true,
+            "text": "مثال، مش محتوى حقيقي — هنا يُكتب شرح هيئة الركوع والطمأنينة والذكر فيه بعد المراجعة.",
+            "consensus": "agreed",
+            "agreedSummary": "مثال، مش محتوى حقيقي — ركنية الركوع في الصلاة.",
+            "madhhabs": [],
+            "ayahRefs": [],
+            "source": "مثال — الأزهر الشريف",
+            "fatwaNumber": "يُضاف عند المراجعة",
+            "reviewStatus": "needs_scholar_review"
+          }
+        },
+        {
+          "id": "salah_4",
+          "number": 4,
+          "title": "الرفع من الركوع والاعتدال",
+          "mediaAsset": "learn/media/salah_qiyam.webp",
+          "mediaAssetFemale": "learn/media/salah_qiyam_female.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_salah_4",
+            "isSample": true,
+            "text": "مثال، مش محتوى حقيقي — هنا يُكتب شرح الرفع من الركوع والاعتدال قائمًا بعد المراجعة.",
+            "consensus": "agreed",
+            "agreedSummary": "مثال، مش محتوى حقيقي — مشروعية الاعتدال بعد الركوع.",
+            "madhhabs": [],
+            "ayahRefs": [],
+            "source": "مثال — الأزهر الشريف",
+            "fatwaNumber": "يُضاف عند المراجعة",
+            "reviewStatus": "needs_scholar_review"
+          }
+        },
+        {
+          "id": "salah_5",
+          "number": 5,
+          "title": "السجود على الأعضاء السبعة",
+          "mediaAsset": "learn/media/salah_sujud.webp",
+          "mediaAssetFemale": "learn/media/salah_sujud_female.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_salah_5",
+            "isSample": true,
+            "text": "مثال، مش محتوى حقيقي — هنا يُكتب شرح السجود والطمأنينة فيه بعد المراجعة.",
+            "consensus": "agreed",
+            "agreedSummary": "مثال، مش محتوى حقيقي — ركنية السجود في كل ركعة.",
+            "madhhabs": [],
+            "ayahRefs": [],
+            "source": "مثال — الأزهر الشريف",
+            "fatwaNumber": "يُضاف عند المراجعة",
+            "reviewStatus": "needs_scholar_review"
+          }
+        },
+        {
+          "id": "salah_6",
+          "number": 6,
+          "title": "الجلسة بين السجدتين",
+          "mediaAsset": "learn/media/salah_qiyam.webp",
+          "mediaAssetFemale": "learn/media/salah_qiyam_female.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_salah_6",
+            "isSample": true,
+            "text": "مثال، مش محتوى حقيقي — هنا يُكتب شرح الجلوس بين السجدتين والدعاء فيه بعد المراجعة.",
+            "consensus": "agreed",
+            "agreedSummary": "مثال، مش محتوى حقيقي — الجلوس بين السجدتين.",
+            "madhhabs": [],
+            "ayahRefs": [],
+            "source": "مثال — الأزهر الشريف",
+            "fatwaNumber": "يُضاف عند المراجعة",
+            "reviewStatus": "needs_scholar_review"
+          }
+        },
+        {
+          "id": "salah_7",
+          "number": 7,
+          "title": "التشهد والجلوس الأخير",
+          "mediaAsset": "learn/media/salah_qiyam.webp",
+          "mediaAssetFemale": "learn/media/salah_qiyam_female.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_salah_7",
+            "isSample": true,
+            "text": "مثال، مش محتوى حقيقي — هنا يُكتب شرح التشهد الأول والأخير والصلاة الإبراهيمية بعد المراجعة.",
+            "consensus": "disputed",
+            "agreedSummary": "مثال، مش محتوى حقيقي — الجلوس للتشهد الأخير متفق عليه.",
+            "madhhabs": [
+              { "school": "الشافعية والحنابلة", "view": "مثال، مش محتوى حقيقي — رأي الركنية يُكتب هنا." },
+              { "school": "الحنفية والمالكية", "view": "مثال، مش محتوى حقيقي — رأي المذهبين يُكتب هنا." }
+            ],
+            "ayahRefs": [],
+            "source": "مثال — دار الإفتاء المصرية",
+            "fatwaNumber": "يُضاف عند المراجعة",
+            "reviewStatus": "needs_scholar_review"
+          }
+        },
+        {
+          "id": "salah_8",
+          "number": 8,
+          "title": "التسليم",
+          "mediaAsset": "learn/media/salah_qiyam.webp",
+          "mediaAssetFemale": "learn/media/salah_qiyam_female.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_salah_8",
+            "isSample": true,
+            "text": "مثال، مش محتوى حقيقي — هنا يُكتب شرح التسليم عن اليمين وعن الشمال للخروج من الصلاة بعد المراجعة.",
+            "consensus": "disputed",
+            "agreedSummary": "مثال، مش محتوى حقيقي — التسليمة الأولى للتحلل من الصلاة.",
+            "madhhabs": [
+              { "school": "الجمهور", "view": "مثال، مش محتوى حقيقي — رأي الجمهور في التسليمة الثانية يُكتب هنا." },
+              { "school": "الحنابلة", "view": "مثال، مش محتوى حقيقي — رأي الحنابلة يُكتب هنا." }
+            ],
+            "ayahRefs": [],
+            "source": "مثال — دار الإفتاء المصرية",
+            "fatwaNumber": "يُضاف عند المراجعة",
+            "reviewStatus": "needs_scholar_review"
+          }
+        }
+      ]
+    }
+  ]
+}

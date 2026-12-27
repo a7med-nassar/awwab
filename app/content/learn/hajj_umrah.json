@@ -1,0 +1,288 @@
+{
+  "umrah": [
+    {
+      "id": "umrah_ihram",
+      "title": "الإحرام من الميقات",
+      "counterId": "",
+      "ruling": {
+        "id": "ruling_umrah_ihram",
+        "isSample": true,
+        "text": "مثال، مش محتوى حقيقي — هنا يُكتب شرح الإحرام من الميقات ونيّة العمرة بعد المراجعة.",
+        "consensus": "agreed",
+        "agreedSummary": "مثال، مش محتوى حقيقي — الإحرام ركن من أركان العمرة.",
+        "madhhabs": [],
+        "ayahRefs": [],
+        "source": "مثال — دار الإفتاء المصرية",
+        "fatwaNumber": "يُضاف عند المراجعة",
+        "reviewStatus": "needs_scholar_review"
+      }
+    },
+    {
+      "id": "umrah_talbiyah",
+      "title": "التلبية",
+      "counterId": "",
+      "ruling": {
+        "id": "ruling_umrah_talbiyah",
+        "isSample": true,
+        "text": "مثال، مش محتوى حقيقي — هنا يُكتب شرح التلبية ووقتها بعد المراجعة.",
+        "consensus": "agreed",
+        "agreedSummary": "مثال، مش محتوى حقيقي — مشروعية التلبية بعد الإحرام.",
+        "madhhabs": [],
+        "ayahRefs": [],
+        "source": "مثال — الأزهر الشريف",
+        "fatwaNumber": "يُضاف عند المراجعة",
+        "reviewStatus": "needs_scholar_review"
+      }
+    },
+    {
+      "id": "umrah_tawaf",
+      "title": "الطواف حول الكعبة (٧ أشواط)",
+      "counterId": "tawaf",
+      "ruling": {
+        "id": "ruling_umrah_tawaf",
+        "isSample": true,
+        "text": "مثال، مش محتوى حقيقي — هنا يُكتب شرح الطواف سبعة أشواط بدءًا من الحجر الأسود بعد المراجعة.",
+        "consensus": "agreed",
+        "agreedSummary": "مثال، مش محتوى حقيقي — الطواف ركن من أركان العمرة.",
+        "madhhabs": [],
+        "ayahRefs": [
+          { "sura": 2, "from": 201, "to": 201, "skip": 3 }
+        ],
+        "source": "مثال — دار الإفتاء المصرية",
+        "fatwaNumber": "يُضاف عند المراجعة",
+        "reviewStatus": "needs_scholar_review"
+      }
+    },
+    {
+      "id": "umrah_maqam",
+      "title": "ركعتان خلف مقام إبراهيم",
+      "counterId": "",
+      "ruling": {
+        "id": "ruling_umrah_maqam",
+        "isSample": true,
+        "text": "مثال، مش محتوى حقيقي — هنا يُكتب شرح صلاة ركعتين خلف المقام أو في أي مكان بالمسجد الحرام بعد المراجعة.",
+        "consensus": "disputed",
+        "agreedSummary": "مثال، مش محتوى حقيقي — مشروعية ركعتي الطواف.",
+        "madhhabs": [
+          { "school": "الشافعية والحنابلة", "view": "مثال، مش محتوى حقيقي — رأي السنية يُكتب هنا." },
+          { "school": "الحنفية والمالكية", "view": "مثال، مش محتوى حقيقي — رأي الوجوب يُكتب هنا." }
+        ],
+        "ayahRefs": [],
+        "source": "مثال — دار الإفتاء المصرية",
+        "fatwaNumber": "يُضاف عند المراجعة",
+        "reviewStatus": "needs_scholar_review"
+      }
+    },
+    {
+      "id": "umrah_sai",
+      "title": "السعي بين الصفا والمروة (٧ أشواط)",
+      "counterId": "sai",
+      "ruling": {
+        "id": "ruling_umrah_sai",
+        "isSample": true,
+        "text": "مثال، مش محتوى حقيقي — هنا يُكتب شرح السعي سبعة أشواط من الصفا إلى المروة بعد المراجعة.",
+        "consensus": "disputed",
+        "agreedSummary": "مثال، مش محتوى حقيقي — مشروعية السعي سبعة أشواط.",
+        "madhhabs": [
+          { "school": "الجمهور", "view": "مثال، مش محتوى حقيقي — رأي الجمهور في ركنية السعي يُكتب هنا." },
+          { "school": "الحنفية", "view": "مثال، مش محتوى حقيقي — رأي الحنفية يُكتب هنا." }
+        ],
+        "ayahRefs": [
+          { "sura": 2, "from": 158, "to": 158, "skip": 0 }
+        ],
+        "source": "مثال — الأزهر الشريف",
+        "fatwaNumber": "يُضاف عند المراجعة",
+        "reviewStatus": "needs_scholar_review"
+      }
+    },
+    {
+      "id": "umrah_halq",
+      "title": "الحلق أو التقصير",
+      "counterId": "",
+      "ruling": {
+        "id": "ruling_umrah_halq",
+        "isSample": true,
+        "text": "مثال، مش محتوى حقيقي — هنا يُكتب شرح الحلق أو التقصير والتحلل من العمرة بعد المراجعة.",
+        "consensus": "agreed",
+        "agreedSummary": "مثال، مش محتوى حقيقي — التحلل بالحلق أو التقصير.",
+        "madhhabs": [],
+        "ayahRefs": [],
+        "source": "مثال — دار الإفتاء المصرية",
+        "fatwaNumber": "يُضاف عند المراجعة",
+        "reviewStatus": "needs_scholar_review"
+      }
+    }
+  ],
+  "hajj": [
+    {
+      "id": "hajj_ihram",
+      "title": "الإحرام يوم التروية (٨ ذي الحجة)",
+      "counterId": "",
+      "ruling": {
+        "id": "ruling_hajj_ihram",
+        "isSample": true,
+        "text": "مثال، مش محتوى حقيقي — هنا يُكتب شرح الإحرام والتوجه إلى منى يوم التروية بعد المراجعة.",
+        "consensus": "agreed",
+        "agreedSummary": "مثال، مش محتوى حقيقي — الإحرام ركن من أركان الحج.",
+        "madhhabs": [],
+        "ayahRefs": [],
+        "source": "مثال — دار الإفتاء المصرية",
+        "fatwaNumber": "يُضاف عند المراجعة",
+        "reviewStatus": "needs_scholar_review"
+      }
+    },
+    {
+      "id": "hajj_arafah",
+      "title": "الوقوف بعرفة (٩ ذي الحجة)",
+      "counterId": "",
+      "ruling": {
+        "id": "ruling_hajj_arafah",
+        "isSample": true,
+        "text": "مثال، مش محتوى حقيقي — هنا يُكتب شرح الوقوف بعرفة ووقته بعد المراجعة.",
+        "consensus": "agreed",
+        "agreedSummary": "مثال، مش محتوى حقيقي — الوقوف بعرفة أعظم أركان الحج.",
+        "madhhabs": [],
+        "ayahRefs": [],
+        "source": "مثال — الأزهر الشريف",
+        "fatwaNumber": "يُضاف عند المراجعة",
+        "reviewStatus": "needs_scholar_review"
+      }
+    },
+    {
+      "id": "hajj_muzdalifah",
+      "title": "المبيت بمزدلفة",
+      "counterId": "",
+      "ruling": {
+        "id": "ruling_hajj_muzdalifah",
+        "isSample": true,
+        "text": "مثال، مش محتوى حقيقي — هنا يُكتب شرح المبيت بمزدلفة بعد الإفاضة من عرفة بعد المراجعة.",
+        "consensus": "disputed",
+        "agreedSummary": "مثال، مش محتوى حقيقي — مشروعية المبيت بمزدلفة.",
+        "madhhabs": [
+          { "school": "الجمهور", "view": "مثال، مش محتوى حقيقي — رأي الجمهور في وجوب المبيت يُكتب هنا." },
+          { "school": "الحنفية", "view": "مثال، مش محتوى حقيقي — رأي الحنفية يُكتب هنا." }
+        ],
+        "ayahRefs": [],
+        "source": "مثال — دار الإفتاء المصرية",
+        "fatwaNumber": "يُضاف عند المراجعة",
+        "reviewStatus": "needs_scholar_review"
+      }
+    },
+    {
+      "id": "hajj_jamarat",
+      "title": "رمي جمرة العقبة والحلق أو التقصير",
+      "counterId": "",
+      "ruling": {
+        "id": "ruling_hajj_jamarat",
+        "isSample": true,
+        "text": "مثال، مش محتوى حقيقي — هنا يُكتب شرح أعمال يوم النحر (١٠ ذي الحجة) بعد المراجعة.",
+        "consensus": "agreed",
+        "agreedSummary": "مثال، مش محتوى حقيقي — أعمال يوم النحر.",
+        "madhhabs": [],
+        "ayahRefs": [],
+        "source": "مثال — دار الإفتاء المصرية",
+        "fatwaNumber": "يُضاف عند المراجعة",
+        "reviewStatus": "needs_scholar_review"
+      }
+    },
+    {
+      "id": "hajj_tawaf_ifadah",
+      "title": "طواف الإفاضة (٧ أشواط)",
+      "counterId": "tawaf",
+      "ruling": {
+        "id": "ruling_hajj_tawaf",
+        "isSample": true,
+        "text": "مثال، مش محتوى حقيقي — هنا يُكتب شرح طواف الإفاضة ووقته بعد المراجعة.",
+        "consensus": "agreed",
+        "agreedSummary": "مثال، مش محتوى حقيقي — طواف الإفاضة ركن من أركان الحج.",
+        "madhhabs": [],
+        "ayahRefs": [
+          { "sura": 2, "from": 201, "to": 201, "skip": 3 }
+        ],
+        "source": "مثال — الأزهر الشريف",
+        "fatwaNumber": "يُضاف عند المراجعة",
+        "reviewStatus": "needs_scholar_review"
+      }
+    },
+    {
+      "id": "hajj_sai",
+      "title": "سعي الحج (٧ أشواط)",
+      "counterId": "sai",
+      "ruling": {
+        "id": "ruling_hajj_sai",
+        "isSample": true,
+        "text": "مثال، مش محتوى حقيقي — هنا يُكتب شرح سعي الحج بين الصفا والمروة بعد المراجعة.",
+        "consensus": "disputed",
+        "agreedSummary": "مثال، مش محتوى حقيقي — مشروعية السعي في الحج.",
+        "madhhabs": [
+          { "school": "الجمهور", "view": "مثال، مش محتوى حقيقي — رأي الجمهور يُكتب هنا." },
+          { "school": "الحنفية", "view": "مثال، مش محتوى حقيقي — رأي الحنفية يُكتب هنا." }
+        ],
+        "ayahRefs": [
+          { "sura": 2, "from": 158, "to": 158, "skip": 0 }
+        ],
+        "source": "مثال — دار الإفتاء المصرية",
+        "fatwaNumber": "يُضاف عند المراجعة",
+        "reviewStatus": "needs_scholar_review"
+      }
+    },
+    {
+      "id": "hajj_tashriq",
+      "title": "أيام التشريق ورمي الجمرات الثلاث",
+      "counterId": "",
+      "ruling": {
+        "id": "ruling_hajj_tashriq",
+        "isSample": true,
+        "text": "مثال، مش محتوى حقيقي — هنا يُكتب شرح المبيت بمنى ورمي الجمرات في أيام التشريق بعد المراجعة.",
+        "consensus": "disputed",
+        "agreedSummary": "مثال، مش محتوى حقيقي — رمي الجمرات في أيام التشريق.",
+        "madhhabs": [
+          { "school": "الجمهور", "view": "مثال، مش محتوى حقيقي — رأي الجمهور في حكم المبيت يُكتب هنا." },
+          { "school": "الحنفية", "view": "مثال، مش محتوى حقيقي — رأي الحنفية يُكتب هنا." }
+        ],
+        "ayahRefs": [],
+        "source": "مثال — دار الإفتاء المصرية",
+        "fatwaNumber": "يُضاف عند المراجعة",
+        "reviewStatus": "needs_scholar_review"
+      }
+    },
+    {
+      "id": "hajj_wada",
+      "title": "طواف الوداع",
+      "counterId": "tawaf",
+      "ruling": {
+        "id": "ruling_hajj_wada",
+        "isSample": true,
+        "text": "مثال، مش محتوى حقيقي — هنا يُكتب شرح طواف الوداع قبل السفر من مكة بعد المراجعة.",
+        "consensus": "disputed",
+        "agreedSummary": "مثال، مش محتوى حقيقي — مشروعية طواف الوداع.",
+        "madhhabs": [
+          { "school": "الجمهور", "view": "مثال، مش محتوى حقيقي — رأي الجمهور في الوجوب يُكتب هنا." },
+          { "school": "المالكية", "view": "مثال، مش محتوى حقيقي — رأي المالكية يُكتب هنا." }
+        ],
+        "ayahRefs": [],
+        "source": "مثال — الأزهر الشريف",
+        "fatwaNumber": "يُضاف عند المراجعة",
+        "reviewStatus": "needs_scholar_review"
+      }
+    }
+  ],
+  "counters": {
+    "tawaf": {
+      "id": "tawaf",
+      "title": "عدّاد الطواف",
+      "buttonLabel": "ابدأ عدّاد الطواف",
+      "rounds": 7,
+      "ayahCaption": "بين الركن اليماني والحجر الأسود",
+      "ayahRef": { "sura": 2, "from": 201, "to": 201, "skip": 3 }
+    },
+    "sai": {
+      "id": "sai",
+      "title": "عدّاد السعي",
+      "buttonLabel": "ابدأ عدّاد السعي",
+      "rounds": 7,
+      "ayahCaption": "عند الصعود إلى الصفا",
+      "ayahRef": { "sura": 2, "from": 158, "to": 158, "skip": 0 }
+    }
+  }
+}
