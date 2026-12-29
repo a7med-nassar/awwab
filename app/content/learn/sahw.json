@@ -13,6 +13,12 @@
         "madhhabs": [],
         "ayahRefs": [],
         "source": "صحيح البخاري (٨٢٩ و١٢٢٤) ومسلم (٥٧٠) وسنن أبي داود (١٠٣٦)",
+        "links": [
+          "https://sunnah.com/bukhari:829",
+          "https://sunnah.com/bukhari:1224",
+          "https://sunnah.com/muslim:570",
+          "https://sunnah.com/abudawud:1036"
+        ],
         "fatwaNumber": ""
       }
     },
@@ -28,6 +34,12 @@
         "madhhabs": [],
         "ayahRefs": [],
         "source": "دار الإفتاء المصرية، فتوى ٢٢٥٣ · صحيح البخاري (٤٠٤ و١٢٢٦) ومسلم (٥٧٢)",
+        "links": [
+          "https://www.dar-alifta.org/ar/fatwa/details/13284",
+          "https://sunnah.com/bukhari:404",
+          "https://sunnah.com/bukhari:1226",
+          "https://sunnah.com/muslim:572"
+        ],
         "fatwaNumber": ""
       }
     },
@@ -37,7 +49,7 @@
       "ruling": {
         "id": "ruling_sahw_doubt",
         "isSample": false,
-        "text": "لو شكّيت صليت ٣ ولا ٤: خُد بالأقل (٣) وكمّل الرابعة، واسجد سجدتين للسهو قبل ما تسلّم. ولو الشك بيجيلك على طول، خُد بالأكتر وما تلتفتش للشك.",
+        "text": "لو شكّيت صليت ٣ ولا ٤: امشي على اللي غالب على ظنك. ولو مفيش حاجة غالبة، خُد بالأقل (٣) وكمّل الرابعة، واسجد سجدتين للسهو قبل ما تسلّم. ولو الشك بيجيلك على طول، خُد بالأكتر وما تلتفتش للشك.",
         "consensus": "disputed",
         "agreedSummary": "سجود السهو مشروع لمن شكّ في عدد ركعات صلاته.",
         "madhhabs": [
@@ -56,6 +68,10 @@
         ],
         "ayahRefs": [],
         "source": "دار الإفتاء المصرية، فتوى ٧٢٥٧ · صحيح مسلم (٥٧١)",
+        "links": [
+          "https://www.dar-alifta.org/ar/fatwa/details/17967",
+          "https://sunnah.com/muslim:571"
+        ],
         "fatwaNumber": ""
       }
     },
@@ -71,6 +87,12 @@
         "madhhabs": [],
         "ayahRefs": [],
         "source": "صحيح البخاري (٤٨٢ و١٢٢٩) ومسلم (٥٧٣ و٥٧٤)",
+        "links": [
+          "https://sunnah.com/bukhari:482",
+          "https://sunnah.com/bukhari:1229",
+          "https://sunnah.com/muslim:573",
+          "https://sunnah.com/muslim:574"
+        ],
         "fatwaNumber": ""
       }
     }

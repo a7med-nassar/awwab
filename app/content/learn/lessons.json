@@ -21,6 +21,10 @@
             "madhhabs": [],
             "ayahRefs": [],
             "source": "صحيح البخاري (١) وسنن أبي داود (١٠١)",
+            "links": [
+              "https://sunnah.com/bukhari:1",
+              "https://sunnah.com/abudawud:101"
+            ],
             "fatwaNumber": ""
           }
         },
@@ -38,7 +42,12 @@
             "agreedSummary": "غسل الكفين في أول الوضوء سنة عن النبي ﷺ.",
             "madhhabs": [],
             "ayahRefs": [],
-            "source": "صحيح البخاري (١٥٩) ومسلم (٢٢٦)",
+            "source": "صحيح البخاري (١٥٩) ومسلم (٢٢٦) وسنن أبي داود (١٤٢)",
+            "links": [
+              "https://sunnah.com/bukhari:159",
+              "https://sunnah.com/muslim:226a",
+              "https://sunnah.com/abudawud:142"
+            ],
             "fatwaNumber": ""
           }
         },
@@ -66,6 +75,11 @@
             ],
             "ayahRefs": [],
             "source": "دار الإفتاء المصرية، فتوى ٧٧٤٩ · صحيح البخاري (١٥٩) ومسلم (٢٢٦)",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/19105",
+              "https://sunnah.com/bukhari:159",
+              "https://sunnah.com/muslim:226a"
+            ],
             "fatwaNumber": ""
           }
         },
@@ -93,6 +107,11 @@
             ],
             "ayahRefs": [],
             "source": "دار الإفتاء المصرية، فتوى ٧٧٤٩ · سنن أبي داود (١٤٢) والترمذي (٧٨٨)",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/19105",
+              "https://sunnah.com/abudawud:142",
+              "https://sunnah.com/tirmidhi:788"
+            ],
             "fatwaNumber": ""
           }
         },
@@ -118,6 +137,9 @@
               }
             ],
             "source": "دار الإفتاء المصرية، فتوى ٧٩٦٨",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/19533"
+            ],
             "fatwaNumber": ""
           }
         },
@@ -136,6 +158,9 @@
             "madhhabs": [],
             "ayahRefs": [],
             "source": "دار الإفتاء المصرية، فتوى ٦٤٥١",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/17110"
+            ],
             "fatwaNumber": ""
           }
         },
@@ -167,6 +192,9 @@
             ],
             "ayahRefs": [],
             "source": "دار الإفتاء المصرية، فتوى ٨٤٩٢",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/21608"
+            ],
             "fatwaNumber": ""
           }
         },
@@ -185,6 +213,10 @@
             "madhhabs": [],
             "ayahRefs": [],
             "source": "سنن أبي داود (١٢١) والترمذي (٣٦)",
+            "links": [
+              "https://sunnah.com/abudawud:121",
+              "https://sunnah.com/tirmidhi:36"
+            ],
             "fatwaNumber": ""
           }
         },
@@ -202,7 +234,12 @@
             "agreedSummary": "غسل الرجلين إلى الكعبين فرض، وقول الشهادتين بعد الوضوء مستحب.",
             "madhhabs": [],
             "ayahRefs": [],
-            "source": "دار الإفتاء المصرية، فتوى ٦٤٥١ · صحيح مسلم (٢٣٤)",
+            "source": "دار الإفتاء المصرية، فتوى ٦٤٥١ · صحيح مسلم (٢٣٤) وسنن أبي داود (١٤٢)",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/17110",
+              "https://sunnah.com/muslim:234a",
+              "https://sunnah.com/abudawud:142"
+            ],
             "fatwaNumber": ""
           }
         }
@@ -245,6 +282,11 @@
               }
             ],
             "source": "دار الإفتاء المصرية، فتاوى ٨٧٢١ و٥٩٦٩ و٧٧٤٩",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/22028",
+              "https://www.dar-alifta.org/ar/fatwa/details/16546",
+              "https://www.dar-alifta.org/ar/fatwa/details/19105"
+            ],
             "fatwaNumber": ""
           }
         },
@@ -263,6 +305,10 @@
             "madhhabs": [],
             "ayahRefs": [],
             "source": "صحيح البخاري (٢٤٨) ومسلم (٣١٦)",
+            "links": [
+              "https://sunnah.com/bukhari:248",
+              "https://sunnah.com/muslim:316"
+            ],
             "fatwaNumber": ""
           }
         },
@@ -281,6 +327,10 @@
             "madhhabs": [],
             "ayahRefs": [],
             "source": "دار الإفتاء المصرية، فتاوى ٥٦٥٥ و٥٩٦٩",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/16339",
+              "https://www.dar-alifta.org/ar/fatwa/details/16546"
+            ],
             "fatwaNumber": ""
           }
         },
@@ -308,6 +358,10 @@
             ],
             "ayahRefs": [],
             "source": "دار الإفتاء المصرية، فتوى ٧٧٤٩ · صحيح البخاري (٢٤٨)",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/19105",
+              "https://sunnah.com/bukhari:248"
+            ],
             "fatwaNumber": ""
           }
         },
@@ -326,6 +380,10 @@
             "madhhabs": [],
             "ayahRefs": [],
             "source": "دار الإفتاء المصرية، فتوى ٥٤٨٩ · صحيح مسلم (٣٣٠)",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/16168",
+              "https://sunnah.com/muslim:330"
+            ],
             "fatwaNumber": ""
           }
         },
@@ -343,7 +401,12 @@
             "agreedSummary": "تعميم البدن كله بالماء واجب باتفاق المذاهب الأربعة، والبدء باليمين سنة.",
             "madhhabs": [],
             "ayahRefs": [],
-            "source": "دار الإفتاء المصرية، فتوى ٥٤٨٩",
+            "source": "دار الإفتاء المصرية، فتوى ٥٤٨٩ · صحيح البخاري (١٦٨ و٢٤٩)",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/16168",
+              "https://sunnah.com/bukhari:168",
+              "https://sunnah.com/bukhari:249"
+            ],
             "fatwaNumber": ""
           }
         }
@@ -377,6 +440,10 @@
               }
             ],
             "source": "دار الإفتاء المصرية، فتاوى ٥٩١٩ و٥٥٦٤",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/16524",
+              "https://www.dar-alifta.org/ar/fatwa/details/16254"
+            ],
             "fatwaNumber": ""
           }
         },
@@ -389,7 +456,7 @@
           "ruling": {
             "id": "ruling_tayammum_2",
             "isSample": false,
-            "text": "اضرب بكفّيك ضربة خفيفة على تراب طاهر أو حاجة من جنس الأرض زي الحجر والرخام، وانفض الغبار الزيادة، وامسح بيهم وشك كله.",
+            "text": "اضرب بكفّيك ضربة خفيفة على تراب طاهر أو حاجة من جنس الأرض زي الحجر والرخام، وامسح بيهم وشك كله.",
             "consensus": "disputed",
             "agreedSummary": "مسح الوجه من أركان التيمم، والتراب الطاهر يصح التيمم به بالاتفاق.",
             "madhhabs": [
@@ -404,6 +471,10 @@
             ],
             "ayahRefs": [],
             "source": "دار الإفتاء المصرية، فتاوى ٧٠٨٥ و٣٢٣٠",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/17777",
+              "https://www.dar-alifta.org/ar/fatwa/details/12814"
+            ],
             "fatwaNumber": ""
           }
         },
@@ -422,6 +493,9 @@
             "madhhabs": [],
             "ayahRefs": [],
             "source": "دار الإفتاء المصرية، فتوى ٧٠٨٥",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/17777"
+            ],
             "fatwaNumber": ""
           }
         },
@@ -440,6 +514,12 @@
             "madhhabs": [],
             "ayahRefs": [],
             "source": "دار الإفتاء المصرية، فتاوى ٥٩٢٧ و٨٢٠٢ و٥٩١٩ · سنن أبي داود (٣٣٢)",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/16540",
+              "https://www.dar-alifta.org/ar/fatwa/details/20035",
+              "https://www.dar-alifta.org/ar/fatwa/details/16524",
+              "https://sunnah.com/abudawud:332"
+            ],
             "fatwaNumber": ""
           }
         }
@@ -461,12 +541,18 @@
           "ruling": {
             "id": "ruling_hayd_1",
             "isSample": false,
-            "text": "أثناء الحيض والنفاس بتسقط الصلاة تمامًا ولا تُقضى بعد الطهر، وبيُفطر في رمضان وتُقضى أيام الصيام بعد رمضان. والذكر والدعاء والاستغفار والتسبيح متاحين في كل وقت بأجرهم كامل.",
+            "text": "أثناء الحيض والنفاس بتسقط الصلاة تمامًا ولا تُقضى بعد الطهر، وبيُفطر في رمضان وتُقضى أيام الصيام بعد رمضان. والذكر والدعاء والاستغفار والتسبيح متاحين في كل وقت.",
             "consensus": "agreed",
             "agreedSummary": "الحائض والنفساء لا تصليان ولا تقضيان الصلاة، وتفطران في رمضان وتقضيان الصيام بالإجماع.",
             "madhhabs": [],
             "ayahRefs": [],
-            "source": "صحيح البخاري (٣٢١) ومسلم (٣٣٥)",
+            "source": "دار الإفتاء المصرية، فتاوى ٥٩٨٦ و٧٩٣٨ · صحيح البخاري (٣٢١) ومسلم (٣٣٥)",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/16956",
+              "https://www.dar-alifta.org/ar/fatwa/details/20442",
+              "https://sunnah.com/bukhari:321",
+              "https://sunnah.com/muslim:335"
+            ],
             "fatwaNumber": ""
           }
         },
@@ -480,7 +566,7 @@
           "ruling": {
             "id": "ruling_hayd_2",
             "isSample": false,
-            "text": "الطهر بيتعرف بحاجة من اتنين: إفراز أبيض اسمه القصة البيضاء، أو جفاف تام من غير أي أثر دم. وأكثر النفاس ٤٠ يوم. ولو الدم عدّى ١٠ أيام، اسألي دار الإفتاء على ١٠٧ عن حالتك.",
+            "text": "الطهر بيتعرف بحاجة من اتنين: إفراز أبيض اسمه القصة البيضاء، أو نقاء تام من غير أي أثر دم. وأكثر النفاس ٤٠ يوم. ولو الدم عدّى ١٠ أيام، اسألي دار الإفتاء على ١٠٧ عن حالتك.",
             "consensus": "disputed",
             "agreedSummary": "الدم الزائد عن أكثر المدة استحاضة لا تمنع الصلاة، ولدار الإفتاء فتويان في أكثر المدة.",
             "madhhabs": [
@@ -494,7 +580,14 @@
               }
             ],
             "ayahRefs": [],
-            "source": "دار الإفتاء المصرية، فتاوى ٧٠٦٠ و٥٤٣٨ و٧٢٦١ · صحيح البخاري (٣٢٦)",
+            "source": "دار الإفتاء المصرية، فتاوى ٧٠٦٠ و٥٤٣٨ و٧٢٦١ · صحيح البخاري (٣٢٠ و٣٢٦)",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/18403",
+              "https://www.dar-alifta.org/ar/fatwa/details/16128",
+              "https://www.dar-alifta.org/ar/fatwa/details/18375",
+              "https://sunnah.com/bukhari/6#C19.00",
+              "https://sunnah.com/bukhari:326"
+            ],
             "fatwaNumber": ""
           }
         },
@@ -512,7 +605,13 @@
             "agreedSummary": "تعميم البدن وأصول الشعر بالماء واجب، والغسل الكامل سنة.",
             "madhhabs": [],
             "ayahRefs": [],
-            "source": "دار الإفتاء المصرية، فتوى ٥٦٥٥ · صحيح البخاري (٣١٤) ومسلم (٣٣٢)",
+            "source": "دار الإفتاء المصرية، فتوى ٥٦٥٥ · صحيح البخاري (١٦٨ و٣١٤) ومسلم (٣٣٢)",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/16339",
+              "https://sunnah.com/bukhari:168",
+              "https://sunnah.com/bukhari:314",
+              "https://sunnah.com/muslim:332"
+            ],
             "fatwaNumber": ""
           },
           "mediaAssetFemale": "learn/media/hayd_ghusl.webp"
@@ -532,6 +631,10 @@
             "madhhabs": [],
             "ayahRefs": [],
             "source": "دار الإفتاء المصرية، فتاوى ٥٤٣٨ و٥٦٥٥",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/16128",
+              "https://www.dar-alifta.org/ar/fatwa/details/16339"
+            ],
             "fatwaNumber": ""
           },
           "mediaAssetFemale": "learn/media/salah_takbir_female.webp"
@@ -560,6 +663,9 @@
             ],
             "ayahRefs": [],
             "source": "دار الإفتاء المصرية، فتوى ٤٠٠٦",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/14316"
+            ],
             "fatwaNumber": ""
           },
           "mediaAssetFemale": "learn/media/hayd_wash.webp"
@@ -588,6 +694,11 @@
             "madhhabs": [],
             "ayahRefs": [],
             "source": "صحيح البخاري (٧٣٥ و٧٥٧) ومسلم (٣٩٧)",
+            "links": [
+              "https://sunnah.com/bukhari:735",
+              "https://sunnah.com/bukhari:757",
+              "https://sunnah.com/muslim:397"
+            ],
             "fatwaNumber": ""
           }
         },
@@ -623,6 +734,11 @@
               }
             ],
             "source": "دار الإفتاء المصرية، فتوى ٨١٢٠ · صحيح البخاري (٧٤٠ و٧٥٦)",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/19849",
+              "https://sunnah.com/bukhari:740",
+              "https://sunnah.com/bukhari:756"
+            ],
             "fatwaNumber": ""
           }
         },
@@ -642,6 +758,9 @@
             "madhhabs": [],
             "ayahRefs": [],
             "source": "دار الإفتاء المصرية، فتوى ٦٨٥٣",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/17528"
+            ],
             "fatwaNumber": ""
           }
         },
@@ -661,6 +780,10 @@
             "madhhabs": [],
             "ayahRefs": [],
             "source": "دار الإفتاء المصرية، فتوى ٦٨٥٣ · صحيح البخاري (٧٩٦)",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/17528",
+              "https://sunnah.com/bukhari:796"
+            ],
             "fatwaNumber": ""
           }
         },
@@ -680,6 +803,10 @@
             "madhhabs": [],
             "ayahRefs": [],
             "source": "دار الإفتاء المصرية، فتوى ٦٨٥٣ · صحيح البخاري (٨١٢)",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/17528",
+              "https://sunnah.com/bukhari:812"
+            ],
             "fatwaNumber": ""
           }
         },
@@ -699,6 +826,10 @@
             "madhhabs": [],
             "ayahRefs": [],
             "source": "دار الإفتاء المصرية، فتوى ٦٨٥٣ · سنن أبي داود (٨٧٤)",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/17528",
+              "https://sunnah.com/abudawud:874"
+            ],
             "fatwaNumber": ""
           }
         },
@@ -730,7 +861,13 @@
               }
             ],
             "ayahRefs": [],
-            "source": "دار الإفتاء المصرية، فتاوى ٧٦٠٢ و٧٥٧٣",
+            "source": "دار الإفتاء المصرية، فتاوى ٧٦٠٢ و٧٥٧٣ و٦٩٤٧ · صحيح البخاري (٣٣٧٠)",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/18655",
+              "https://www.dar-alifta.org/ar/fatwa/details/18482",
+              "https://www.dar-alifta.org/ar/fatwa/details/17595",
+              "https://sunnah.com/bukhari:3370"
+            ],
             "fatwaNumber": ""
           }
         },
@@ -750,6 +887,765 @@
             "madhhabs": [],
             "ayahRefs": [],
             "source": "صحيح مسلم (٥٨٢) وسنن أبي داود (٩٩٦)",
+            "links": [
+              "https://sunnah.com/muslim:582",
+              "https://sunnah.com/abudawud:996"
+            ],
+            "fatwaNumber": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "basics",
+      "title": "أساسيات الدين",
+      "subtitle": "الإسلام والإيمان والإحسان",
+      "femaleOnly": false,
+      "steps": [
+        {
+          "id": "basics_1",
+          "number": 1,
+          "title": "الشهادتين",
+          "mediaAsset": "learn/media/basics_shahada.webp",
+          "mediaAssetFemale": "learn/media/basics_shahada_female.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_basics_1",
+            "isSample": false,
+            "text": "أول ركن في الإسلام: تشهد إن لا إله إلا الله وإن محمد رسول الله. تصدّق بيها بقلبك وتنطقها بلسانك.",
+            "consensus": "agreed",
+            "agreedSummary": "",
+            "madhhabs": [],
+            "ayahRefs": [],
+            "source": "دار الإفتاء المصرية، فتاوى ٨٠٩٨ و٥٧٢٣ · صحيح مسلم (٨ و١٦)",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/19810",
+              "https://www.dar-alifta.org/ar/fatwa/details/16394",
+              "https://sunnah.com/muslim:8",
+              "https://sunnah.com/muslim:16"
+            ],
+            "fatwaNumber": ""
+          }
+        },
+        {
+          "id": "basics_2",
+          "number": 2,
+          "title": "الصلاة",
+          "mediaAsset": "learn/media/salah_qiyam.webp",
+          "mediaAssetFemale": "learn/media/salah_qiyam_female.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_basics_2",
+            "isSample": false,
+            "text": "تاني ركن، وهي صلتك اليومية بربنا. ولو تعبان ومش قادر تقف، صلّي قاعد أو على جنبك أو على ضهرك؛ بتصلي على قد استطاعتك.",
+            "consensus": "agreed",
+            "agreedSummary": "",
+            "madhhabs": [],
+            "ayahRefs": [],
+            "source": "دار الإفتاء المصرية، فتاوى ٥٧٢٣ و٥٤٢٦ · صحيح مسلم (١٦)",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/16394",
+              "https://www.dar-alifta.org/ar/fatwa/details/16192",
+              "https://sunnah.com/muslim:16"
+            ],
+            "fatwaNumber": ""
+          }
+        },
+        {
+          "id": "basics_3",
+          "number": 3,
+          "title": "الزكاة",
+          "mediaAsset": "learn/media/basics_zakah.webp",
+          "mediaAssetFemale": "learn/media/basics_zakah_female.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_basics_3",
+            "isSample": false,
+            "text": "جزء من مالك للمحتاجين. بتجب لما يبقى معاك زيادة عن حاجتك وديونك مبلغ يساوي ٨٥ جرام دهب عيار ٢١، ويعدّي عليه سنة هجرية. ساعتها تطلّع ٢٫٥٪.",
+            "consensus": "agreed",
+            "agreedSummary": "",
+            "madhhabs": [],
+            "ayahRefs": [
+              {
+                "sura": 9,
+                "from": 60,
+                "to": 60,
+                "skip": 0
+              }
+            ],
+            "source": "دار الإفتاء المصرية، فتاوى ٧٥٠٦ و٤٩٧٥ · صحيح مسلم (١٦)",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/18349",
+              "https://www.dar-alifta.org/ar/fatwa/details/15598",
+              "https://sunnah.com/muslim:16"
+            ],
+            "fatwaNumber": ""
+          }
+        },
+        {
+          "id": "basics_4",
+          "number": 4,
+          "title": "صوم رمضان",
+          "mediaAsset": "learn/media/basics_sawm.webp",
+          "mediaAssetFemale": "learn/media/basics_sawm_female.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_basics_4",
+            "isSample": false,
+            "text": "تمتنع عن الأكل والشرب والجماع من الفجر للمغرب طول شهر رمضان. والمريض والمسافر ليهم يفطروا ويقضوا بعدين.",
+            "consensus": "agreed",
+            "agreedSummary": "",
+            "madhhabs": [],
+            "ayahRefs": [
+              {
+                "sura": 2,
+                "from": 183,
+                "to": 183,
+                "skip": 0
+              }
+            ],
+            "source": "دار الإفتاء المصرية، فتاوى ٧٩٣٧ و٨٢٧٤ و٦٢٢٢ و٦٣٢٠ · صحيح مسلم (١٦)",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/20063",
+              "https://www.dar-alifta.org/ar/fatwa/details/20358",
+              "https://www.dar-alifta.org/ar/fatwa/details/16813",
+              "https://www.dar-alifta.org/ar/fatwa/details/16889",
+              "https://sunnah.com/muslim:16"
+            ],
+            "fatwaNumber": ""
+          }
+        },
+        {
+          "id": "basics_5",
+          "number": 5,
+          "title": "الحج",
+          "mediaAsset": "learn/media/hajj_tawaf.webp",
+          "mediaAssetFemale": "learn/media/hajj_tawaf_female.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_basics_5",
+            "isSample": false,
+            "text": "تزور بيت الله وتعمل المناسك لو تقدر. ولو مش مستطيع، مش واجب عليك لحد ما تستطيع.",
+            "consensus": "agreed",
+            "agreedSummary": "",
+            "madhhabs": [],
+            "ayahRefs": [
+              {
+                "sura": 3,
+                "from": 97,
+                "to": 97,
+                "skip": 0
+              }
+            ],
+            "source": "دار الإفتاء المصرية، فتوى ٥٧٢٣ · صحيح مسلم (٨ و١٦)",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/16394",
+              "https://sunnah.com/muslim:8",
+              "https://sunnah.com/muslim:16"
+            ],
+            "fatwaNumber": ""
+          }
+        },
+        {
+          "id": "basics_6",
+          "number": 6,
+          "title": "أركان الإيمان الستة",
+          "mediaAsset": "learn/media/basics_iman.webp",
+          "mediaAssetFemale": "learn/media/basics_iman_female.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_basics_6",
+            "isSample": false,
+            "text": "تؤمن بقلبك بالله، وملايكته، وكتبه، ورسله، واليوم الآخر، والقدر خيره وشره. الإيمان تصديق في القلب، والإسلام قول وعمل، والاتنين ما بيتفرقوش.",
+            "consensus": "agreed",
+            "agreedSummary": "",
+            "madhhabs": [],
+            "ayahRefs": [
+              {
+                "sura": 2,
+                "from": 285,
+                "to": 285,
+                "skip": 0
+              }
+            ],
+            "source": "دار الإفتاء المصرية، فتوى ٨٠٩٨ · صحيح مسلم (٨)",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/19810",
+              "https://sunnah.com/muslim:8"
+            ],
+            "fatwaNumber": ""
+          }
+        },
+        {
+          "id": "basics_7",
+          "number": 7,
+          "title": "الإحسان",
+          "mediaAsset": "learn/media/basics_ihsan.webp",
+          "mediaAssetFemale": "learn/media/basics_ihsan_female.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_basics_7",
+            "isSample": false,
+            "text": "أعلى درجة: تعبد ربنا كأنك شايفه، ولو مش شايفه فهو شايفك. فتتقن عبادتك حتى وانت لوحدك.",
+            "consensus": "agreed",
+            "agreedSummary": "",
+            "madhhabs": [],
+            "ayahRefs": [
+              {
+                "sura": 26,
+                "from": 218,
+                "to": 219,
+                "skip": 0
+              }
+            ],
+            "source": "صحيح مسلم (٨)",
+            "links": [
+              "https://sunnah.com/muslim:8"
+            ],
+            "fatwaNumber": ""
+          }
+        },
+        {
+          "id": "basics_8",
+          "number": 8,
+          "title": "النية",
+          "mediaAsset": "learn/media/basics_niyyah.webp",
+          "mediaAssetFemale": "learn/media/basics_niyyah_female.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_basics_8",
+            "isSample": false,
+            "text": "ثواب أي عمل على حسب نيتك فيه. والنية مكانها القلب، ومش شرط تقولها بلسانك.",
+            "consensus": "agreed",
+            "agreedSummary": "",
+            "madhhabs": [],
+            "ayahRefs": [],
+            "source": "دار الإفتاء المصرية، فتوى ٧٩٣٧ · صحيح البخاري (١) ومسلم (١٩٠٧)",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/20063",
+              "https://sunnah.com/bukhari:1",
+              "https://sunnah.com/muslim:1907a"
+            ],
+            "fatwaNumber": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "jamaah_place",
+      "title": "مكانك في الجماعة",
+      "subtitle": "اتنين، أو العيلة، أو لوحدك",
+      "femaleOnly": false,
+      "steps": [
+        {
+          "id": "jamaah_place_1",
+          "number": 1,
+          "title": "اتنين رجالة",
+          "mediaAsset": "learn/media/jamaah_two.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_jamaah_place_1",
+            "isSample": false,
+            "text": "قف على يمين الإمام، ومتأخر عنه شوية صغيرين. ولو وقفت على شماله صلاتك صحيحة، بس الأفضل تتحول ليمينه.",
+            "consensus": "agreed",
+            "agreedSummary": "",
+            "madhhabs": [],
+            "ayahRefs": [],
+            "source": "دار الإفتاء المصرية، فتوى ٧٠٠٩",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/17675"
+            ],
+            "fatwaNumber": ""
+          }
+        },
+        {
+          "id": "jamaah_place_2",
+          "number": 2,
+          "title": "تلاتة أو أكتر",
+          "mediaAsset": "learn/media/jamaah_row.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_jamaah_place_2",
+            "isSample": false,
+            "text": "الإمام قدّام، والباقي صف وراه. الصف يبدأ من ورا الإمام بالظبط، وبعدين يكمل يمين وشمال. قرّبوا من بعض من غير فراغات، ومن غير ما حد يضايق اللي جنبه.",
+            "consensus": "agreed",
+            "agreedSummary": "",
+            "madhhabs": [],
+            "ayahRefs": [],
+            "source": "دار الإفتاء المصرية، فتاوى ٧٠٠٩ و٤٦٣٥ و٤٤٦٥",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/17675",
+              "https://www.dar-alifta.org/ar/fatwa/details/14811",
+              "https://www.dar-alifta.org/ar/fatwa/details/14550"
+            ],
+            "fatwaNumber": ""
+          }
+        },
+        {
+          "id": "jamaah_place_3",
+          "number": 3,
+          "title": "راجل ومراته",
+          "mediaAsset": "learn/media/jamaah_couple.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_jamaah_place_3",
+            "isSample": false,
+            "text": "الراجل يصلي إمام، ومراته تقف وراه مش جنبه، حتى لو هما الاتنين بس. وصلاتهم كده جماعة وليهم أجرها. ولو وقفت جنبه، الصلاة صحيحة مع الكراهة عند أغلب الفقهاء.",
+            "consensus": "disputed",
+            "agreedSummary": "الأفضل عند الكل إنها تقف وراه. ولو وقفت جنبه بالظبط:",
+            "madhhabs": [
+              {
+                "school": "المالكية والشافعية والحنابلة",
+                "view": "الصلاة صحيحة مع الكراهة."
+              },
+              {
+                "school": "الحنفية",
+                "view": "الصلاة تفسد لو كان ناوي يصلي بيها إمام."
+              }
+            ],
+            "ayahRefs": [],
+            "source": "دار الإفتاء المصرية، فتاوى ٨٥٢٢ و٨٥٧٣",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/21678",
+              "https://www.dar-alifta.org/ar/fatwa/details/21769"
+            ],
+            "fatwaNumber": ""
+          }
+        },
+        {
+          "id": "jamaah_place_4",
+          "number": 4,
+          "title": "العيلة كلها",
+          "mediaAsset": "learn/media/jamaah_family.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_jamaah_place_4",
+            "isSample": false,
+            "text": "الرجالة ورا الإمام، والستات في صف وراهم. ولو راجل وابنه ومراته: الولد يقف على يمين أبوه، والأم وراهم.",
+            "consensus": "agreed",
+            "agreedSummary": "",
+            "madhhabs": [],
+            "ayahRefs": [],
+            "source": "دار الإفتاء المصرية، فتاوى ٧٠٠٩ و٨٥٢٢",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/17675",
+              "https://www.dar-alifta.org/ar/fatwa/details/21678"
+            ],
+            "fatwaNumber": ""
+          }
+        },
+        {
+          "id": "jamaah_place_5",
+          "number": 5,
+          "title": "ستات مع بعض",
+          "mediaAsset": "learn/media/jamaah_women.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_jamaah_place_5",
+            "isSample": false,
+            "text": "واحدة منهم تصلي بيهم، وتقف في وسط الصف معاهم مش قدّامهم. ولو اتقدمت عليهم، الصلاة صحيحة مع الكراهة.",
+            "consensus": "agreed",
+            "agreedSummary": "",
+            "madhhabs": [],
+            "ayahRefs": [],
+            "source": "دار الإفتاء المصرية، فتوى ٨٢١٠",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/20057"
+            ],
+            "fatwaNumber": ""
+          }
+        },
+        {
+          "id": "jamaah_place_6",
+          "number": 6,
+          "title": "مالقيتش مكان في الصف",
+          "mediaAsset": "learn/media/jamaah_alone.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_jamaah_place_6",
+            "isSample": false,
+            "text": "نبّه حد من الصف بهدوء يرجع يقف معاك، لو غالب ظنك إنه هيوافق. ولو محدش رجع، صلّي ورا الصف لوحدك، وصلاتك صحيحة.",
+            "consensus": "disputed",
+            "agreedSummary": "ده لو مفيش مكان. إنما لو في مكان في الصف ووقفت لوحدك من غير عذر:",
+            "madhhabs": [
+              {
+                "school": "الحنفية والمالكية والشافعية",
+                "view": "الصلاة صحيحة مع الكراهة."
+              },
+              {
+                "school": "الحنابلة",
+                "view": "الصلاة ما تصحش."
+              }
+            ],
+            "ayahRefs": [],
+            "source": "دار الإفتاء المصرية، فتاوى ٨٧٩٤ و٣٥٠٤ و٥٨٨٣",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/22172",
+              "https://www.dar-alifta.org/ar/fatwa/details/13116",
+              "https://www.dar-alifta.org/ar/fatwa/details/16498"
+            ],
+            "fatwaNumber": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "jamaah_late",
+      "title": "دخلت والصلاة شغّالة",
+      "subtitle": "لو فاتك جزء من الجماعة",
+      "femaleOnly": false,
+      "steps": [
+        {
+          "id": "jamaah_late_1",
+          "number": 1,
+          "title": "امشي براحتك",
+          "mediaAsset": "learn/media/late_walk.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_jamaah_late_1",
+            "isSample": false,
+            "text": "لو سمعت الإقامة ما تجريش. امشي بهدوء: اللي تلحقه صلّيه معاهم، واللي يفوتك كمّله بعدها.",
+            "consensus": "agreed",
+            "agreedSummary": "",
+            "madhhabs": [],
+            "ayahRefs": [],
+            "source": "صحيح البخاري (٩٠٨) ومسلم (٦٠٢)",
+            "links": [
+              "https://sunnah.com/bukhari:908",
+              "https://sunnah.com/muslim:602"
+            ],
+            "fatwaNumber": ""
+          }
+        },
+        {
+          "id": "jamaah_late_2",
+          "number": 2,
+          "title": "ادخل معاهم على طول",
+          "mediaAsset": "learn/media/late_join.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_jamaah_late_2",
+            "isSample": false,
+            "text": "كبّر وادخل مع الإمام في اللي هو فيه: راكع أو ساجد أو قاعد. ما تستناش لما يقوم.",
+            "consensus": "agreed",
+            "agreedSummary": "",
+            "madhhabs": [],
+            "ayahRefs": [],
+            "source": "دار الإفتاء المصرية، فتوى ٤٢٥٤",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/14238"
+            ],
+            "fatwaNumber": ""
+          }
+        },
+        {
+          "id": "jamaah_late_3",
+          "number": 3,
+          "title": "لحقت الركوع",
+          "mediaAsset": "learn/media/late_ruku.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_jamaah_late_3",
+            "isSample": false,
+            "text": "لو كبّرت وانت واقف وركعت معاه قبل ما يرفع، الركعة اتحسبت لك. ولو رفع قبل ما تركع، الركعة دي فاتتك. وتكبيرة واحدة تكفي، والأفضل اتنين: للإحرام وللركوع.",
+            "consensus": "agreed",
+            "agreedSummary": "",
+            "madhhabs": [],
+            "ayahRefs": [],
+            "source": "دار الإفتاء المصرية، فتاوى ٦٦٨٩ و٨٨٥٩",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/17443",
+              "https://www.dar-alifta.org/ar/fatwa/details/22481"
+            ],
+            "fatwaNumber": ""
+          }
+        },
+        {
+          "id": "jamaah_late_4",
+          "number": 4,
+          "title": "الإمام سلّم",
+          "mediaAsset": "learn/media/late_complete.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_jamaah_late_4",
+            "isSample": false,
+            "text": "ما تسلّمش معاه. قوم كمّل الركعات اللي فاتتك، وبعدين سلّم.",
+            "consensus": "disputed",
+            "agreedSummary": "في كل الأحوال هتكمّل اللي فاتك. الخلاف في اللي لحقته مع الإمام، ده أول صلاتك ولا آخرها:",
+            "madhhabs": [
+              {
+                "school": "الشافعية",
+                "view": "أول صلاتك. لو لحقت ركعة من أربعة: قوم هات ركعة بالفاتحة وسورة، واقعد للتشهد، وبعدين ركعتين بالفاتحة بس."
+              },
+              {
+                "school": "الحنفية والمشهور عند الحنابلة",
+                "view": "آخر صلاتك، واللي بتكمّله هو أولها."
+              }
+            ],
+            "ayahRefs": [],
+            "source": "دار الإفتاء المصرية، فتوى ٤٢٥٤",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/14238"
+            ],
+            "fatwaNumber": ""
+          }
+        },
+        {
+          "id": "jamaah_late_5",
+          "number": 5,
+          "title": "ما تسبقش الإمام",
+          "mediaAsset": "learn/media/late_follow.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_jamaah_late_5",
+            "isSample": false,
+            "text": "استنى لما الإمام يوصل للحركة، وبعدين اعملها وراه. ما تركعش ولا تسجد ولا ترفع راسك قبله؛ في الحديث تحذير شديد من كده.",
+            "consensus": "agreed",
+            "agreedSummary": "",
+            "madhhabs": [],
+            "ayahRefs": [],
+            "source": "صحيح البخاري (٦٩٠ و٦٩١)",
+            "links": [
+              "https://sunnah.com/bukhari:690",
+              "https://sunnah.com/bukhari:691"
+            ],
+            "fatwaNumber": ""
+          }
+        },
+        {
+          "id": "jamaah_late_6",
+          "number": 6,
+          "title": "الإقامة وانت في السنة",
+          "mediaAsset": "learn/media/late_sunnah.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_jamaah_late_6",
+            "isSample": false,
+            "text": "لو هتلحق الإمام قبل ما الركعة الأولى تفوتك، كمّل السنة. ولو هتفوتك، اقطعها وادخل معاه. ولو لسه ما بدأتش سنة، ادخل في الفرض على طول.",
+            "consensus": "disputed",
+            "agreedSummary": "",
+            "madhhabs": [
+              {
+                "school": "الجمهور",
+                "view": "يقطع السنة لو خاف الركعة الأولى تفوته."
+              },
+              {
+                "school": "بعض الفقهاء",
+                "view": "يكمّل السنة وبعدين يلحق الإمام."
+              }
+            ],
+            "ayahRefs": [],
+            "source": "دار الإفتاء المصرية، فتاوى ٤٥٩٧ و٧٩٥٤ · صحيح مسلم (٧١٠)",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/14765",
+              "https://www.dar-alifta.org/ar/fatwa/details/19456",
+              "https://sunnah.com/muslim:710"
+            ],
+            "fatwaNumber": ""
+          }
+        },
+        {
+          "id": "jamaah_late_7",
+          "number": 7,
+          "title": "الجماعة خلصت",
+          "mediaAsset": "learn/media/late_masbuq.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_jamaah_late_7",
+            "isSample": false,
+            "text": "لو لقيت حد لسه بيكمّل اللي فاته، تقدر تقف على يمينه وتصلي وراه، وصلاتك صحيحة.",
+            "consensus": "agreed",
+            "agreedSummary": "",
+            "madhhabs": [],
+            "ayahRefs": [],
+            "source": "دار الإفتاء المصرية، فتاوى ٤٠٥ و٧٠٠٩",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/11213",
+              "https://www.dar-alifta.org/ar/fatwa/details/17675"
+            ],
+            "fatwaNumber": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "sawm",
+      "title": "الصيام",
+      "subtitle": "من النية لحد القضاء",
+      "femaleOnly": false,
+      "steps": [
+        {
+          "id": "sawm_1",
+          "number": 1,
+          "title": "النية",
+          "mediaAsset": "learn/media/sawm_niyyah.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_sawm_1",
+            "isSample": false,
+            "text": "اعزم بقلبك إنك صايم بكرة، في أي وقت من المغرب للفجر. مش شرط تقولها بلسانك.",
+            "consensus": "agreed",
+            "agreedSummary": "",
+            "madhhabs": [],
+            "ayahRefs": [],
+            "source": "دار الإفتاء المصرية، فتوى ٧٩٣٧",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/20063"
+            ],
+            "fatwaNumber": ""
+          }
+        },
+        {
+          "id": "sawm_2",
+          "number": 2,
+          "title": "السحور",
+          "mediaAsset": "learn/media/sawm_suhoor.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_sawm_2",
+            "isSample": false,
+            "text": "كُل واشرب لحد الفجر. ولو راحت عليك نومة وما اتسحرتش، كمّل صيامك عادي؛ فوات السحور مش عذر للفطر.",
+            "consensus": "agreed",
+            "agreedSummary": "",
+            "madhhabs": [],
+            "ayahRefs": [],
+            "source": "دار الإفتاء المصرية، فتاوى ٧٩٣٧ و٨٢٦٣",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/20063",
+              "https://www.dar-alifta.org/ar/fatwa/details/20363"
+            ],
+            "fatwaNumber": ""
+          }
+        },
+        {
+          "id": "sawm_3",
+          "number": 3,
+          "title": "إيه اللي يفطّر؟",
+          "mediaAsset": "learn/media/sawm_breaks.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_sawm_3",
+            "isSample": false,
+            "text": "الأكل والشرب عمدًا، والجماع، ونزول المني بسبب المباشرة، وإنك ترجّع بقصدك، ونزول الحيض أو النفاس. وكمان نقط الأنف لو وصلت للحلق.",
+            "consensus": "agreed",
+            "agreedSummary": "",
+            "madhhabs": [],
+            "ayahRefs": [],
+            "source": "دار الإفتاء المصرية، فتاوى ١٤٧ و٨٢٧٤ و٣٥٥٣",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/11045",
+              "https://www.dar-alifta.org/ar/fatwa/details/20358",
+              "https://www.dar-alifta.org/ar/fatwa/details/13031"
+            ],
+            "fatwaNumber": ""
+          }
+        },
+        {
+          "id": "sawm_4",
+          "number": 4,
+          "title": "إيه اللي ما يفطّرش؟",
+          "mediaAsset": "learn/media/sawm_allowed.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_sawm_4",
+            "isSample": false,
+            "text": "نقط العين، والحقن، وبخاخة الربو، وسحب الدم طالما مش هيضعفك، وبلع الريق. ومعجون السنان ما يفطّرش لو ما بلعتش منه حاجة، والأحسن تخليه بعد الفطار.",
+            "consensus": "agreed",
+            "agreedSummary": "",
+            "madhhabs": [],
+            "ayahRefs": [],
+            "source": "دار الإفتاء المصرية، فتاوى ٢٤٣٧ و٣٢٦٨ و٦٧٩٤ و٣٦١٠ و٣٥٦٧ و٣٥١٨",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/12483",
+              "https://www.dar-alifta.org/ar/fatwa/details/12661",
+              "https://www.dar-alifta.org/ar/fatwa/details/18348",
+              "https://www.dar-alifta.org/ar/fatwa/details/13036",
+              "https://www.dar-alifta.org/ar/fatwa/details/13097",
+              "https://www.dar-alifta.org/ar/fatwa/details/13221"
+            ],
+            "fatwaNumber": ""
+          }
+        },
+        {
+          "id": "sawm_5",
+          "number": 5,
+          "title": "أكلت وانت ناسي",
+          "mediaAsset": "learn/media/sawm_forgot.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_sawm_5",
+            "isSample": false,
+            "text": "أول ما تفتكر، وقّف وكمّل صيامك. يومك صحيح ومش عليك قضاء.",
+            "consensus": "disputed",
+            "agreedSummary": "",
+            "madhhabs": [
+              {
+                "school": "الجمهور",
+                "view": "الصيام صحيح في رمضان وغيره."
+              },
+              {
+                "school": "المالكية",
+                "view": "صحيح في صيام التطوع، وفي رمضان يقضي اليوم."
+              }
+            ],
+            "ayahRefs": [],
+            "source": "دار الإفتاء المصرية، فتوى ٤٥٦٠",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/14747"
+            ],
+            "fatwaNumber": ""
+          }
+        },
+        {
+          "id": "sawm_6",
+          "number": 6,
+          "title": "مين يقدر يفطر؟",
+          "mediaAsset": "learn/media/sawm_excused.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_sawm_6",
+            "isSample": false,
+            "text": "المريض اللي الصيام يضرّه بكلام دكتور أمين، والمسافر، والحامل والمرضع لو خافت على نفسها أو طفلها. دول يقضوا بعدين. والحائض والنفساء لازم يفطروا ويقضوا. واللي مرضه مزمن ومش هيقدر يصوم، يطعم مسكين عن كل يوم.",
+            "consensus": "agreed",
+            "agreedSummary": "",
+            "madhhabs": [],
+            "ayahRefs": [
+              {
+                "sura": 2,
+                "from": 185,
+                "to": 185,
+                "skip": 0
+              }
+            ],
+            "source": "دار الإفتاء المصرية، فتاوى ٦٢٢٢ و٦٣٢٠ و٤٧٩٠ و٨٠٢٢",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/16813",
+              "https://www.dar-alifta.org/ar/fatwa/details/16889",
+              "https://www.dar-alifta.org/ar/fatwa/details/15912",
+              "https://www.dar-alifta.org/ar/fatwa/details/20184"
+            ],
+            "fatwaNumber": ""
+          }
+        },
+        {
+          "id": "sawm_7",
+          "number": 7,
+          "title": "القضاء",
+          "mediaAsset": "learn/media/sawm_qada.webp",
+          "audioAsset": "",
+          "ruling": {
+            "id": "ruling_sawm_7",
+            "isSample": false,
+            "text": "اقضي يوم مكان كل يوم، ورا بعض أو متفرقين. والأحسن تبدأ بدري. ولو رمضان تاني دخل عليك قبل ما تخلّص، تقضي بعده ومفيش فدية.",
+            "consensus": "agreed",
+            "agreedSummary": "",
+            "madhhabs": [],
+            "ayahRefs": [],
+            "source": "دار الإفتاء المصرية، فتاوى ٢٢٥ و٦٣٨٦",
+            "links": [
+              "https://www.dar-alifta.org/ar/fatwa/details/11101",
+              "https://www.dar-alifta.org/ar/fatwa/details/18377"
+            ],
             "fatwaNumber": ""
           }
         }
