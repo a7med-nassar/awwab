@@ -3,6 +3,10 @@
     {
       "id": "umrah_ihram",
       "title": "الإحرام من الميقات",
+      "short": "الإحرام",
+      "note": "من الميقات",
+      "mediaAsset": "learn/media/hajj_ihram.webp",
+      "mediaAssetFemale": "learn/media/hajj_ihram_female.webp",
       "counterId": "",
       "ruling": {
         "id": "ruling_umrah_ihram",
@@ -28,6 +32,10 @@
     {
       "id": "umrah_talbiyah",
       "title": "التلبية",
+      "short": "التلبية",
+      "note": "لحد بداية الطواف",
+      "mediaAsset": "learn/media/hajj_talbiyah.webp",
+      "mediaAssetFemale": "learn/media/hajj_talbiyah_female.webp",
       "counterId": "",
       "ruling": {
         "id": "ruling_umrah_talbiyah",
@@ -44,6 +52,10 @@
     {
       "id": "umrah_tawaf",
       "title": "الطواف حول الكعبة (٧ أشواط)",
+      "short": "الطواف",
+      "note": "٧ أشواط حول الكعبة",
+      "mediaAsset": "learn/media/hajj_tawaf.webp",
+      "mediaAssetFemale": "learn/media/hajj_tawaf_female.webp",
       "counterId": "tawaf",
       "ruling": {
         "id": "ruling_umrah_tawaf",
@@ -67,6 +79,10 @@
     {
       "id": "umrah_maqam",
       "title": "ركعتان خلف مقام إبراهيم",
+      "short": "ركعتين الطواف",
+      "note": "خلف مقام إبراهيم",
+      "mediaAsset": "learn/media/hajj_maqam.webp",
+      "mediaAssetFemale": "learn/media/hajj_maqam_female.webp",
       "counterId": "",
       "ruling": {
         "id": "ruling_umrah_maqam",
@@ -96,6 +112,10 @@
     {
       "id": "umrah_sai",
       "title": "السعي بين الصفا والمروة (٧ أشواط)",
+      "short": "السعي",
+      "note": "٧ أشواط بين الصفا والمروة",
+      "mediaAsset": "learn/media/hajj_sai.webp",
+      "mediaAssetFemale": "learn/media/hajj_sai_female.webp",
       "counterId": "sai",
       "ruling": {
         "id": "ruling_umrah_sai",
@@ -128,6 +148,10 @@
     {
       "id": "umrah_halq",
       "title": "الحلق أو التقصير",
+      "short": "الحلق أو التقصير",
+      "note": "وبكده تمت العمرة",
+      "mediaAsset": "learn/media/hajj_halq.webp",
+      "mediaAssetFemale": "learn/media/hajj_halq_female.webp",
       "counterId": "",
       "ruling": {
         "id": "ruling_umrah_halq",
@@ -155,6 +179,10 @@
     {
       "id": "hajj_ihram",
       "title": "الإحرام يوم التروية (٨ ذي الحجة)",
+      "short": "الإحرام ومِنى",
+      "note": "٨ ذي الحجة",
+      "mediaAsset": "learn/media/hajj_mina.webp",
+      "mediaAssetFemale": "learn/media/hajj_mina_female.webp",
       "counterId": "",
       "ruling": {
         "id": "ruling_hajj_ihram",
@@ -171,6 +199,10 @@
     {
       "id": "hajj_arafah",
       "title": "الوقوف بعرفة (٩ ذي الحجة)",
+      "short": "عرفة",
+      "note": "٩ ذي الحجة",
+      "mediaAsset": "learn/media/hajj_arafah.webp",
+      "mediaAssetFemale": "learn/media/hajj_arafah_female.webp",
       "counterId": "",
       "ruling": {
         "id": "ruling_hajj_arafah",
@@ -187,6 +219,10 @@
     {
       "id": "hajj_muzdalifah",
       "title": "المبيت بمزدلفة",
+      "short": "مزدلفة",
+      "note": "ليلة العيد",
+      "mediaAsset": "learn/media/hajj_muzdalifah.webp",
+      "mediaAssetFemale": "learn/media/hajj_muzdalifah_female.webp",
       "counterId": "",
       "ruling": {
         "id": "ruling_hajj_muzdalifah",
@@ -216,6 +252,10 @@
     {
       "id": "hajj_jamarat",
       "title": "رمي جمرة العقبة والحلق أو التقصير (١٠ ذي الحجة)",
+      "short": "جمرة العقبة",
+      "note": "١٠ ذي الحجة",
+      "mediaAsset": "learn/media/hajj_jamrah.webp",
+      "mediaAssetFemale": "learn/media/hajj_jamrah_female.webp",
       "counterId": "",
       "ruling": {
         "id": "ruling_hajj_jamarat",
@@ -232,6 +272,10 @@
     {
       "id": "hajj_tawaf_ifadah",
       "title": "طواف الإفاضة (٧ أشواط)",
+      "short": "طواف الإفاضة",
+      "note": "٧ أشواط حول الكعبة",
+      "mediaAsset": "learn/media/hajj_ifadah.webp",
+      "mediaAssetFemale": "learn/media/hajj_tawaf_female.webp",
       "counterId": "tawaf",
       "ruling": {
         "id": "ruling_hajj_tawaf",
@@ -255,6 +299,10 @@
     {
       "id": "hajj_sai",
       "title": "سعي الحج (٧ أشواط)",
+      "short": "السعي",
+      "note": "٧ أشواط بين الصفا والمروة",
+      "mediaAsset": "learn/media/hajj_sai_hajj.webp",
+      "mediaAssetFemale": "learn/media/hajj_sai_female.webp",
       "counterId": "sai",
       "ruling": {
         "id": "ruling_hajj_sai",
@@ -287,6 +335,10 @@
     {
       "id": "hajj_tashriq",
       "title": "أيام التشريق ورمي الجمرات الثلاث",
+      "short": "أيام التشريق",
+      "note": "١١ و١٢ و١٣ ذي الحجة",
+      "mediaAsset": "learn/media/hajj_tashriq.webp",
+      "mediaAssetFemale": "learn/media/hajj_tashriq_female.webp",
       "counterId": "",
       "ruling": {
         "id": "ruling_hajj_tashriq",
@@ -312,6 +364,10 @@
     {
       "id": "hajj_wada",
       "title": "طواف الوداع",
+      "short": "طواف الوداع",
+      "note": "قبل السفر من مكة",
+      "mediaAsset": "learn/media/hajj_wada.webp",
+      "mediaAssetFemale": "learn/media/hajj_wada_female.webp",
       "counterId": "tawaf",
       "ruling": {
         "id": "ruling_hajj_wada",
@@ -338,8 +394,6 @@
   "counters": {
     "tawaf": {
       "id": "tawaf",
-      "title": "عدّاد الطواف",
-      "buttonLabel": "ابدأ عدّاد الطواف",
       "rounds": 7,
       "ayahCaption": "بين الركن اليماني والحجر الأسود",
       "ayahRef": {
@@ -351,8 +405,6 @@
     },
     "sai": {
       "id": "sai",
-      "title": "عدّاد السعي",
-      "buttonLabel": "ابدأ عدّاد السعي",
       "rounds": 7,
       "ayahCaption": "عند الصعود إلى الصفا",
       "ayahRef": {
