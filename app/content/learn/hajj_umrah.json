@@ -7,7 +7,7 @@
       "note": "من الميقات",
       "mediaAsset": "learn/media/hajj_ihram.webp",
       "mediaAssetFemale": "learn/media/hajj_ihram_female.webp",
-      "counterId": "",
+      "ayahCaption": "",
       "ruling": {
         "id": "ruling_umrah_ihram",
         "isSample": false,
@@ -42,7 +42,7 @@
       "note": "لحد بداية الطواف",
       "mediaAsset": "learn/media/hajj_talbiyah.webp",
       "mediaAssetFemale": "learn/media/hajj_talbiyah_female.webp",
-      "counterId": "",
+      "ayahCaption": "",
       "ruling": {
         "id": "ruling_umrah_talbiyah",
         "isSample": false,
@@ -67,7 +67,7 @@
       "note": "٧ أشواط حول الكعبة",
       "mediaAsset": "learn/media/hajj_tawaf.webp",
       "mediaAssetFemale": "learn/media/hajj_tawaf_female.webp",
-      "counterId": "tawaf",
+      "ayahCaption": "بين الركن اليماني والحجر الأسود",
       "ruling": {
         "id": "ruling_umrah_tawaf",
         "isSample": false,
@@ -100,7 +100,7 @@
       "note": "خلف مقام إبراهيم",
       "mediaAsset": "learn/media/hajj_maqam.webp",
       "mediaAssetFemale": "learn/media/hajj_maqam_female.webp",
-      "counterId": "",
+      "ayahCaption": "",
       "ruling": {
         "id": "ruling_umrah_maqam",
         "isSample": false,
@@ -138,7 +138,7 @@
       "note": "٧ أشواط بين الصفا والمروة",
       "mediaAsset": "learn/media/hajj_sai.webp",
       "mediaAssetFemale": "learn/media/hajj_sai_female.webp",
-      "counterId": "sai",
+      "ayahCaption": "عند الصعود إلى الصفا",
       "ruling": {
         "id": "ruling_umrah_sai",
         "isSample": false,
@@ -178,7 +178,7 @@
       "note": "وبكده تمت العمرة",
       "mediaAsset": "learn/media/hajj_halq.webp",
       "mediaAssetFemale": "learn/media/hajj_halq_female.webp",
-      "counterId": "",
+      "ayahCaption": "",
       "ruling": {
         "id": "ruling_umrah_halq",
         "isSample": false,
@@ -215,7 +215,7 @@
       "note": "٨ ذي الحجة",
       "mediaAsset": "learn/media/hajj_mina.webp",
       "mediaAssetFemale": "learn/media/hajj_mina_female.webp",
-      "counterId": "",
+      "ayahCaption": "",
       "ruling": {
         "id": "ruling_hajj_ihram",
         "isSample": false,
@@ -239,7 +239,7 @@
       "note": "٩ ذي الحجة",
       "mediaAsset": "learn/media/hajj_arafah.webp",
       "mediaAssetFemale": "learn/media/hajj_arafah_female.webp",
-      "counterId": "",
+      "ayahCaption": "",
       "ruling": {
         "id": "ruling_hajj_arafah",
         "isSample": false,
@@ -263,7 +263,7 @@
       "note": "ليلة العيد",
       "mediaAsset": "learn/media/hajj_muzdalifah.webp",
       "mediaAssetFemale": "learn/media/hajj_muzdalifah_female.webp",
-      "counterId": "",
+      "ayahCaption": "",
       "ruling": {
         "id": "ruling_hajj_muzdalifah",
         "isSample": false,
@@ -300,7 +300,7 @@
       "note": "١٠ ذي الحجة",
       "mediaAsset": "learn/media/hajj_jamrah.webp",
       "mediaAssetFemale": "learn/media/hajj_jamrah_female.webp",
-      "counterId": "",
+      "ayahCaption": "",
       "ruling": {
         "id": "ruling_hajj_jamarat",
         "isSample": false,
@@ -324,7 +324,7 @@
       "note": "٧ أشواط حول الكعبة",
       "mediaAsset": "learn/media/hajj_ifadah.webp",
       "mediaAssetFemale": "learn/media/hajj_tawaf_female.webp",
-      "counterId": "tawaf",
+      "ayahCaption": "بين الركن اليماني والحجر الأسود",
       "ruling": {
         "id": "ruling_hajj_tawaf",
         "isSample": false,
@@ -355,7 +355,7 @@
       "note": "٧ أشواط بين الصفا والمروة",
       "mediaAsset": "learn/media/hajj_sai_hajj.webp",
       "mediaAssetFemale": "learn/media/hajj_sai_female.webp",
-      "counterId": "sai",
+      "ayahCaption": "عند الصعود إلى الصفا",
       "ruling": {
         "id": "ruling_hajj_sai",
         "isSample": false,
@@ -396,7 +396,7 @@
       "note": "١١ و١٢ و١٣ ذي الحجة",
       "mediaAsset": "learn/media/hajj_tashriq.webp",
       "mediaAssetFemale": "learn/media/hajj_tashriq_female.webp",
-      "counterId": "",
+      "ayahCaption": "",
       "ruling": {
         "id": "ruling_hajj_tashriq",
         "isSample": false,
@@ -431,7 +431,7 @@
       "note": "قبل السفر من مكة",
       "mediaAsset": "learn/media/hajj_wada.webp",
       "mediaAssetFemale": "learn/media/hajj_wada_female.webp",
-      "counterId": "tawaf",
+      "ayahCaption": "بين الركن اليماني والحجر الأسود",
       "ruling": {
         "id": "ruling_hajj_wada",
         "isSample": false,
@@ -448,7 +448,14 @@
             "view": "سنة، ولا شيء على من تركه."
           }
         ],
-        "ayahRefs": [],
+        "ayahRefs": [
+          {
+            "sura": 2,
+            "from": 201,
+            "to": 201,
+            "skip": 3
+          }
+        ],
         "source": "دار الإفتاء المصرية، فتاوى ٨٢٤٠ و٧٦٨١",
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/20832",
@@ -457,29 +464,5 @@
         "fatwaNumber": ""
       }
     }
-  ],
-  "counters": {
-    "tawaf": {
-      "id": "tawaf",
-      "rounds": 7,
-      "ayahCaption": "بين الركن اليماني والحجر الأسود",
-      "ayahRef": {
-        "sura": 2,
-        "from": 201,
-        "to": 201,
-        "skip": 3
-      }
-    },
-    "sai": {
-      "id": "sai",
-      "rounds": 7,
-      "ayahCaption": "عند الصعود إلى الصفا",
-      "ayahRef": {
-        "sura": 2,
-        "from": 158,
-        "to": 158,
-        "skip": 0
-      }
-    }
-  }
+  ]
 }
