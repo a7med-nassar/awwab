@@ -11,7 +11,7 @@
       "ruling": {
         "id": "ruling_umrah_ihram",
         "isSample": false,
-        "text": "اغتسل واتطيّب في بدنك قبل الإحرام، البس ملابس الإحرام (إزار ورداء للراجل، وللمرأة ملابسها الشرعية الساترة من غير نقاب ولا قفازين)، وانوي العمرة عند الميقات وقول: «لبيك اللهم عمرة».",
+        "text": "اغتسل وتطيّب في بدنك قبل الإحرام، والبس ملابس الإحرام (إزار ورداء للرجل، وللمرأة ملابسها الشرعية الساترة من غير نقاب ولا قفازين)، وانوِ العمرة عند الميقات وقل: «لبيك اللهم عمرة».",
         "consensus": "disputed",
         "agreedSummary": "الإحرام هو نية الدخول في العمرة، ولا تصح من غيره.",
         "madhhabs": [
@@ -32,7 +32,8 @@
           "https://www.dar-alifta.org/ar/fatwa/details/19056",
           "https://sunnah.com/bukhari:1838"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "واتطيّب للراجل وانوي وقول"
       }
     },
     {
@@ -57,7 +58,8 @@
           "https://sunnah.com/bukhari:1549",
           "https://sunnah.com/muslim:1184"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "لحد توصل"
       }
     },
     {
@@ -71,7 +73,7 @@
       "ruling": {
         "id": "ruling_umrah_tawaf",
         "isSample": false,
-        "text": "اطوف ٧ أشواط والكعبة على شمالك، ابدأ من محاذاة الحجر الأسود وأشِر له وقول «الله أكبر». ادعي بأي دعاء تحبه، وبين الركن اليماني والحجر الأسود قول دعاء سورة البقرة (آية ٢٠١).",
+        "text": "طُف ٧ أشواط والكعبة عن يسارك، وابدأ من محاذاة الحجر الأسود وأشِر إليه وقل «الله أكبر». وادعُ بما تحب، وبين الركن اليماني والحجر الأسود قل دعاء سورة البقرة (آية ٢٠١).",
         "consensus": "agreed",
         "agreedSummary": "الطواف سبعة أشواط ركن من أركان العمرة باتفاق الفقهاء.",
         "madhhabs": [],
@@ -90,13 +92,14 @@
           "https://sunnah.com/bukhari:1613",
           "https://sunnah.com/abudawud:1892"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "اطوف على شمالك وقول ادعي بأي تحبه قول"
       }
     },
     {
       "id": "umrah_maqam",
       "title": "ركعتان خلف مقام إبراهيم",
-      "short": "ركعتين الطواف",
+      "short": "ركعتا الطواف",
       "note": "خلف مقام إبراهيم",
       "mediaAsset": "learn/media/hajj_maqam.webp",
       "mediaAssetFemale": "learn/media/hajj_maqam_female.webp",
@@ -128,7 +131,8 @@
           "https://www.dar-alifta.org/ar/fatwa/details/18702",
           "https://sunnah.com/muslim:1218"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "تخلص صلّي فاضي حتة عشان تزاحمش"
       }
     },
     {
@@ -142,7 +146,7 @@
       "ruling": {
         "id": "ruling_umrah_sai",
         "isSample": false,
-        "text": "اتجه للصفا وابدأ السعي ٧ أشواط: من الصفا للمروة شوط، ومن المروة للصفا شوط، فتخلص الشوط السابع عند المروة. والرجالة تهرول بخفة بين العَلَمين الأخضرين.",
+        "text": "اتجه إلى الصفا وابدأ السعي ٧ أشواط: من الصفا إلى المروة شوط، ومن المروة إلى الصفا شوط، فينتهي الشوط السابع عند المروة. ويهرول الرجال بخفة بين العَلَمين الأخضرين.",
         "consensus": "disputed",
         "agreedSummary": "السعي سبعة أشواط بين الصفا والمروة من شعائر العمرة والحج بالاتفاق.",
         "madhhabs": [
@@ -168,7 +172,8 @@
           "https://www.dar-alifta.org/ar/fatwa/details/20047",
           "https://sunnah.com/muslim:1218"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "للصفا للمروة فتخلص والرجالة تهرول"
       }
     },
     {
@@ -203,7 +208,8 @@
           "https://sunnah.com/bukhari:1727",
           "https://sunnah.com/abudawud:1985"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "وبكده تمت الراجل والمرأة عقلة الصباع"
       }
     }
   ],
@@ -219,7 +225,7 @@
       "ruling": {
         "id": "ruling_hajj_ihram",
         "isSample": false,
-        "text": "لو كنت متمتعًا أحرم بالحج يوم ٨ ذي الحجة من مكانك في مكة وقول «لبيك اللهم حجًا»، وتوجه لمنى وصلّي الظهر والعصر والمغرب والعشاء قصرًا من غير جمع، وبيت فيها.",
+        "text": "إن كنت متمتعًا فأحرم بالحج يوم ٨ ذي الحجة من مكانك في مكة وقل «لبيك اللهم حجًا»، وتوجّه إلى منى وصلِّ الظهر والعصر والمغرب والعشاء قصرًا من غير جمع، وبِتْ فيها.",
         "consensus": "agreed",
         "agreedSummary": "لا يصح الحج من غير إحرام، والمبيت بمنى ليلة عرفة سنة.",
         "madhhabs": [],
@@ -229,7 +235,8 @@
           "https://www.dar-alifta.org/ar/fatwa/details/17207",
           "https://www.dar-alifta.org/ar/fatwa/details/23973"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "وقول لمنى وصلّي وبيت"
       }
     },
     {
@@ -253,7 +260,8 @@
           "https://www.dar-alifta.org/ar/fatwa/details/17207",
           "https://sunnah.com/tirmidhi:889"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "اتوجه لعرفة صلّي كله لحد"
       }
     },
     {
@@ -290,7 +298,8 @@
           "https://www.dar-alifta.org/ar/fatwa/details/11876",
           "https://www.dar-alifta.org/ar/fatwa/details/17207"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "روح لمزدلفة بهدوء وصلّي تقعد تصلي وترتاح وتقدر تمشي"
       }
     },
     {
@@ -314,7 +323,8 @@
           "https://www.dar-alifta.org/ar/fatwa/details/17207",
           "https://sunnah.com/bukhari:1736"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "وكده"
       }
     },
     {
@@ -345,7 +355,8 @@
           "https://www.dar-alifta.org/ar/fatwa/details/18882",
           "https://www.dar-alifta.org/ar/fatwa/details/17207"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "وطوف وصلّي وبكده"
       }
     },
     {
@@ -359,7 +370,7 @@
       "ruling": {
         "id": "ruling_hajj_sai",
         "isSample": false,
-        "text": "اسعَ بين الصفا والمروة ٧ أشواط (واجب على المتمتع، وللمفرد والقارن لو ما سعوش بعد طواف القدوم).",
+        "text": "اسعَ بين الصفا والمروة ٧ أشواط (واجب على المتمتع، وعلى المفرد والقارن إن لم يسعيا بعد طواف القدوم).",
         "consensus": "disputed",
         "agreedSummary": "السعي بين الصفا والمروة مشروع في الحج بالاتفاق.",
         "madhhabs": [
@@ -386,7 +397,8 @@
           "https://www.dar-alifta.org/ar/fatwa/details/17207",
           "https://sunnah.com/muslim:1218"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "وللمفرد سعوش"
       }
     },
     {
@@ -421,7 +433,8 @@
           "https://www.dar-alifta.org/ar/fatwa/details/23969",
           "https://sunnah.com/bukhari:1751"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "تعجّلتش التلاتة وبيت تقدر"
       }
     },
     {
@@ -435,7 +448,7 @@
       "ruling": {
         "id": "ruling_hajj_wada",
         "isSample": false,
-        "text": "قبل ما تسافر من مكة طوف طواف الوداع ٧ أشواط، يكون آخر عهدك بالبيت. والحائض والنفساء مش عليهم طواف وداع.",
+        "text": "قبل أن تسافر من مكة طُف طواف الوداع ٧ أشواط، ليكون آخر عهدك بالبيت. وليس على الحائض والنفساء طواف وداع.",
         "consensus": "disputed",
         "agreedSummary": "طواف الوداع مشروع عند مغادرة مكة، ولا وداع على الحائض باتفاق الفقهاء.",
         "madhhabs": [
@@ -461,7 +474,8 @@
           "https://www.dar-alifta.org/ar/fatwa/details/20832",
           "https://www.dar-alifta.org/ar/fatwa/details/18882"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "طوف والحائض عليهم"
       }
     }
   ]

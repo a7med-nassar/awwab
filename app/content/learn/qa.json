@@ -90,7 +90,7 @@
       "ruling": {
         "id": "ruling_qa_basics_1",
         "isSample": false,
-        "text": "الإيمان تصديق بالقلب، والإسلام قول وعمل: تنطق الشهادتين وتعمل الفروض. والاتنين مرتبطين ببعض، ما ينفعش واحد من غير التاني.",
+        "text": "الإيمان تصديق بالقلب، والإسلام قول وعمل: تنطق بالشهادتين وتؤدي الفروض. والاثنان مرتبطان، فلا يصح أحدهما دون الآخر.",
         "consensus": "agreed",
         "agreedSummary": "",
         "madhhabs": [],
@@ -99,7 +99,8 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/19810"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "إيه وتعمل والاتنين مرتبطين ببعض ينفعش واحد غير التاني"
       }
     },
     {
@@ -120,7 +121,8 @@
           "https://www.dar-alifta.org/ar/fatwa/details/16394",
           "https://sunnah.com/muslim:16"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "بصلي وبزكي كفاية واللي توب تعوّضه"
       }
     },
     {
@@ -148,14 +150,15 @@
           "https://www.dar-alifta.org/ar/fatwa/details/11450",
           "https://www.dar-alifta.org/ar/fatwa/details/18651"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "إزاي سيب ترجعلوش ربنا وكتّر وما تحكيش لحد بيقبل"
       }
     },
     {
       "id": "qa_basics_4",
       "category": "basics",
       "femaleOnly": false,
-      "question": "اغتبت حد، لازم أقوله؟",
+      "question": "اغتبت أحدًا، هل يلزمني إخباره؟",
       "ruling": {
         "id": "ruling_qa_basics_4",
         "isSample": false,
@@ -168,7 +171,8 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/18485"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "لازم أقوله تقوله ممكن يزعّله ويعمل وبطّل ربنا وادعيله وقول عنه كلام كويس الأماكن اللي"
       }
     },
     {
@@ -179,7 +183,7 @@
       "ruling": {
         "id": "ruling_qa_basics_5",
         "isSample": false,
-        "text": "الشرك بالله، والسحر، وقتل النفس، والربا، وأكل مال اليتيم، والهروب من القتال، واتهام الستات العفيفات في شرفهم.",
+        "text": "الشرك بالله، والسحر، وقتل النفس، والربا، وأكل مال اليتيم، والفرار من القتال، واتهام النساء العفيفات في شرفهن.",
         "consensus": "agreed",
         "agreedSummary": "",
         "madhhabs": [],
@@ -188,14 +192,15 @@
         "links": [
           "https://sunnah.com/bukhari:2766"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "إيه السبعة اللي والهروب الستات شرفهم"
       }
     },
     {
       "id": "qa_basics_6",
       "category": "basics",
       "femaleOnly": false,
-      "question": "التشاؤم من رقم أو يوم معين حرام؟",
+      "question": "هل التشاؤم من رقم أو يوم معيّن حرام؟",
       "ruling": {
         "id": "ruling_qa_basics_6",
         "isSample": false,
@@ -208,18 +213,19 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/16243"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "أيوه بتجيب كله بإيد ربنا إنما مفيش مشكلة"
       }
     },
     {
       "id": "qa_basics_7",
       "category": "basics",
       "femaleOnly": false,
-      "question": "الرقية بالقرآن جايزة؟",
+      "question": "هل الرقية بالقرآن جائزة؟",
       "ruling": {
         "id": "ruling_qa_basics_7",
         "isSample": false,
-        "text": "أيوه، بشرط تكون بكلام ربنا أو أسمائه وصفاته، وبكلام مفهوم، وتبقى عارف إن الشافي هو الله. وخد العلاج معاها، وابعد عن الدجالين.",
+        "text": "نعم، بشرط أن تكون بكلام الله أو أسمائه وصفاته، وبكلام مفهوم، وأن تعلم أن الشافي هو الله. وخذ العلاج معها، وابتعد عن الدجالين.",
         "consensus": "agreed",
         "agreedSummary": "",
         "madhhabs": [],
@@ -228,7 +234,8 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/17034"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "جايزة أيوه ربنا وتبقى عارف وخد معاها وابعد"
       }
     },
     {
@@ -239,9 +246,9 @@
       "ruling": {
         "id": "ruling_qa_wudu_1",
         "isSample": false,
-        "text": "نعم. يمسح المقيم يومًا وليلة، والمسافر ثلاثة أيام بلياليها، وتُحسب المدة من أول حدث بعد اللبس. وشرطه عند جمهور الفقهاء أن يكون متينًا يمكن المشي به، ساترًا للقدم مع الكعبين، طاهرًا، ومُلبَسًا على وضوء. وإن احتجت ولم تجد غير جورب خفيف، فلا حرج في تقليد من أجازه.",
+        "text": "نعم. يمسح المقيم يومًا وليلة، والمسافر ثلاثة أيام بلياليها، وتُحسب المدة من أول حدث بعد اللبس. وشرطه عند جمهور الفقهاء أن يكون متينًا يمكن المشي به، ساترًا للقدم مع الكعبين، طاهرًا، وملبوسًا على وضوء. وإن احتجت ولم تجد غير جورب خفيف، فلا حرج في تقليد من أجازه.",
         "consensus": "disputed",
-        "agreedSummary": "المسح على الشراب جائز عند جمهور الفقهاء بشروط.",
+        "agreedSummary": "المسح على الجورب جائز عند جمهور الفقهاء بشروط.",
         "madhhabs": [
           {
             "school": "جمهور الفقهاء",
@@ -258,14 +265,15 @@
           "https://www.dar-alifta.org/ar/fatwa/details/15037",
           "https://www.dar-alifta.org/ar/fatwa/details/19843"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "والمدة تتحسب ينتقض وضوؤك تقدر تمشي بيه ومغطي القدم وطاهر ولابسه ولو محتاج ومالقيتش تقلّد اللي"
       }
     },
     {
       "id": "qa_wudu_2",
       "category": "wudu",
       "femaleOnly": false,
-      "question": "لمس الزوجة ينقض الوضوء؟",
+      "question": "هل لمس الزوجة ينقض الوضوء؟",
       "ruling": {
         "id": "ruling_qa_wudu_2",
         "isSample": false,
@@ -279,7 +287,7 @@
           },
           {
             "school": "المالكية",
-            "view": "ينقض لو كان بشهوة."
+            "view": "ينقض إن كان بشهوة."
           }
         ],
         "ayahRefs": [],
@@ -287,20 +295,21 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/17108"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "ودار بتقول اللي الموضوع بيتكرر معاه يقدر ياخد ينقضش"
       }
     },
     {
       "id": "qa_wudu_3",
       "category": "wudu",
       "femaleOnly": false,
-      "question": "نزيف الأنف أو الترجيع ينقض الوضوء؟",
+      "question": "هل نزيف الأنف أو القيء ينقض الوضوء؟",
       "ruling": {
         "id": "ruling_qa_wudu_3",
         "isSample": false,
-        "text": "لأ. اغسل مكان الدم أو القيء وصلّي بوضوئك. ولو جددت الوضوء يبقى أحسن.",
+        "text": "لا. اغسل موضع الدم أو القيء وصلِّ بوضوئك. وإن جددت الوضوء فهو أفضل.",
         "consensus": "disputed",
-        "agreedSummary": "ده المختار للفتوى في القيء، قليل أو كتير.",
+        "agreedSummary": "هذا هو المختار للفتوى في القيء، قليلًا كان أو كثيرًا.",
         "madhhabs": [
           {
             "school": "المالكية والشافعية",
@@ -308,7 +317,7 @@
           },
           {
             "school": "الحنابلة",
-            "view": "الدم القليل من الأنف ما ينقضش، والقيء الكتير ينقض."
+            "view": "الدم القليل من الأنف لا ينقض، والقيء الكثير ينقض."
           },
           {
             "school": "الحنفية",
@@ -321,14 +330,15 @@
           "https://www.dar-alifta.org/ar/fatwa/details/18044",
           "https://www.dar-alifta.org/ar/fatwa/details/21756"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "الترجيع مكان وصلّي ولو يبقى أحسن"
       }
     },
     {
       "id": "qa_wudu_4",
       "category": "wudu",
       "femaleOnly": false,
-      "question": "المونيكير والكريم يمنعوا الوضوء؟",
+      "question": "هل يمنع طلاء الأظافر (المونيكير) والكريم الوضوء؟",
       "ruling": {
         "id": "ruling_qa_wudu_4",
         "isSample": false,
@@ -341,7 +351,8 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/12746"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "يمنعوا بينقضوش لازم يتشالوا تتوضى بيعملوا الميه توصل للضفر"
       }
     },
     {
@@ -361,14 +372,15 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/17418"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "أتوضى إزاي وعندي باقي عادي بإيدك المكان اللي ولو والميه تضرّوش"
       }
     },
     {
       "id": "qa_wudu_6",
       "category": "wudu",
       "femaleOnly": false,
-      "question": "أشك أنني أحدثت بعد الوضوء، ماذا أفعل؟",
+      "question": "أشك أن نقطة نزلت مني بعد الوضوء، ماذا أفعل؟",
       "ruling": {
         "id": "ruling_qa_wudu_6",
         "isSample": false,
@@ -382,7 +394,8 @@
           "https://www.dar-alifta.org/ar/fatwa/details/13273",
           "https://www.dar-alifta.org/ar/fatwa/details/12401"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "بشك أعمل إيه تلتفتش للشك وما تفتّشش وراه وسوسة وضوءك باقي لحد تتأكد إنه اتنقض"
       }
     },
     {
@@ -393,7 +406,7 @@
       "ruling": {
         "id": "ruling_qa_wudu_7",
         "isSample": false,
-        "text": "استنجي وحط حاجة تمنع النقط توصل لهدومك، واتوضى لكل فرض. صلّي بالوضوء ده الفرض وأي سنن، ولو نزل حاجة وانت بتصلي ما تضرّكش.",
+        "text": "استنجِ وضع ما يمنع وصول النقط إلى ملابسك، وتوضّأ لكل فرض. وصلِّ بهذا الوضوء الفرض وما شئت من السنن، وإن نزل شيء وأنت تصلي فلا يضرّك.",
         "consensus": "agreed",
         "agreedSummary": "",
         "madhhabs": [],
@@ -402,14 +415,15 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/22609"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "عندي إزاي استنجي وحط حاجة تمنع توصل لهدومك واتوضى بالوضوء وأي ولو بتصلي تضرّكش"
       }
     },
     {
       "id": "qa_wudu_8",
       "category": "wudu",
       "femaleOnly": false,
-      "question": "خرج مني ريح وانا في نص الوضوء، أكمّل؟",
+      "question": "خرج مني ريح في أثناء الوضوء، هل أكمل؟",
       "ruling": {
         "id": "ruling_qa_wudu_8",
         "isSample": false,
@@ -422,7 +436,8 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/16532"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "وانا الأول بينقض اللي عملته منه"
       }
     },
     {
@@ -433,7 +448,7 @@
       "ruling": {
         "id": "ruling_qa_wudu_9",
         "isSample": false,
-        "text": "أيوه، الاستنجاء بالمناديل جايز.",
+        "text": "نعم، الاستنجاء بالمناديل جائز.",
         "consensus": "agreed",
         "agreedSummary": "",
         "madhhabs": [],
@@ -442,7 +457,8 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/15733"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "الميه الحمام أيوه جايز"
       }
     },
     {
@@ -453,7 +469,7 @@
       "ruling": {
         "id": "ruling_qa_ghusl_1",
         "isSample": false,
-        "text": "نعم، إذا اغتسلت بنية الطهارة من الجنابة أو الحيض وعمّمت الماء على جسمك كله، فهذا يكفي عن الوضوء. أما إن كان الغسل للجمعة أو للتنظّف، فيجب الوضوء.",
+        "text": "نعم، إذا اغتسلت بنية الطهارة من الجنابة أو الحيض وعمّمت الماء على جسمك كله، فهذا يكفي عن الوضوء. أما إن كان الغسل للجمعة أو للنظافة، فيلزم أن تنوي معه الوضوء.",
         "consensus": "agreed",
         "agreedSummary": "الغسل بنية رفع الحدث الأكبر يكفي عن الوضوء ما لم ينتقض أثناءه.",
         "madhhabs": [],
@@ -462,7 +478,8 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/16339"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "ووصّلت الميه لجسمك بيكفي فلازم معاه"
       }
     },
     {
@@ -489,7 +506,8 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/16524"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "الجو جدًا وما فيش الميه الأذى تتيمم وتصلي عشان تفوتش وأول تقدر تسخّن تستعملها تغتسل"
       }
     },
     {
@@ -509,7 +527,8 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/12467"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "إيه بينزل وبيوجب الاتنين دول اغسل مكانهم واتوضى"
       }
     },
     {
@@ -520,7 +539,7 @@
       "ruling": {
         "id": "ruling_qa_clean_1",
         "isSample": false,
-        "text": "لأ، الكحول في العطور مش نجس، وتقدر تصلي بيه.",
+        "text": "لا، الكحول في العطور ليس نجسًا، ويمكنك أن تصلي به.",
         "consensus": "agreed",
         "agreedSummary": "",
         "madhhabs": [],
@@ -529,14 +548,15 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/11368"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "اللي الهدوم وتقدر بيه"
       }
     },
     {
       "id": "qa_clean_2",
       "category": "ghusl",
       "femaleOnly": false,
-      "question": "القطة نجسة؟",
+      "question": "هل القطة نجسة؟",
       "ruling": {
         "id": "ruling_qa_clean_2",
         "isSample": false,
@@ -549,7 +569,8 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/17519"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "المكان اللي عليه"
       }
     },
     {
@@ -569,18 +590,19 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/17233"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "فايتة سنين إزاي اللي كنتش بتصلي أغلب وصلّي زيه لحد تخلّص أهم"
       }
     },
     {
       "id": "qa_salah_2",
       "category": "salah",
       "femaleOnly": false,
-      "question": "نمت أو نسيت وفاتتني صلاة؟",
+      "question": "نمت أو نسيت ففاتتني صلاة، ماذا أفعل؟",
       "ruling": {
         "id": "ruling_qa_salah_2",
         "isSample": false,
-        "text": "صلّيها أول ما تصحى أو تفتكر.",
+        "text": "صلِّها متى استيقظت أو تذكّرت.",
         "consensus": "agreed",
         "agreedSummary": "",
         "madhhabs": [],
@@ -590,7 +612,8 @@
           "https://sunnah.com/bukhari:597",
           "https://sunnah.com/muslim:684c"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "وفاتتني صلّيها أول تصحى تفتكر"
       }
     },
     {
@@ -601,7 +624,7 @@
       "ruling": {
         "id": "ruling_qa_salah_3",
         "isSample": false,
-        "text": "لو الوقوف بيتعبك تعب زيادة عن العادي: بيزوّد الألم، أو بيأخّر الشفا، أو بيضيّع خشوعك.",
+        "text": "إذا كان القيام يشق عليك مشقة زائدة عن المعتاد: يزيد الألم، أو يؤخر الشفاء، أو يُذهب خشوعك.",
         "consensus": "agreed",
         "agreedSummary": "",
         "madhhabs": [],
@@ -610,18 +633,19 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/20955"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "إمتى أقدر الوقوف بيتعبك تعب زيادة العادي بيزوّد بيأخّر بيضيّع"
       }
     },
     {
       "id": "qa_salah_4",
       "category": "salah",
       "femaleOnly": false,
-      "question": "صلّيت وطلعت القبلة غلط؟",
+      "question": "صلّيت ثم تبيّن أن اتجاه القبلة خطأ، ماذا أفعل؟",
       "ruling": {
         "id": "ruling_qa_salah_4",
         "isSample": false,
-        "text": "لو سألت أو اجتهدت قبل ما تصلي، صلاتك صحيحة ومش هتعيد. ولو صلّيت من غير ما تسأل ولا تدوّر، تعيدها.",
+        "text": "إن سألت أو اجتهدت قبل الصلاة فصلاتك صحيحة ولا تعيدها. وإن صلّيت من غير سؤال ولا اجتهاد فأعدها.",
         "consensus": "agreed",
         "agreedSummary": "",
         "madhhabs": [],
@@ -630,18 +654,19 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/21498"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "وطلعت غلط تصلي ومش هتعيد ولو تسأل تدوّر"
       }
     },
     {
       "id": "qa_salah_5",
       "category": "salah",
       "femaleOnly": false,
-      "question": "لقيت نجاسة على هدومي بعد ما صلّيت؟",
+      "question": "وجدت نجاسة على ملابسي بعد الصلاة، ماذا أفعل؟",
       "ruling": {
         "id": "ruling_qa_salah_5",
         "isSample": false,
-        "text": "صلاتك صحيحة لأنك ما كنتش تعرف، ويُستحب تعيدها. إنما لو كنت عارف قبل الصلاة، ما تصحّش.",
+        "text": "صلاتك صحيحة لأنك لم تكن تعلم، ويُستحب أن تعيدها. أما إن كنت تعلم قبل الصلاة فلا تصح.",
         "consensus": "agreed",
         "agreedSummary": "",
         "madhhabs": [],
@@ -650,20 +675,21 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/21747"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "لقيت هدومي صلّيت كنتش تعرف إنما عارف تصحّش"
       }
     },
     {
       "id": "qa_salah_6",
       "category": "salah",
       "femaleOnly": false,
-      "question": "لو اتكلمت أو لفّيت وشي في الصلاة؟",
+      "question": "ما حكم الكلام أو الالتفات في الصلاة؟",
       "ruling": {
         "id": "ruling_qa_salah_6",
         "isSample": false,
-        "text": "الكلام مع الناس مش من الصلاة؛ الصلاة تسبيح وتكبير وقراءة قرآن. ولفّ الوش من غير حاجة مكروه، وما تلفّش صدرك عن القبلة؛ ده ممكن يبطّل صلاتك.",
+        "text": "الكلام مع الناس ليس من الصلاة؛ فالصلاة تسبيح وتكبير وقراءة قرآن. والالتفات بالوجه من غير حاجة مكروه، ولا تحوّل صدرك عن القبلة؛ فقد يُبطل ذلك صلاتك.",
         "consensus": "disputed",
-        "agreedSummary": "لو لفّيت صدرك عن القبلة بقصد ومن غير عذر:",
+        "agreedSummary": "إن حوّلت صدرك عن القبلة عمدًا وبلا عذر:",
         "madhhabs": [
           {
             "school": "الحنفية والشافعية",
@@ -671,11 +697,11 @@
           },
           {
             "school": "المالكية",
-            "view": "ما تبطلش طالما رجليك لسه ناحية القبلة."
+            "view": "لا تبطل ما دامت رجلاك إلى القبلة."
           },
           {
             "school": "الحنابلة",
-            "view": "ما تبطلش إلا لو لفّيت بجسمك كله."
+            "view": "لا تبطل إلا إن استدرت بجسمك كله."
           }
         ],
         "ayahRefs": [],
@@ -684,18 +710,19 @@
           "https://www.dar-alifta.org/ar/fatwa/details/17004",
           "https://sunnah.com/muslim:537"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "اتكلمت لفّيت وشي ولفّ الوش وما تلفّش ممكن"
       }
     },
     {
       "id": "qa_salah_7",
       "category": "salah",
       "femaleOnly": false,
-      "question": "ينفع أعدّي قدّام حد بيصلي؟",
+      "question": "هل يجوز المرور أمام المصلي؟",
       "ruling": {
         "id": "ruling_qa_salah_7",
         "isSample": false,
-        "text": "لو حاطط قدّامه حاجة (سترة)، عدّي من وراها. ولو مش حاطط، ما تعدّيش في المسافة من رجله لمكان سجوده.",
+        "text": "إن وضع أمامه شيئًا (سترة) فمُرّ من ورائها. وإن لم يضع، فلا تمرّ في المسافة بين قدميه وموضع سجوده.",
         "consensus": "agreed",
         "agreedSummary": "",
         "madhhabs": [],
@@ -704,7 +731,8 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/22161"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "ينفع أعدّي قدّام بيصلي حاطط قدّامه حاجة عدّي وراها ولو تعدّيش رجله لمكان"
       }
     },
     {
@@ -724,14 +752,15 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/17478"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "إيه اللي ركعتين وركعتين ولو خليت أربعة يبقوا"
       }
     },
     {
       "id": "qa_salah_9",
       "category": "salah",
       "femaleOnly": false,
-      "question": "القنوت في الفجر لازم؟",
+      "question": "هل القنوت في الفجر واجب؟",
       "ruling": {
         "id": "ruling_qa_salah_9",
         "isSample": false,
@@ -753,7 +782,8 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/17009"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "لازم مختلفين اعمل بيعمل ومفيش"
       }
     },
     {
@@ -764,7 +794,7 @@
       "ruling": {
         "id": "ruling_qa_salah_10",
         "isSample": false,
-        "text": "قول زي المؤذن. ولما يقول «حي على الصلاة» و«حي على الفلاح» قول: لا حول ولا قوة إلا بالله.",
+        "text": "قل مثل ما يقول المؤذن. وعند «حي على الصلاة» و«حي على الفلاح» قل: لا حول ولا قوة إلا بالله.",
         "consensus": "agreed",
         "agreedSummary": "",
         "madhhabs": [],
@@ -773,18 +803,19 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/18082"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "أعمل إيه وانا بسمع ولما"
       }
     },
     {
       "id": "qa_salah_11",
       "category": "salah",
       "femaleOnly": false,
-      "question": "دخلت المسجد، أقعد على طول؟",
+      "question": "دخلت المسجد، هل أجلس مباشرة؟",
       "ruling": {
         "id": "ruling_qa_salah_11",
         "isSample": false,
-        "text": "صلّي ركعتين تحية المسجد قبل ما تقعد. ولو صلّيت سنة الصلاة، بتكفي عنهم.",
+        "text": "صلِّ ركعتين تحية المسجد قبل أن تجلس. وإن صلّيت سنة الصلاة كفت عنهما.",
         "consensus": "agreed",
         "agreedSummary": "",
         "madhhabs": [],
@@ -794,14 +825,15 @@
           "https://www.dar-alifta.org/ar/fatwa/details/17347",
           "https://sunnah.com/bukhari:444"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "أقعد على طول تقعد ولو بتكفي"
       }
     },
     {
       "id": "qa_salah_12",
       "category": "salah",
       "femaleOnly": false,
-      "question": "أغمى عليّ وفاتتني صلوات، أقضيها؟",
+      "question": "أُغمي عليّ وفاتتني صلوات، هل أقضيها؟",
       "ruling": {
         "id": "ruling_qa_salah_12",
         "isSample": false,
@@ -814,14 +846,15 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/17414"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "اللي ولو طوّل تقضي"
       }
     },
     {
       "id": "qa_salah_13",
       "category": "salah",
       "femaleOnly": false,
-      "question": "ينفع أجمع الصلوات بسبب الشغل؟",
+      "question": "هل يجوز جمع الصلوات بسبب العمل؟",
       "ruling": {
         "id": "ruling_qa_salah_13",
         "isSample": false,
@@ -831,11 +864,11 @@
         "madhhabs": [
           {
             "school": "الجمهور",
-            "view": "ما يجمعش من غير سفر أو مرض أو مطر."
+            "view": "لا يجمع من غير سفر أو مرض أو مطر."
           },
           {
             "school": "الحنابلة وابن سيرين وغيرهم",
-            "view": "يجوز للحاجة، زي أصحاب الشغل الشاق."
+            "view": "يجوز للحاجة، كأصحاب الأعمال الشاقة."
           }
         ],
         "ayahRefs": [],
@@ -843,7 +876,8 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/19343"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "ينفع أجمع الشغل شغلك فيه ومش هتعرف تصلي الوقت أجازوا تجمع غير تبقى"
       }
     },
     {
@@ -854,7 +888,7 @@
       "ruling": {
         "id": "ruling_qa_jamaah_1",
         "isSample": false,
-        "text": "أفضل من صلاتك لوحدك بـ٢٧ درجة.",
+        "text": "أفضل من صلاتك وحدك بـ٢٧ درجة.",
         "consensus": "agreed",
         "agreedSummary": "",
         "madhhabs": [],
@@ -864,28 +898,29 @@
           "https://www.dar-alifta.org/ar/fatwa/details/17766",
           "https://www.dar-alifta.org/ar/fatwa/details/22172"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "إيه لوحدك"
       }
     },
     {
       "id": "qa_jamaah_2",
       "category": "jamaah",
       "femaleOnly": false,
-      "question": "أقرا الفاتحة ورا الإمام؟",
+      "question": "هل أقرأ الفاتحة خلف الإمام؟",
       "ruling": {
         "id": "ruling_qa_jamaah_2",
         "isSample": false,
-        "text": "في الركعات السرية، زي الظهر والعصر، اقراها. وفي الجهرية اسمع الإمام، ولو سكت بعد الفاتحة اقراها. ولو تعبان ومش قادر، قراءة الإمام تكفيك.",
+        "text": "في الركعات السرية، كالظهر والعصر، اقرأها. وفي الجهرية استمع إلى الإمام، وإن سكت بعد الفاتحة فاقرأها. وإن كنت متعبًا لا تقدر، فقراءة الإمام تكفيك.",
         "consensus": "disputed",
         "agreedSummary": "",
         "madhhabs": [
           {
             "school": "الشافعية",
-            "view": "لازم يقراها في السرية والجهرية."
+            "view": "تلزمه قراءتها في السرية والجهرية."
           },
           {
             "school": "الحنابلة",
-            "view": "مستحبة في السرية، ولما الإمام يسكت في الجهرية."
+            "view": "مستحبة في السرية، وعند سكوت الإمام في الجهرية."
           },
           {
             "school": "المالكية",
@@ -902,18 +937,19 @@
           "https://www.dar-alifta.org/ar/fatwa/details/24228",
           "https://www.dar-alifta.org/ar/fatwa/details/16823"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "ورا اسمع ولو تعبان ومش قادر"
       }
     },
     {
       "id": "qa_jamaah_3",
       "category": "jamaah",
       "femaleOnly": false,
-      "question": "ابني الصغير ينفع يصلي بينا إمام؟",
+      "question": "هل يجوز أن يصلي بنا ابني الصغير إمامًا؟",
       "ruling": {
         "id": "ruling_qa_jamaah_3",
         "isSample": false,
-        "text": "أيوه، لو فاهم أحكام الصلاة وملتزم بيها، ينفع يصلي بأهله في البيت.",
+        "text": "نعم، إن كان يفهم أحكام الصلاة ويلتزم بها، جاز أن يصلي بأهله في البيت.",
         "consensus": "disputed",
         "agreedSummary": "",
         "madhhabs": [
@@ -932,14 +968,15 @@
           "https://www.dar-alifta.org/ar/fatwa/details/17046",
           "https://www.dar-alifta.org/ar/fatwa/details/14807"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "ينفع بينا أيوه فاهم وملتزم بيها"
       }
     },
     {
       "id": "qa_jamaah_4",
       "category": "jamaah",
       "femaleOnly": false,
-      "question": "المسجد مليان، أصلي برّه؟",
+      "question": "المسجد ممتلئ، هل أصلي خارجه؟",
       "ruling": {
         "id": "ruling_qa_jamaah_4",
         "isSample": false,
@@ -952,14 +989,15 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/11213"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "مليان برّه أيوه ورا نفس خطه طالما تقدر تتابعه وما تتقدمش مفيش تاني"
       }
     },
     {
       "id": "qa_jamaah_5",
       "category": "jamaah",
       "femaleOnly": false,
-      "question": "صلّيت لوحدي والجماعة شغّالة، صلاتي صحيحة؟",
+      "question": "صلّيت وحدي والجماعة قائمة، هل صلاتي صحيحة؟",
       "ruling": {
         "id": "ruling_qa_jamaah_5",
         "isSample": false,
@@ -972,7 +1010,8 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/19882"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "لوحدي شغّالة ضيّعت كبير وده غلط غير"
       }
     },
     {
@@ -983,7 +1022,7 @@
       "ruling": {
         "id": "ruling_qa_jumuah_1",
         "isSample": false,
-        "text": "صلّيها ظهر أربع ركعات. ولو كنت سايبها من غير عذر، ده ذنب محتاج توبة.",
+        "text": "صلِّها ظهرًا أربع ركعات. وإن كنت تركتها بلا عذر، فذلك ذنب يحتاج إلى توبة.",
         "consensus": "agreed",
         "agreedSummary": "",
         "madhhabs": [],
@@ -993,28 +1032,29 @@
           "https://www.dar-alifta.org/ar/fatwa/details/19252",
           "https://www.dar-alifta.org/ar/fatwa/details/16896"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "أعمل إيه صلّيها ولو سايبها غير محتاج"
       }
     },
     {
       "id": "qa_jumuah_2",
       "category": "jumuah",
       "femaleOnly": false,
-      "question": "لحقت الإمام في آخر الجمعة؟",
+      "question": "أدركت الإمام في آخر الجمعة، ماذا أفعل؟",
       "ruling": {
         "id": "ruling_qa_jumuah_2",
         "isSample": false,
-        "text": "لو لحقت ركوع الركعة التانية، تبقى لحقت الجمعة: قوم هات ركعة. ولو دخلت بعد الركوع ده، كمّلها ظهر أربع ركعات.",
+        "text": "إن أدركت ركوع الركعة الثانية فقد أدركت الجمعة: قم وأتِ بركعة. وإن دخلت بعد هذا الركوع، فأتمّها ظهرًا أربع ركعات.",
         "consensus": "disputed",
         "agreedSummary": "",
         "madhhabs": [
           {
             "school": "الجمهور",
-            "view": "تتلحق بركوع الركعة التانية."
+            "view": "تُدرَك بركوع الركعة الثانية."
           },
           {
             "school": "الحنفية",
-            "view": "تتلحق حتى لو دخلت في التشهد."
+            "view": "تُدرَك وإن دخلت في التشهد."
           }
         ],
         "ayahRefs": [],
@@ -1023,28 +1063,29 @@
           "https://www.dar-alifta.org/ar/fatwa/details/14809",
           "https://www.dar-alifta.org/ar/fatwa/details/19927"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "لحقت التانية تبقى قوم هات ولو كمّلها"
       }
     },
     {
       "id": "qa_jumuah_3",
       "category": "jumuah",
       "femaleOnly": false,
-      "question": "دخلت والخطيب بيخطب، أصلي ركعتين؟",
+      "question": "دخلت والخطيب يخطب، هل أصلي ركعتين؟",
       "ruling": {
         "id": "ruling_qa_jumuah_3",
         "isSample": false,
-        "text": "عند الشافعية صلّي ركعتين خفاف وبعدين اقعد اسمع. وفي مذاهب تانية تقعد على طول.",
+        "text": "عند الشافعية صلِّ ركعتين خفيفتين ثم اجلس واستمع. وفي مذاهب أخرى تجلس مباشرة.",
         "consensus": "disputed",
         "agreedSummary": "",
         "madhhabs": [
           {
             "school": "الشافعية",
-            "view": "ركعتين خفاف تحية المسجد."
+            "view": "ركعتان خفيفتان تحية المسجد."
           },
           {
             "school": "الحنفية والمالكية",
-            "view": "يقعد يسمع من غير صلاة."
+            "view": "يجلس ويستمع من غير صلاة."
           }
         ],
         "ayahRefs": [],
@@ -1052,18 +1093,19 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/17467"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "بيخطب خفاف وبعدين اقعد اسمع تانية تقعد على طول"
       }
     },
     {
       "id": "qa_jumuah_4",
       "category": "jumuah",
       "femaleOnly": false,
-      "question": "ينفع أتكلم والخطيب بيخطب؟",
+      "question": "هل يجوز الكلام والخطيب يخطب؟",
       "ruling": {
         "id": "ruling_qa_jumuah_4",
         "isSample": false,
-        "text": "لأ، اسكت واسمع. حتى لو هتقول للي جنبك «اسكت».",
+        "text": "لا، اسكت واستمع. ولا تقل حتى لمن بجانبك «اسكت».",
         "consensus": "agreed",
         "agreedSummary": "",
         "madhhabs": [],
@@ -1073,14 +1115,15 @@
           "https://sunnah.com/muslim:851a",
           "https://sunnah.com/muslim:857a"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "ينفع أتكلم بيخطب واسمع هتقول للي جنبك"
       }
     },
     {
       "id": "qa_jumuah_5",
       "category": "jumuah",
       "femaleOnly": false,
-      "question": "الغسل يوم الجمعة فرض؟",
+      "question": "هل الغسل يوم الجمعة فرض؟",
       "ruling": {
         "id": "ruling_qa_jumuah_5",
         "isSample": false,
@@ -1093,7 +1136,8 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/17473"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "اللي رايح والأحسن تحافظ"
       }
     },
     {
@@ -1104,7 +1148,7 @@
       "ruling": {
         "id": "ruling_qa_sahw_1",
         "isSample": false,
-        "text": "الاتنين واردين عن النبي ﷺ: سجد قبل السلام لما نسي التشهد الأول، وسجد بعد السلام لما صلى الظهر خمس ركعات.",
+        "text": "كلاهما وارد عن النبي ﷺ: سجد قبل السلام لما نسي التشهد الأول، وسجد بعد السلام لما صلى الظهر خمس ركعات.",
         "consensus": "agreed",
         "agreedSummary": "سجود السهو ثبت عن النبي ﷺ قبل السلام وبعده.",
         "madhhabs": [],
@@ -1114,7 +1158,8 @@
           "https://sunnah.com/bukhari:1224",
           "https://sunnah.com/bukhari:1226"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "الاتنين واردين"
       }
     },
     {
@@ -1125,21 +1170,21 @@
       "ruling": {
         "id": "ruling_qa_travel_1",
         "isSample": false,
-        "text": "لما تسافر حوالي ٨١ كم أو أكتر وتخرج من بلدك، تقدر تصلي الظهر والعصر والعشاء ركعتين، وتجمع الظهر مع العصر والمغرب مع العشاء، طالما ناوي تقعد أقل من ٤ أيام غير يوم الوصول ويوم الرجوع.",
+        "text": "إذا سافرت نحو ٨١ كم أو أكثر وخرجت من بلدك، فلك أن تصلي الظهر والعصر والعشاء ركعتين، وأن تجمع الظهر مع العصر والمغرب مع العشاء، ما دمت تنوي الإقامة أقل من ٤ أيام غير يومي الوصول والرجوع.",
         "consensus": "disputed",
         "agreedSummary": "قصر الصلاة في السفر مشروع بالقرآن والسنة والإجماع.",
         "madhhabs": [
           {
             "school": "المالكية وأكثر الشافعية، وهو المختار للفتوى",
-            "view": "مسافة القصر حوالي ٨٠٫٦٤ كم."
+            "view": "مسافة القصر نحو ٨٠٫٦٤ كم."
           },
           {
             "school": "الحنفية",
-            "view": "المسافة حوالي ٨١ كم، والقصر لمن نوى إقامة أقل من ١٥ يومًا."
+            "view": "المسافة نحو ٨١ كم، والقصر لمن نوى إقامة أقل من ١٥ يومًا."
           },
           {
             "school": "الحنابلة",
-            "view": "المسافة حوالي ١٣٨ كم."
+            "view": "المسافة نحو ١٣٨ كم."
           }
         ],
         "ayahRefs": [
@@ -1156,18 +1201,19 @@
           "https://www.dar-alifta.org/ar/fatwa/details/16078",
           "https://www.dar-alifta.org/ar/fatwa/details/11050"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "لما تسافر حوالي أكتر وتخرج تقدر وتجمع طالما ناوي تقعد ويوم"
       }
     },
     {
       "id": "qa_travel_2",
       "category": "travel",
       "femaleOnly": false,
-      "question": "مسافر وصلّيت ورا إمام مقيم، أقصر؟",
+      "question": "مسافر وصلّيت خلف إمام مقيم، هل أقصر؟",
       "ruling": {
         "id": "ruling_qa_travel_2",
         "isSample": false,
-        "text": "لأ، صلّي معاه أربع ركعات كاملين.",
+        "text": "لا، صلِّ معه أربع ركعات كاملة.",
         "consensus": "agreed",
         "agreedSummary": "",
         "madhhabs": [],
@@ -1176,7 +1222,8 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/24553"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "ورا معاه كاملين"
       }
     },
     {
@@ -1187,7 +1234,7 @@
       "ruling": {
         "id": "ruling_qa_travel_3",
         "isSample": false,
-        "text": "لو تقدر، صلّي واقف واتجه للقبلة. ولو خايف تقع، صلّي على قد ما تقدر.",
+        "text": "إن استطعت فصلِّ قائمًا متجهًا إلى القبلة. وإن خفت السقوط فصلِّ على قدر استطاعتك.",
         "consensus": "agreed",
         "agreedSummary": "",
         "madhhabs": [],
@@ -1197,14 +1244,15 @@
           "https://www.dar-alifta.org/ar/fatwa/details/15018",
           "https://www.dar-alifta.org/ar/fatwa/details/16192"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "إزاي القطر تقدر واقف واتجه للقبلة ولو خايف تقع"
       }
     },
     {
       "id": "qa_sawm_1",
       "category": "sawm",
       "femaleOnly": false,
-      "question": "أصبحت على جنابة وانا صايم؟",
+      "question": "أصبحت على جنابة وأنا صائم، هل يصح صومي؟",
       "ruling": {
         "id": "ruling_qa_sawm_1",
         "isSample": false,
@@ -1217,14 +1265,15 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/20206"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "صايم اغتسل بسرعة عشان تفوتكش"
       }
     },
     {
       "id": "qa_sawm_2",
       "category": "sawm",
       "femaleOnly": false,
-      "question": "عندي سكر، أصوم؟",
+      "question": "أنا مريض بالسكر، هل أصوم؟",
       "ruling": {
         "id": "ruling_qa_sawm_2",
         "isSample": false,
@@ -1238,7 +1287,8 @@
           "https://www.dar-alifta.org/ar/fatwa/details/12694",
           "https://www.dar-alifta.org/ar/fatwa/details/16813"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "عندي اسأل دكتورك وامشي كلامه قال ومفيش ذنب"
       }
     },
     {
@@ -1249,7 +1299,7 @@
       "ruling": {
         "id": "ruling_qa_sawm_3",
         "isSample": false,
-        "text": "توب، واقضي اليوم، وعليه كفارة: صيام شهرين ورا بعض، ولو مش قادر يطعم ٦٠ مسكين. ولو مش هتعرف تجمعهم، تقدر تطلّع قيمة الأكل فلوس.",
+        "text": "تب إلى الله، واقضِ اليوم، وعلى الزوج كفارة: صيام شهرين متتابعين، فإن لم يستطع أطعم ٦٠ مسكينًا. وإن تعذّر جمعهم، جاز إخراج قيمة الطعام نقودًا. واختلفت المذاهب في وجوب الكفارة على الزوجة أيضًا، وعليها القضاء.",
         "consensus": "agreed",
         "agreedSummary": "",
         "madhhabs": [],
@@ -1259,18 +1309,19 @@
           "https://www.dar-alifta.org/ar/fatwa/details/11045",
           "https://www.dar-alifta.org/ar/fatwa/details/16821"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "حصل إيه توب واقضي ورا بعض ولو قادر يطعم هتعرف تجمعهم تقدر تطلّع الأكل فلوس"
       }
     },
     {
       "id": "qa_sawm_4",
       "category": "sawm",
       "femaleOnly": false,
-      "question": "أصوم الست البيض بنية القضاء كمان؟",
+      "question": "هل أصوم الست من شوال بنية القضاء أيضًا؟",
       "ruling": {
         "id": "ruling_qa_sawm_4",
         "isSample": false,
-        "text": "يجوز، وتنال الأجرين. لكن الأكمل أن تصوم كل منهما على حدة.",
+        "text": "يجوز، وتنال الأجرين. لكن الأكمل أن تصوم كلًّا منهما على حدة.",
         "consensus": "agreed",
         "agreedSummary": "",
         "madhhabs": [],
@@ -1279,18 +1330,19 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/12986"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "البيض كمان ينفع وتاخد واحد لوحده"
       }
     },
     {
       "id": "qa_sawm_5",
       "category": "sawm",
       "femaleOnly": false,
-      "question": "بلع البلغم يفطّر؟",
+      "question": "هل بلع البلغم يفطّر؟",
       "ruling": {
         "id": "ruling_qa_sawm_5",
         "isSample": false,
-        "text": "لأ، إلا لو طلّعته برّه بقك وبعدين بلعته.",
+        "text": "لا، إلا إن أخرجته من فمك ثم بلعته.",
         "consensus": "agreed",
         "agreedSummary": "",
         "madhhabs": [],
@@ -1299,7 +1351,8 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/13097"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "طلّعته برّه بقك وبعدين"
       }
     },
     {
@@ -1320,14 +1373,15 @@
           "https://www.dar-alifta.org/ar/fatwa/details/18349",
           "https://www.dar-alifta.org/ar/fatwa/details/11653"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "فلوسي إزاي شوف دهب اللي محوّشه يساويه أكتر وزيادة وعدّى سنة هجرية طلّع يعني"
       }
     },
     {
       "id": "qa_zakah_2",
       "category": "zakah",
       "femaleOnly": false,
-      "question": "المرتب عليه زكاة؟",
+      "question": "هل على الراتب زكاة؟",
       "ruling": {
         "id": "ruling_qa_zakah_2",
         "isSample": false,
@@ -1340,7 +1394,8 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/15598"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "المرتب اللي بتحوّشه وصل للنصاب وعدّى سنة هجرية"
       }
     },
     {
@@ -1360,18 +1415,19 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/22484"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "الدهب اللي بتلبسه الست دهب مفيش إنما وصل وعدّى سنة هجرية"
       }
     },
     {
       "id": "qa_zakah_4",
       "category": "zakah",
       "femaleOnly": false,
-      "question": "ينفع أدّي زكاتي لقرايبي؟",
+      "question": "هل يجوز أن أعطي زكاتي لأقاربي؟",
       "ruling": {
         "id": "ruling_qa_zakah_4",
         "isSample": false,
-        "text": "أيوه، وده أحسن كمان لو محتاجين: صدقة وصلة رحم. ما عدا أبوك وأمك وأجدادك وولادك وأحفادك.",
+        "text": "نعم، وهو أفضل إن كانوا محتاجين: صدقة وصلة رحم. ما عدا أباك وأمك وأجدادك وأولادك وأحفادك.",
         "consensus": "agreed",
         "agreedSummary": "",
         "madhhabs": [],
@@ -1380,18 +1436,19 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/17619"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "ينفع أدّي لقرايبي أيوه وده أحسن كمان أبوك وولادك"
       }
     },
     {
       "id": "qa_zakah_5",
       "category": "zakah",
       "femaleOnly": false,
-      "question": "زكاة الفطر كام؟ وتنفع فلوس؟",
+      "question": "كم مقدار زكاة الفطر؟ وهل يجوز إخراجها نقودًا؟",
       "ruling": {
         "id": "ruling_qa_zakah_5",
         "isSample": false,
-        "text": "حوالي ٢ كيلو و٤٠ جرام من قوت البلد، زي الرز أو القمح، عن كل فرد في البيت حتى الصغير. وينفع تطلّعها فلوس.",
+        "text": "نحو ٢ كيلو و٤٠ جرامًا من قوت البلد، كالأرز أو القمح، عن كل فرد في البيت حتى الصغير. ويجوز إخراجها نقودًا.",
         "consensus": "agreed",
         "agreedSummary": "",
         "madhhabs": [],
@@ -1401,18 +1458,19 @@
           "https://www.dar-alifta.org/ar/fatwa/details/20441",
           "https://www.dar-alifta.org/ar/fatwa/details/20491"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "كام وتنفع فلوس حوالي الرز وينفع تطلّعها"
       }
     },
     {
       "id": "qa_zakah_6",
       "category": "zakah",
       "femaleOnly": false,
-      "question": "ينفع أبني مسجد من الزكاة؟",
+      "question": "هل يجوز بناء مسجد من الزكاة؟",
       "ruling": {
         "id": "ruling_qa_zakah_6",
         "isSample": false,
-        "text": "الأصل لأ. الزكاة للفقير الأول، والمساجد تتبني من الصدقات والتبرعات.",
+        "text": "الأصل أنه لا يجوز. فالزكاة للفقير أولًا، والمساجد تُبنى من الصدقات والتبرعات.",
         "consensus": "agreed",
         "agreedSummary": "",
         "madhhabs": [],
@@ -1421,7 +1479,8 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/13008"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "ينفع أبني الأول تتبني"
       }
     },
     {
@@ -1432,7 +1491,7 @@
       "ruling": {
         "id": "ruling_qa_janazah_1",
         "isSample": false,
-        "text": "أربع تكبيرات وانت واقف: بعد الأولى الفاتحة، وبعد التانية الصلاة على النبي ﷺ، وبعد التالتة ادعي للميت، وبعد الرابعة ادعي لنفسك وللمسلمين، وبعدين سلّم.",
+        "text": "أربع تكبيرات وأنت قائم: بعد الأولى الفاتحة، وبعد الثانية الصلاة على النبي ﷺ، وبعد الثالثة ادعُ للميت، وبعد الرابعة ادعُ لنفسك وللمسلمين، ثم سلّم.",
         "consensus": "agreed",
         "agreedSummary": "",
         "madhhabs": [],
@@ -1441,14 +1500,15 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/17767"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "بتتصلي إزاي واقف التانية التالتة ادعي وبعدين"
       }
     },
     {
       "id": "qa_janazah_2",
       "category": "janazah",
       "femaleOnly": false,
-      "question": "دخلت صلاة الجنازة متأخر؟",
+      "question": "دخلت صلاة الجنازة متأخرًا، ماذا أفعل؟",
       "ruling": {
         "id": "ruling_qa_janazah_2",
         "isSample": false,
@@ -1461,7 +1521,8 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/11656"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "وكمّل ولما اللي وبعدين"
       }
     },
     {
@@ -1472,7 +1533,7 @@
       "ruling": {
         "id": "ruling_qa_janazah_3",
         "isSample": false,
-        "text": "الدعاء والاستغفار ليه، والصدقة عنه، وصلة قرايبه، وإكرام أصحابه.",
+        "text": "الدعاء والاستغفار له، والصدقة عنه، وصلة أقاربه، وإكرام أصحابه.",
         "consensus": "agreed",
         "agreedSummary": "",
         "madhhabs": [],
@@ -1482,18 +1543,19 @@
           "https://www.dar-alifta.org/ar/fatwa/details/18345",
           "https://www.dar-alifta.org/ar/fatwa/details/17872"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "إيه اللي ليه قرايبه"
       }
     },
     {
       "id": "qa_janazah_4",
       "category": "janazah",
       "femaleOnly": false,
-      "question": "الستات تزور المقابر؟",
+      "question": "هل تزور النساء المقابر؟",
       "ruling": {
         "id": "ruling_qa_janazah_4",
         "isSample": false,
-        "text": "أيوه، زيارة القبور مستحبة للرجالة والستات، وبتفكّر بالآخرة.",
+        "text": "نعم، زيارة القبور مستحبة للرجال والنساء، وهي تذكّر بالآخرة.",
         "consensus": "agreed",
         "agreedSummary": "",
         "madhhabs": [],
@@ -1503,18 +1565,19 @@
           "https://www.dar-alifta.org/ar/fatwa/details/16961",
           "https://www.dar-alifta.org/ar/fatwa/details/17354"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "الستات أيوه للرجالة والستات وبتفكّر"
       }
     },
     {
       "id": "qa_hajj_1",
       "category": "hajj",
       "femaleOnly": false,
-      "question": "ماذا أفعل لو شكّيت في عدد أشواط الطواف أو السعي؟",
+      "question": "ماذا أفعل إن شككت في عدد أشواط الطواف أو السعي؟",
       "ruling": {
         "id": "ruling_qa_hajj_1",
         "isSample": false,
-        "text": "إن لم يكن الشك عادةً لك، فابنِ على الأقل وأتمّ: إن شككت أأربعًا أم خمسًا فاجعلها أربعًا. وإن كان الشك يكثر عليك، فابنِ على الأكثر أو اعمل بقول ثقة معك.",
+        "text": "إن لم يكن الشك عادةً لك، فابنِ على الأقل وأتمّ: إن شككت أأربعة أشواط هي أم خمسة فاجعلها أربعة. وإن كان الشك يكثر عليك، فابنِ على الأكثر أو اعمل بقول ثقة معك.",
         "consensus": "agreed",
         "agreedSummary": "من شك في الطواف على غير عادته بنى على الأقل وأكمل، بإجماع الفقهاء.",
         "madhhabs": [],
@@ -1523,7 +1586,8 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/20649"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "شكّيت عادتك ابني وكمّل ولا تبقى ولو بيجيلك كتير الأكتر بكلام معاك"
       }
     },
     {
@@ -1534,7 +1598,7 @@
       "ruling": {
         "id": "ruling_qa_oath_1",
         "isSample": false,
-        "text": "عليك كفارة: أكّل عشرة مساكين أو اكسيهم، وينفع تطلّع قيمتها فلوس. ولو مش قادر، صوم ٣ أيام.",
+        "text": "عليك كفارة: أطعم عشرة مساكين أو اكسُهم، ويجوز إخراج قيمتها نقودًا. وإن لم تستطع فصم ٣ أيام.",
         "consensus": "agreed",
         "agreedSummary": "",
         "madhhabs": [],
@@ -1551,18 +1615,19 @@
           "https://www.dar-alifta.org/ar/fatwa/details/22165",
           "https://www.dar-alifta.org/ar/fatwa/details/22053"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "ورجعت كلامي أعمل إيه أكّل اكسيهم وينفع تطلّع فلوس ولو قادر صوم"
       }
     },
     {
       "id": "qa_oath_2",
       "category": "oath",
       "femaleOnly": false,
-      "question": "حلفت على المصحف ما أعملش حاجة، وطلعت خير؟",
+      "question": "حلفت على المصحف ألّا أفعل شيئًا ثم تبيّن أنه خير، ماذا أفعل؟",
       "ruling": {
         "id": "ruling_qa_oath_2",
         "isSample": false,
-        "text": "الحلف على المصحف يمين. اعمل الخير وطلّع كفارة اليمين.",
+        "text": "الحلف على المصحف يمين. افعل الخير وأخرج كفارة اليمين.",
         "consensus": "agreed",
         "agreedSummary": "",
         "madhhabs": [],
@@ -1572,18 +1637,19 @@
           "https://www.dar-alifta.org/ar/fatwa/details/17738",
           "https://www.dar-alifta.org/ar/fatwa/details/17385"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "أعملش حاجة وطلعت اعمل وطلّع"
       }
     },
     {
       "id": "qa_oath_3",
       "category": "oath",
       "femaleOnly": false,
-      "question": "ندرت ندر ومش قادر عليه؟",
+      "question": "نذرت نذرًا ولا أقدر عليه، ماذا أفعل؟",
       "ruling": {
         "id": "ruling_qa_oath_3",
         "isSample": false,
-        "text": "الندر في الطاعة لازم توفّي بيه طالما تقدر. ولو عجزت، عليك كفارة يمين.",
+        "text": "النذر في الطاعة يجب الوفاء به ما دمت قادرًا. وإن عجزت فعليك كفارة يمين.",
         "consensus": "agreed",
         "agreedSummary": "",
         "madhhabs": [],
@@ -1593,7 +1659,8 @@
           "https://www.dar-alifta.org/ar/fatwa/details/18484",
           "https://www.dar-alifta.org/ar/fatwa/details/17864"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "ندرت ندر ومش الندر لازم توفّي بيه طالما تقدر ولو"
       }
     },
     {
@@ -1622,14 +1689,15 @@
           "https://www.dar-alifta.org/ar/fatwa/details/14430",
           "https://www.dar-alifta.org/ar/fatwa/details/17872"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "أبويا وأمي إزاي فرض كلمهم وطيعهم اللي مفيهوش ادعيلهم واستغفرلهم قرايبهم وأصحابهم"
       }
     },
     {
       "id": "qa_life_2",
       "category": "life",
       "femaleOnly": false,
-      "question": "قرايبي بيقاطعوني، أصلهم؟",
+      "question": "أقاربي يقاطعونني، هل أصلهم؟",
       "ruling": {
         "id": "ruling_qa_life_2",
         "isSample": false,
@@ -1643,14 +1711,15 @@
           "https://www.dar-alifta.org/ar/fatwa/details/17400",
           "https://www.dar-alifta.org/ar/fatwa/details/14430"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "قرايبي بيقاطعوني أيوه اللي بيصل بجد يوصل ولو بيأذوك"
       }
     },
     {
       "id": "qa_life_3",
       "category": "life",
       "femaleOnly": false,
-      "question": "الكدب في الهزار حرام؟",
+      "question": "هل الكذب في المزاح حرام؟",
       "ruling": {
         "id": "ruling_qa_life_3",
         "isSample": false,
@@ -1663,18 +1732,19 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/19047"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "الكدب الهزار أيوه عشان تضحّك هزّر"
       }
     },
     {
       "id": "qa_life_4",
       "category": "life",
       "femaleOnly": false,
-      "question": "ينفع الراجل يلبس دبلة دهب؟",
+      "question": "هل يجوز للرجل لبس خاتم زواج من الذهب؟",
       "ruling": {
         "id": "ruling_qa_life_4",
         "isSample": false,
-        "text": "لأ، الدهب حرام على الرجالة، والدبلة منه. الدهب للستات.",
+        "text": "لا، الذهب حرام على الرجال، وخاتم الزواج منه. والذهب للنساء.",
         "consensus": "agreed",
         "agreedSummary": "",
         "madhhabs": [],
@@ -1683,14 +1753,15 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/16992"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "ينفع الراجل يلبس دبلة دهب الدهب الرجالة والدبلة للستات"
       }
     },
     {
       "id": "qa_life_5",
       "category": "life",
       "femaleOnly": false,
-      "question": "الوشم حرام؟",
+      "question": "هل الوشم حرام؟",
       "ruling": {
         "id": "ruling_qa_life_5",
         "isSample": false,
@@ -1703,14 +1774,15 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/17901"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "الدايم إنما اللي بيروح وقت الجايزة للستات"
       }
     },
     {
       "id": "qa_life_6",
       "category": "life",
       "femaleOnly": false,
-      "question": "التقسيط بسعر أعلى حرام؟",
+      "question": "هل التقسيط بسعر أعلى حرام؟",
       "ruling": {
         "id": "ruling_qa_life_6",
         "isSample": false,
@@ -1723,18 +1795,19 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/23885"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "جايز طالما معروفين الأول"
       }
     },
     {
       "id": "qa_life_7",
       "category": "life",
       "femaleOnly": false,
-      "question": "السجاير حرام؟",
+      "question": "هل التدخين حرام؟",
       "ruling": {
         "id": "ruling_qa_life_7",
         "isSample": false,
-        "text": "أيوه، التدخين بكل أنواعه حرام لأنه بيضرّ الصحة.",
+        "text": "نعم، التدخين بكل أنواعه حرام لأنه يضرّ بالصحة.",
         "consensus": "agreed",
         "agreedSummary": "",
         "madhhabs": [],
@@ -1750,18 +1823,19 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/11799"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "السجاير أيوه بيضرّ"
       }
     },
     {
       "id": "qa_life_8",
       "category": "life",
       "femaleOnly": false,
-      "question": "العقيقة للمولود فرض؟",
+      "question": "هل العقيقة عن المولود فرض؟",
       "ruling": {
         "id": "ruling_qa_life_8",
         "isSample": false,
-        "text": "لأ، سنة مؤكدة: خروف للولد أو البنت، والأكمل اتنين للولد. الأفضل يوم السابع، أو ١٤، أو ٢١، أو أي وقت بعدهم.",
+        "text": "لا، بل سنة مؤكدة: شاة عن الولد أو البنت، والأكمل شاتان عن الولد. والأفضل في اليوم السابع، أو الرابع عشر، أو الحادي والعشرين، أو في أي وقت بعدها.",
         "consensus": "agreed",
         "agreedSummary": "",
         "madhhabs": [],
@@ -1771,18 +1845,19 @@
           "https://www.dar-alifta.org/ar/fatwa/details/16501",
           "https://www.dar-alifta.org/ar/fatwa/details/17402"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "للمولود خروف للولد اتنين بعدهم"
       }
     },
     {
       "id": "qa_life_9",
       "category": "life",
       "femaleOnly": false,
-      "question": "رد السلام واجب؟",
+      "question": "هل رد السلام واجب؟",
       "ruling": {
         "id": "ruling_qa_life_9",
         "isSample": false,
-        "text": "أيوه، ردّه فرض. إنما إنك تبدأ بيه سنة.",
+        "text": "نعم، ردّه فرض. أما البدء به فسنة.",
         "consensus": "agreed",
         "agreedSummary": "",
         "madhhabs": [],
@@ -1791,7 +1866,8 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/19025"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "أيوه إنما إنك تبدأ بيه"
       }
     },
     {
@@ -1811,7 +1887,8 @@
         "links": [
           "https://sunnah.com/bukhari:5376"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "إيه الأكل قول بسم بإيدك اليمين ومن اللي قدّامك"
       }
     },
     {
@@ -1822,7 +1899,7 @@
       "ruling": {
         "id": "ruling_qa_life_11",
         "isSample": false,
-        "text": "بلّغهم قبلها، واختار وقت مناسب مش وقت راحة، وسلّم وقول اسمك وانت بتستأذن. ولو الوقت مش مناسب ليهم، ارجع من غير زعل.",
+        "text": "أبلغهم قبلها، واختر وقتًا مناسبًا ليس وقت راحة، وسلّم واذكر اسمك عند الاستئذان. وإن لم يناسبهم الوقت، فارجع من غير غضب.",
         "consensus": "agreed",
         "agreedSummary": "",
         "madhhabs": [],
@@ -1831,7 +1908,8 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/16239"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "إيه واختار وقول وانت بتستأذن ولو ليهم زعل"
       }
     },
     {
@@ -1851,7 +1929,8 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/16128"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "واجب وقت نزول تستنى لحد بيه"
       }
     },
     {
@@ -1880,14 +1959,15 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/14316"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "ومش بتنجّس بتوجب"
       }
     },
     {
       "id": "qa_women_3",
       "category": "women",
       "femaleOnly": true,
-      "question": "طهرت من الحيض قبل ما وقت الصلاة يخلص؟",
+      "question": "طهرت من الحيض قبل خروج وقت الصلاة، هل أصليها؟",
       "ruling": {
         "id": "ruling_qa_women_3",
         "isSample": false,
@@ -1900,18 +1980,19 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/19272"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "يخلص فاضل تغتسلي وتقولي ولو كده"
       }
     },
     {
       "id": "qa_women_4",
       "category": "women",
       "femaleOnly": true,
-      "question": "الحيض نزل وانا لسه ما صلّيتش؟",
+      "question": "نزل الحيض قبل أن أصلي، هل أقضي الصلاة؟",
       "ruling": {
         "id": "ruling_qa_women_4",
         "isSample": false,
-        "text": "لو نزل في آخر الوقت، مش عليكِ تقضي الصلاة دي.",
+        "text": "إن نزل في آخر الوقت، فليس عليكِ قضاء هذه الصلاة.",
         "consensus": "agreed",
         "agreedSummary": "",
         "madhhabs": [],
@@ -1920,14 +2001,15 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/19061"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "وانا لسه صلّيتش تقضي"
       }
     },
     {
       "id": "qa_women_5",
       "category": "women",
       "femaleOnly": true,
-      "question": "أقرا قرآن وقت الحيض؟",
+      "question": "هل أقرأ القرآن وقت الحيض؟",
       "ruling": {
         "id": "ruling_qa_women_5",
         "isSample": false,
@@ -1937,7 +2019,7 @@
         "madhhabs": [
           {
             "school": "الجمهور",
-            "view": "لا تقرا ولا تمسك المصحف."
+            "view": "لا تقرأ ولا تمسك المصحف."
           },
           {
             "school": "المالكية",
@@ -1949,18 +2031,19 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/12343"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "تمشي عليه بتحفظي بتتعلمي بتدرّسي ومحتاجة تقدري تاخدي"
       }
     },
     {
       "id": "qa_women_6",
       "category": "women",
       "femaleOnly": true,
-      "question": "الحامل أو المرضع تفطر في رمضان؟",
+      "question": "هل تفطر الحامل أو المرضع في رمضان؟",
       "ruling": {
         "id": "ruling_qa_women_6",
         "isSample": false,
-        "text": "لو خفتي على نفسك أو على طفلك، افطري واقضي الأيام بعدين من غير كفارة.",
+        "text": "إن خفتِ على نفسكِ أو على طفلكِ، فأفطري واقضي الأيام فيما بعد من غير كفارة.",
         "consensus": "agreed",
         "agreedSummary": "",
         "madhhabs": [],
@@ -1970,14 +2053,15 @@
           "https://www.dar-alifta.org/ar/fatwa/details/15912",
           "https://www.dar-alifta.org/ar/fatwa/details/13103"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "خفتي بعدين"
       }
     },
     {
       "id": "qa_women_7",
       "category": "women",
       "femaleOnly": true,
-      "question": "لازم ألبس شراب في الصلاة؟",
+      "question": "هل يلزمني لبس الجورب في الصلاة؟",
       "ruling": {
         "id": "ruling_qa_women_7",
         "isSample": false,
@@ -1990,14 +2074,15 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/16173"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "لازم ألبس شراب يتغطى الوش وفي استثنوا كمان ودار مشيت"
       }
     },
     {
       "id": "qa_women_8",
       "category": "women",
       "femaleOnly": true,
-      "question": "الحجاب فرض؟",
+      "question": "هل الحجاب فرض؟",
       "ruling": {
         "id": "ruling_qa_women_8",
         "isSample": false,
@@ -2017,7 +2102,8 @@
         "links": [
           "https://www.dar-alifta.org/ar/fatwa/details/19270"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "أيوه بنت بلغت تغطي جسمها الوش"
       }
     },
     {
@@ -2028,7 +2114,7 @@
       "ruling": {
         "id": "ruling_qa_women_9",
         "isSample": false,
-        "text": "دم بينزل برّه أيام الحيض والنفاس. لما أيام عادتك تخلص اغتسلي وصلّي عادي.",
+        "text": "دم ينزل في غير أيام الحيض والنفاس. فإذا انتهت أيام عادتكِ فاغتسلي وصلّي كالمعتاد.",
         "consensus": "agreed",
         "agreedSummary": "",
         "madhhabs": [],
@@ -2038,7 +2124,8 @@
           "https://www.dar-alifta.org/ar/fatwa/details/18375",
           "https://sunnah.com/bukhari:325"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "إيه وأصلي بينزل برّه لما تخلص عادي"
       }
     }
   ]

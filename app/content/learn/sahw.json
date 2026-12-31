@@ -7,7 +7,7 @@
       "ruling": {
         "id": "ruling_sahw_tashahhud",
         "isSample": false,
-        "text": "لو قمت للركعة التالتة واستويت واقف: ما ترجعش تقعد، كمّل صلاتك عادي، وفي الآخر اسجد سجدتين للسهو قبل ما تسلّم. ولو لسه ما استويتش واقف، ارجع اقعد واقرأ التشهد.",
+        "text": "إن قمت إلى الركعة الثالثة واستويت قائمًا: فلا ترجع إلى الجلوس، وأكمل صلاتك كالمعتاد، ثم اسجد في آخرها سجدتين للسهو قبل أن تسلّم. وإن لم تكن قد استويت قائمًا، فارجع واجلس واقرأ التشهد.",
         "consensus": "disputed",
         "agreedSummary": "",
         "madhhabs": [],
@@ -19,7 +19,8 @@
           "https://sunnah.com/muslim:570",
           "https://sunnah.com/abudawud:1036"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "للركعة التالتة واقف ترجعش تقعد عادي وفي الآخر ولو استويتش اقعد"
       }
     },
     {
@@ -40,12 +41,13 @@
           "https://sunnah.com/bukhari:1226",
           "https://sunnah.com/muslim:572"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "افتكرت جوه الزيادة اقعد على طول ولو وسلّم عمل كده"
       }
     },
     {
       "id": "doubted_count",
-      "label": "شكّيت في العدد",
+      "label": "شككت في العدد",
       "ruling": {
         "id": "ruling_sahw_doubt",
         "isSample": false,
@@ -63,7 +65,7 @@
           },
           {
             "school": "الحنفية",
-            "view": "لو أول مرة يحصل لك الشك تعيد الصلاة، ولو بيتكرر تعمل بغالب ظنك وتسجد للسهو، وإن لم يغلب ظنك تبني على الأقل."
+            "view": "إن كان الشك يعرض لك أول مرة فأعد الصلاة، وإن كان يتكرر فاعمل بغالب ظنك واسجد للسهو، وإن لم يغلب ظنك فابنِ على الأقل."
           }
         ],
         "ayahRefs": [],
@@ -72,12 +74,13 @@
           "https://www.dar-alifta.org/ar/fatwa/details/17967",
           "https://sunnah.com/muslim:571"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "شكّيت امشي اللي غالب ولو مفيش حاجة غالبة بالأقل وكمّل تسلّم بيجيلك طول بالأكتر وما تلتفتش للشك"
       }
     },
     {
       "id": "salam_early",
-      "label": "سلّمت بدري",
+      "label": "سلّمت قبل التمام",
       "ruling": {
         "id": "ruling_sahw_salam",
         "isSample": false,
@@ -93,7 +96,8 @@
           "https://sunnah.com/muslim:573",
           "https://sunnah.com/muslim:574"
         ],
-        "fatwaNumber": ""
+        "fatwaNumber": "",
+        "words": "بدري وافتكرت قوم اللي ناقص وبعدها"
       }
     }
   ]
