@@ -1,5 +1,5 @@
 [
-  {"id": "raad-kurdi", "name_ar": "رعد محمد الكردي", "style_ar": "حفص عن عاصم • مرتّل", "category": "murattal", "approx_mb": 2000, "by_sura": true, "base_url": "https://cdn.mp3quran.net/audio/raad-kurdi/r1"},
+  {"id": "raad-kurdi", "name_ar": "رعد محمد الكردي", "style_ar": "حفص عن عاصم • مرتّل", "category": "murattal", "approx_mb": 1850, "by_sura": true, "base_url": "https://archive.org/download/raad-al-kurdi_202609"},
   {"id": "husary", "name_ar": "محمود خليل الحصري", "style_ar": "حفص عن عاصم • مرتّل", "category": "murattal", "approx_mb": 2470, "base_url": "https://everyayah.com/data/Husary_128kbps"},
   {"id": "minshawy", "name_ar": "محمد صديق المنشاوي", "style_ar": "حفص عن عاصم • مرتّل", "category": "murattal", "approx_mb": 1660, "base_url": "https://everyayah.com/data/Minshawy_Murattal_128kbps"},
   {"id": "abdulbasit", "name_ar": "عبد الباسط عبد الصمد", "style_ar": "حفص عن عاصم • مرتّل", "category": "murattal", "approx_mb": 2680, "base_url": "https://everyayah.com/data/Abdul_Basit_Murattal_192kbps"},
@@ -12,7 +12,6 @@
   {"id": "shuraim", "name_ar": "سعود الشريم", "style_ar": "حفص عن عاصم • مرتّل", "category": "murattal", "approx_mb": 1050, "base_url": "https://everyayah.com/data/Saood_ash-Shuraym_128kbps"},
   {"id": "hudhaify", "name_ar": "علي بن عبد الرحمن الحذيفي", "style_ar": "حفص عن عاصم • مرتّل", "category": "murattal", "approx_mb": 1720, "base_url": "https://everyayah.com/data/Hudhaify_128kbps"},
   {"id": "ayyoub", "name_ar": "محمد أيوب", "style_ar": "حفص عن عاصم • مرتّل", "category": "murattal", "approx_mb": 1850, "base_url": "https://everyayah.com/data/Muhammad_Ayyoub_128kbps"},
-  {"id": "jibreel", "name_ar": "محمد جبريل", "style_ar": "حفص عن عاصم • مرتّل", "category": "murattal", "approx_mb": 1490, "base_url": "https://everyayah.com/data/Muhammad_Jibreel_128kbps"},
   {"id": "shaatree", "name_ar": "أبو بكر الشاطري", "style_ar": "حفص عن عاصم • مرتّل", "category": "murattal", "approx_mb": 1410, "base_url": "https://everyayah.com/data/Abu_Bakr_Ash-Shaatree_128kbps"},
   {"id": "ghamadi", "name_ar": "سعد الغامدي", "style_ar": "حفص عن عاصم • مرتّل (خفيف)", "category": "murattal", "approx_mb": 440, "base_url": "https://everyayah.com/data/Ghamadi_40kbps"},
   {"id": "ali-jaber", "name_ar": "علي جابر", "style_ar": "حفص عن عاصم • مرتّل", "category": "murattal", "approx_mb": 730, "base_url": "https://everyayah.com/data/Ali_Jaber_64kbps"},
